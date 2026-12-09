@@ -120,6 +120,15 @@
   }
 
   .guide-content strong { color: var(--ink); }
+  .guide-figures {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    margin-top: 12px;
+  }
+  .guide-figures img { display: block; width: 100%; height: auto; border-radius: var(--radius-sm); }
+  .guide-figures figcaption { margin-top: 7px; color: var(--ink-muted); font-size: 0.86rem; }
+  @media (max-width: 720px) { .guide-figures { grid-template-columns: 1fr; } }
   .math {
     font-family: var(--mono);
     font-size: 0.84em;
@@ -587,6 +596,19 @@
         <div>
           <strong>Prime-Indexed Symmetries vs. Phase Transport.</strong> In the odd Dirichlet sector, the Wheeler&ndash;DeWitt Hamiltonian commutes with an infinite tower of prime Hecke operators <span class="math">T&#8322;, T&#8323;, T&#8325;, &hellip;</span>. Reversing an initial momentum kick preserves every conserved Hecke eigenvalue distribution identically&mdash;yet interference phases drive over a third of the conserved charge into a different region of shape space by <span class="math">&tau; = 1/2</span>.
         </div>
+      </div>
+    </details>
+    <details class="guide-box" id="illustrated-guide">
+      <summary>Explore the chaos and level-spacing illustrations</summary>
+      <div class="guide-figures">
+        <figure>
+          <a href="figures/arithmetic-chaos.jpeg"><img src="figures/arithmetic-chaos.jpeg" width="2752" height="1536" loading="lazy" alt="Full-size chaos illustration with closed orange rays, a cusp, and red and blue standing-wave lobes"></a>
+          <figcaption>Follow the orange ray around a closed orbit. Its length comes from a matrix trace. The log&nbsp;<i>p</i> label belongs to the zeta analogy. The colored wave carries the prime-2 signature. The GUE inset illustrates a comparison with other spectra.</figcaption>
+        </figure>
+        <figure>
+          <a href="figures/level-spacing-guide.jpeg"><img src="figures/level-spacing-guide.jpeg" width="2752" height="1536" loading="lazy" alt="Full-size four-panel guide from raw levels through unfolding to GUE and Poisson spacing curves"></a>
+          <figcaption>Read the two ladders separately. After unfolding each sequence, count its small gaps. The cyan GUE curve rises from zero, while the dashed Poisson curve starts at one. The bars are schematic. <a href="figures/spectral_story.png">See the 9,999-gap zeta histogram.</a></figcaption>
+        </figure>
       </div>
     </details>
   </div>

@@ -9,6 +9,10 @@ Reproducible verification scripts, interval-arithmetic certificates, and interac
 
 **If two waves give exactly the same answer to every prime-number measurement, can they still travel in different directions?** We came to that question by way of the Riemann zeta function, a bouncing ray, and a triangle that also appears in cosmology.
 
+![Illustration of the modular billiard with orange orbit loops winding around a cusp, red and blue standing-wave lobes, and insets for primes and the spectrum.](docs/figures/arithmetic-chaos.jpeg)
+
+*Follow an orange loop to picture a classical ray returning to its starting point. The red and blue lobes depict the signed amplitude of a standing wave. The log p label comes from the zeta formula. A modular orbit gets its length from its matrix trace. The GUE inset is a comparison curve. Numerical studies of the odd modular billiard find Poisson-like spacings, and the prime-2 value is measured on each individual wave.*
+
 ### What do primes have to do with a bouncing ray?
 
 Start with $2,3,5,7,\ldots$. Every positive integer has a unique factorization into primes. That is why Euler could write the Riemann zeta function as a product with one factor for each prime,
@@ -32,6 +36,10 @@ Each wave answers a second question. At a point $z$, take its values at $2z$, $z
 We reconstructed the first eight odd modes from the geometry without supplying known levels or prime coefficients to the construction. For **state eight**, the certified intervals give $\lambda_8\approx404.529171057377$ and $a_2\approx+0.85884761923$. The first number locates a rung on the ladder. The second describes the wave on that rung. Measuring the gaps between rungs discards the wave information used to recover $a_2$. [Eight-state certificate](research/spectral-geometry/results_eighth_height8/prime5/eight_state_summary.json)
 
 ### How can you compare a laboratory spectrum with Riemann zeros?
+
+![Four illustrated panels show two level ladders, rescaling by the mean gap, binning adjacent spacings, and comparing GUE and Poisson curves.](docs/figures/level-spacing-guide.jpeg)
+
+*Read the two ladders separately. Unfold each sequence using its own local mean spacing, then look at the left edge of its histogram. The cyan GUE curve makes very small gaps rare. The dashed Poisson curve allows more of them. The bars here are illustrative. The histogram below uses 9,999 published zeta-zero gaps.*
 
 1. **Collect one ordered sequence at a time.** In a microwave experiment, researchers swept the frequency of a chaotic cavity and recorded its resonances. Magnetizing a ferrite strip broke time-reversal symmetry and moved the spacing statistics toward the Gaussian unitary ensemble (**GUE**). For zeta, the comparable list consists of the computed heights $\gamma_n$ of zeros. A common statistical pattern lets us compare these two lists even though their individual entries have different meanings. [So, Anlage, Ott and Oerter’s cavity experiment](https://anlage.umd.edu/AnlagePubs/SoPRL1995.pdf) · [Odlyzko’s zeta-zero study](https://www-users.cse.umn.edu/~odlyzko/doc/arch/zeta.zero.spacing.pdf)
 2. **Unfold the ladder.** A raw gap of one unit means something different in a sparse part of a spectrum than in a crowded part. If $\bar N(E)$ is the smooth count of levels up to $E$, the unfolded gap is $s_n=\bar N(E_{n+1})-\bar N(E_n)$. Within a narrow window of nearly constant density, use $s_n\approx(E_{n+1}-E_n)/\bar\Delta$, where $\bar\Delta$ is the local mean gap. For high zeta zeros the smooth density is approximately $\log(\gamma/2\pi)/(2\pi)$. In a billiard, use its own smooth counting law and compare levels of the same parity. [Unfolding the billiard spectrum, §7.2](https://arxiv.org/html/2312.11622v4#S7.SS2)
