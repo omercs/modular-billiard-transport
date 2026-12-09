@@ -573,6 +573,7 @@
     margin-left: 8px;
   }
 </style>
+<link rel="stylesheet" href="chaos/explorer.css">
 </head>
 <body>
 
@@ -602,8 +603,8 @@
       <summary>Explore the chaos and level-spacing illustrations</summary>
       <div class="guide-figures">
         <figure>
-          <a href="figures/arithmetic-chaos.jpeg"><img src="figures/arithmetic-chaos.jpeg" width="2752" height="1536" loading="lazy" alt="Full-size chaos illustration with closed orange rays, a cusp, and red and blue standing-wave lobes"></a>
-          <figcaption>Follow the orange ray around a closed orbit. Its length comes from a matrix trace. The log&nbsp;<i>p</i> label belongs to the zeta analogy. The colored wave carries the prime-2 signature. The GUE inset illustrates a comparison with other spectra.</figcaption>
+          <a href="#chaos"><img src="figures/arithmetic-chaos.jpeg" width="2752" height="1536" loading="lazy" alt="Open the interactive billiard with a bouncing ray and eight standing waves"></a>
+          <figcaption><a href="#chaos">Explore the ray and standing waves</a> · <a href="figures/arithmetic-chaos.jpeg">Full-size illustration</a>. The closed orbit’s length comes from a matrix trace. The log&nbsp;<i>p</i> label belongs to the zeta analogy.</figcaption>
         </figure>
         <figure>
           <a href="figures/level-spacing-guide.jpeg"><img src="figures/level-spacing-guide.jpeg" width="2752" height="1536" loading="lazy" alt="Full-size four-panel guide from raw levels through unfolding to GUE and Poisson spacing curves"></a>
@@ -620,6 +621,7 @@
 <nav class="tab-nav" aria-label="Companion Sections">
   <div class="wrap">
     <div class="tab-list" role="tablist">
+      <button type="button" class="tab-btn" data-tab="chaos" aria-controls="chaos">Interactive chaos chart</button>
       <button class="tab-btn active" data-tab="tab1">1. Figure 1: Cusp Excursions &amp; Conservation</button>
       <button class="tab-btn" data-tab="tab2">2. Prime Hecke Charges &amp; Bit-Stream Lab</button>
       <button class="tab-btn" data-tab="tab3">3. Two-Mode Hecke Interferometer</button>
@@ -629,6 +631,48 @@
 </nav>
 
 <main class="wrap">
+
+  <section id="chaos" class="tab-panel" aria-labelledby="chaos-title">
+    <div class="chaos-layout">
+      <div class="chaos-view">
+        <div class="chaos-heading">
+          <h2 id="chaos-title">Ray &amp; standing waves</h2>
+          <p>Follow a classical ray through 24 reflections on the odd modular billiard.</p>
+        </div>
+        <div class="chaos-plot">
+          <div class="chaos-plot-key"><span class="ray-key">Ray</span><span class="wave-key">− <i></i> +</span> Wave amplitude</div>
+          <canvas id="chaos-canvas" role="img" aria-label="Billiard with a ray over the selected standing wave. The cusp extends to the right."></canvas>
+          <div class="chaos-plot-footer"><span id="chaos-ray-state"></span><span id="chaos-coordinate"></span></div>
+        </div>
+        <div class="chaos-player">
+          <div class="chaos-actions">
+            <button type="button" class="btn primary" id="chaos-play">Play ray</button>
+            <button type="button" class="btn" id="chaos-next">Next bounce</button>
+            <button type="button" class="btn" id="chaos-reset">Restart</button>
+          </div>
+          <label class="chaos-launch">Launch <select id="chaos-launch"></select></label>
+          <label class="chaos-scrub">Ray progress <input id="chaos-time" type="range" min="0" max="1000" step="1" value="0"></label>
+        </div>
+      </div>
+      <aside class="chaos-side">
+        <fieldset><legend>Standing wave</legend><div id="chaos-modes" class="chaos-modes"></div></fieldset>
+        <div aria-live="polite" aria-atomic="true">
+          <h3 id="chaos-mode-title">Mode 8</h3>
+          <p class="chaos-level">Laplacian level <span id="chaos-level"></span></p>
+          <div class="chaos-value"><span>Prime-2 Hecke value</span><strong id="chaos-a2"></strong></div>
+          <h4>Certified interval</h4>
+          <dl class="chaos-bounds"><dt>Lower</dt><dd id="chaos-lo"></dd><dt>Upper</dt><dd id="chaos-hi"></dd></dl>
+        </div>
+        <a href="https://github.com/omercs/modular-billiard-transport/blob/main/research/spectral-geometry/results_eighth_height8/prime5/eight_state_summary.json">Eight-state certificate ↗</a>
+      </aside>
+    </div>
+    <details class="chaos-notes">
+      <summary>How to read this chart</summary>
+      <p>Height <i>y</i> increases to the right on a logarithmic scale. The amber dot follows a hyperbolic geodesic and reflects at the two straight walls and the unit circle. The cusp is open. Each launch starts at (0.23, 1.20). Scrubbing advances the ray by hyperbolic distance.</p>
+      <p>Blue and coral show opposite signs of a real standing wave. Each mode uses its own peak amplitude for color. Switching modes keeps the classical trajectory fixed. A 24-term Fourier–Bessel sum from published Maaß coefficients supplies the numerical wave image.</p>
+      <p>The prime-2 Hecke operator combines three rescaled copies of the wave. For a standing wave in this chart, that combination reproduces the same pattern multiplied by <i>a</i>₂. A negative value reverses the signs of the lobes. The displayed lower and upper bounds come from the geometry-based certificate. <a href="https://github.com/omercs/modular-billiard-transport/blob/main/docs/chaos/build.py">Rebuild the chart data</a>.</p>
+    </details>
+  </section>
 
   <!-- ===================================================================== -->
   <!-- TAB 1: FIGURE 1 — CUSP EXCURSIONS & TWO-DETECTOR CONSERVATION         -->
@@ -1982,8 +2026,7 @@
   // =========================================================================
   // EVENT WIRING
   // =========================================================================
-  document.querySelectorAll('.tab-btn').forEach(btn => {
-    btn.addEventListener('click', () => {
+  function activateTab(btn) {
       document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
       document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
       btn.classList.add('active');
@@ -1992,8 +2035,29 @@
       if (btn.dataset.tab === 'tab2') updateTab2UI();
       if (btn.dataset.tab === 'tab3') updateMZUI();
       if (btn.dataset.tab === 'tab4') { drawWallGeo(); drawWallIntervals(); }
+      document.dispatchEvent(new CustomEvent('companion-tab', {detail:btn.dataset.tab}));
+  }
+  document.querySelectorAll('.tab-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      activateTab(btn);
+      if (btn.dataset.tab === 'chaos' || /^#(?:chaos|tab[1-4])$/.test(location.hash)) {
+        history.replaceState(null, '', '#' + btn.dataset.tab);
+      }
     });
   });
+  function openLinkedTab(event) {
+    if (!location.hash && event.type === 'hashchange') {
+      activateTab(document.querySelector('.tab-btn[data-tab="tab1"]'));
+      return;
+    }
+    const btn = Array.from(document.querySelectorAll('.tab-btn')).find(b => '#' + b.dataset.tab === location.hash);
+    if (btn) {
+      activateTab(btn);
+      document.getElementById(btn.dataset.tab).scrollIntoView({block:'start'});
+    }
+  }
+  window.addEventListener('hashchange', openLinkedTab);
+  window.addEventListener('DOMContentLoaded', openLinkedTab);
 
   // Tab 1 controls
   document.getElementById('t1Slider').addEventListener('input', (e) => {
@@ -2148,5 +2212,7 @@
   };
 })();
 </script>
+<script src="chaos/data.js"></script>
+<script src="chaos/explorer.js"></script>
 </body>
 </html>

@@ -9,7 +9,9 @@ Reproducible verification scripts, interval-arithmetic certificates, and interac
 
 **If two waves give exactly the same answer to every prime-number measurement, can they still travel in different directions?** We came to that question by way of the Riemann zeta function, a bouncing ray, and a triangle that also appears in cosmology.
 
-![Illustration of the modular billiard with orange orbit loops winding around a cusp, red and blue standing-wave lobes, and insets for primes and the spectrum.](docs/figures/arithmetic-chaos.jpeg)
+[![Illustration of the modular billiard with orange orbit loops winding around a cusp, red and blue standing-wave lobes, and insets for primes and the spectrum.](docs/figures/arithmetic-chaos.jpeg)](https://omercs.github.io/modular-billiard-transport/#chaos)
+
+[Open the interactive chaos chart](https://omercs.github.io/modular-billiard-transport/#chaos) to follow a bouncing ray, switch between the eight odd standing waves, and inspect the certified prime-2 interval for each one.
 
 *Follow an orange loop to picture a classical ray returning to its starting point. The red and blue lobes depict the signed amplitude of a standing wave. The log p label comes from the zeta formula. A modular orbit gets its length from its matrix trace. The GUE inset is a comparison curve. Numerical studies of the odd modular billiard find Poisson-like spacings, and the prime-2 value is measured on each individual wave.*
 
