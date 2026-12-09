@@ -7,11 +7,70 @@ Reproducible verification scripts, interval-arithmetic certificates, and interac
 
 ## How we got here from prime numbers
 
-We started by exploring the Riemann zeta function, whose Euler product has one factor for each prime. We wanted to know whether we could recover numbers associated with the primes using only the shape of a billiard. We looked for standing waves, called *Maaß forms*, in a hyperbolic triangle known as the modular billiard. For each prime, a symmetry called a *Hecke operator* assigns a number to each standing wave. We reconstructed the first eight odd modes from the billiard and checked their numbers at 2, 3, and 5.
+**If two waves give exactly the same answer to every prime-number measurement, can they still travel in different directions?** We came to that question by way of the Riemann zeta function, a bouncing ray, and a triangle that also appears in cosmology.
 
-The same triangle appears in a model of gravity near a spacelike singularity. There, a point in the triangle describes how space stretches or shrinks along three directions. We combined standing waves into two packets with the same initial shape and opposite kicks. Every prime measurement gives the same probabilities for both packets. Their waves reinforce one another in different places because the kicks change their relative phases. By internal time $\tau=1/2$, the fractions of total signed charge above the detector at $y=1.75$ differ by **about 35 percentage points**.
+### What do primes have to do with a bouncing ray?
 
-To see the effect, open **Cusp Excursions & Conservation** in the web companion and compare the two kicks at $\tau=0.50$. The animation interpolates between selected values and uses illustrative error bars. For the certified lower and upper bounds at each of the 65 sampled times, use the [transport data](research/wavepackets/results_packet_scattering/comparison.json).
+Start with $2,3,5,7,\ldots$. Every positive integer has a unique factorization into primes. That is why Euler could write the Riemann zeta function as a product with one factor for each prime,
+
+$$
+\zeta(s)=\prod_p(1-p^{-s})^{-1},\qquad \operatorname{Re}(s)>1.
+$$
+
+There is a hint of waves in this formula. At $s=\sigma+it$, the factor $p^{-s}$ carries the phase $e^{-it\log p}$. As $t$ varies, each prime oscillates at its own rate. [NIST Digital Library of Mathematical Functions](https://dlmf.nist.gov/27.4)
+
+Now launch a ray in the **modular billiard**, a triangle in the hyperbolic plane with a narrow end called the *cusp*. The ray follows the straightest path available in curved geometry and reflects off the walls. Nearby launch directions can lead to very different paths. Some rays return to their starting point and direction. On the unfolded modular surface, a closed path that is not a repetition of a shorter one is called a *primitive closed geodesic*. These paths play the role of primes in Selberg’s trace formula, which connects orbit lengths to the spectrum of standing waves.
+
+The two kinds of “length” have different formulas. On the zeta side, the oscillation rate associated with $p^k$ is $k\log p$. On the modular surface, a hyperbolic integer matrix $M$ gives a closed geodesic of length $2\operatorname{arcosh}(|\operatorname{tr} M|/2)$. For instance, a matrix of determinant one and trace three gives a loop of length about **1.925**. Many distinct loops can have the same length, an important feature of this arithmetic geometry. [Ginzburg and Rudnick on the length spectrum](https://www.math.tau.ac.il/~rudnick/papers/ginzburg-rudnick.pdf)
+
+### Where does the prime 2 show up in a wave?
+
+Imagine tapping a drum shaped like the triangle. A classical ray traces one path. A standing wave fills the triangle. Color its positive lobes red and its negative lobes blue, and the boundaries between colors trace the nodes where the wave vanishes. In the odd sector the amplitude vanishes on all three walls. The standing waves are **Maaß cusp forms**. Solving $-\Delta\phi_n=\lambda_n\phi_n$ gives a ladder of allowed levels $\lambda_n$.
+
+Each wave answers a second question. At a point $z$, take its values at $2z$, $z/2$ and $(z+1)/2$, add them, and divide by $\sqrt{2}$. This is the normalized **Hecke operator** $T_2$. For a simultaneous eigenstate the result is the original wave multiplied everywhere by a single number, $a_2$. Primes 3, 5 and higher give further checks on the same wave.
+
+We reconstructed the first eight odd modes from the geometry without supplying known levels or prime coefficients to the construction. For **state eight**, the certified intervals give $\lambda_8\approx404.529171057377$ and $a_2\approx+0.85884761923$. The first number locates a rung on the ladder. The second describes the wave on that rung. Measuring the gaps between rungs discards the wave information used to recover $a_2$. [Eight-state certificate](research/spectral-geometry/results_eighth_height8/prime5/eight_state_summary.json)
+
+### How can you compare a laboratory spectrum with Riemann zeros?
+
+1. **Collect one ordered sequence at a time.** In a microwave experiment, researchers swept the frequency of a chaotic cavity and recorded its resonances. Magnetizing a ferrite strip broke time-reversal symmetry and moved the spacing statistics toward the Gaussian unitary ensemble (**GUE**). For zeta, the comparable list consists of the computed heights $\gamma_n$ of zeros. A common statistical pattern lets us compare these two lists even though their individual entries have different meanings. [So, Anlage, Ott and Oerter’s cavity experiment](https://anlage.umd.edu/AnlagePubs/SoPRL1995.pdf) · [Odlyzko’s zeta-zero study](https://www-users.cse.umn.edu/~odlyzko/doc/arch/zeta.zero.spacing.pdf)
+2. **Unfold the ladder.** A raw gap of one unit means something different in a sparse part of a spectrum than in a crowded part. If $\bar N(E)$ is the smooth count of levels up to $E$, the unfolded gap is $s_n=\bar N(E_{n+1})-\bar N(E_n)$. Within a narrow window of nearly constant density, use $s_n\approx(E_{n+1}-E_n)/\bar\Delta$, where $\bar\Delta$ is the local mean gap. For high zeta zeros the smooth density is approximately $\log(\gamma/2\pi)/(2\pi)$. In a billiard, use its own smooth counting law and compare levels of the same parity. [Unfolding the billiard spectrum, §7.2](https://arxiv.org/html/2312.11622v4#S7.SS2)
+3. **Count the gaps.** Put the unfolded gaps into bins and divide each count by the number of gaps and the bin width. The area of a bar now gives the fraction in that bin. In the zeta window below, the mean raw gap is about 0.25675. The first gap is 0.51484, so it lands near $s=2$, about twice the usual spacing. [Odlyzko’s 10,000 tabulated zeros near index one trillion](https://www-users.cse.umn.edu/~odlyzko/zeta_tables/zeros3)
+4. **Read the left edge of the histogram.** The usual GUE comparison curve is the *Wigner surmise*, an approximation to the large-matrix spacing density. It rises quadratically from zero. The Poisson curve starts at one, so it allows many more very small gaps. These are probability **densities**. Both continuous laws assign zero probability to an exact tie.
+
+$$
+P_{\mathrm{GUE\ surmise}}(s)=\frac{32}{\pi^2}s^2e^{-4s^2/\pi},
+\qquad P_{\mathrm{Poisson}}(s)=e^{-s},\qquad s\ge 0.
+$$
+
+![Left: the eight certified odd billiard levels. Right: a histogram of 9,999 consecutive high zeta-zero gaps, with GUE and Poisson reference curves.](docs/figures/spectral_story.png)
+
+**How rare is a close pair?** Of the 9,999 zeta gaps plotted here, **83 (0.83%)** were smaller than one fifth of the mean. Integrating the curves up to $s=0.2$ predicts **0.84%** for the GUE surmise and **18.13%** for Poisson. This is one finite comparison. GUE statistics for high zeta zeros remain conjectural. [Figure code and data source](docs/figures/make_spectral_story.py) · [Odlyzko’s analysis](https://www-users.cse.umn.edu/~odlyzko/doc/arch/zeta.zero.spacing.pdf)
+
+### Why can a chaotic billiard have Poisson-like spacings?
+
+Classical chaos describes how nearby rays separate. Level repulsion describes how often neighboring wave frequencies lie close together. In an ordinary chaotic, time-reversal-invariant spinless system, nearby levels of the same symmetry typically repel, with a spacing density that rises linearly near zero (**GOE**, the Gaussian orthogonal ensemble). Breaking time reversal can produce the quadratic GUE pattern seen in the magnetized cavity.
+
+A simple picture explains repulsion. If two otherwise equal levels can mix with coupling $V$, their two new energies split by $2|V|$. An exact symmetry can forbid mixing. How often two levels nearly coincide across an entire spectrum is a statistical question.
+
+The modular triangle has extra structure. Its integer geometry gives repeated orbit lengths, and a whole family of Hecke operators commutes with the wave operator. Large numerical studies of its odd spectrum find nearest-neighbor spacings consistent with Poisson. The project's eight certified levels supply just **seven gaps**. They let us verify individual waves and their prime signatures. The high-energy spacing comparison comes from much larger spectra. [Published modular spacing histograms, Figure 12](https://arxiv.org/html/2312.11622v4#S7.F12)
+
+<details>
+<summary>What about electrons, atomic nuclei, or a slightly different wall?</summary>
+
+An electron confined to a chaotic quantum dot gives another setting where a magnetic field can break time-reversal symmetry. In compound nuclei, resonances with fixed spin and parity are commonly compared with the time-reversal-invariant GOE benchmark. The symmetry of the experiment determines which comparison makes sense. [Alhassid on quantum dots](https://doi.org/10.1103/RevModPhys.72.895) · [Mitchell, Richter and Weidenmüller on nuclear resonances](https://doi.org/10.1103/RevModPhys.82.2845)
+
+A spacing histogram forgets the absolute levels and the shapes of the waves. Agreement with GUE leaves open the question of a physical Hamiltonian whose individual levels would be the Riemann zero heights. [Odlyzko on the spectral analogy](https://www-users.cse.umn.edu/~odlyzko/doc/arch/zeta.zero.spacing.pdf)
+
+Moving a wall gives a different experiment. We displaced one wall by up to $1/512$ and measured long-time charge transport. To test for a change in spacing law, one would need a long sequence of levels for the deformed billiard, unfolded with its own smooth density. [Wall-deformation certificate](research/wall-deformation/results_wall_transport/certificate.json)
+
+</details>
+
+### If the prime statistics agree, what can a detector still see?
+
+In a near-singularity model of gravity, a point in this same triangle describes how space stretches or shrinks along three directions at one spatial point. The detector at $y=1.75$ selects a range of those shapes. Give two wavepackets the same initial shape and opposite kicks. Each prime measurement sees exactly the same probabilities for both packets. Reversing the kick changes the **relative phases**, so their waves reinforce one another in different places.
+
+At internal time $\tau=1/2$, the fraction of total signed charge above the detector is **38.89–41.17%** for the cuspward kick and **3.86–4.81%** for the opposite kick. Using the unrounded bounds, the difference is **34.0913–37.2967 percentage points**, including the contribution of higher modes. To see it, open *Cusp Excursions & Conservation* and select $\tau=0.50$. The animation interpolates between selected values and uses illustrative error bars. The data file gives the certified bounds at all 65 sampled times. [Interactive companion](https://omercs.github.io/modular-billiard-transport/) · [Transport certificate](research/wavepackets/results_packet_scattering/comparison.json)
 
 ## Explore the repository
 
