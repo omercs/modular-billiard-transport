@@ -14,14 +14,14 @@ Reproducible verification scripts, interval-arithmetic certificates, and interac
 Start with $2,3,5,7,\ldots$. Every positive integer has a unique factorization into primes. That is why Euler could write the Riemann zeta function as a product with one factor for each prime,
 
 $$
-\zeta(s)=\prod_p(1-p^{-s})^{-1},\qquad \operatorname{Re}(s)>1.
+\zeta(s)=\prod_p(1-p^{-s})^{-1},\qquad \mathrm{Re}(s)>1.
 $$
 
 There is a hint of waves in this formula. At $s=\sigma+it$, the factor $p^{-s}$ carries the phase $e^{-it\log p}$. As $t$ varies, each prime oscillates at its own rate. [NIST Digital Library of Mathematical Functions](https://dlmf.nist.gov/27.4)
 
 Now launch a ray in the **modular billiard**, a triangle in the hyperbolic plane with a narrow end called the *cusp*. The ray follows the straightest path available in curved geometry and reflects off the walls. Nearby launch directions can lead to very different paths. Some rays return to their starting point and direction. On the unfolded modular surface, a closed path that is not a repetition of a shorter one is called a *primitive closed geodesic*. These paths play the role of primes in Selberg’s trace formula, which connects orbit lengths to the spectrum of standing waves.
 
-The two kinds of “length” have different formulas. On the zeta side, the oscillation rate associated with $p^k$ is $k\log p$. On the modular surface, a hyperbolic integer matrix $M$ gives a closed geodesic of length $2\operatorname{arcosh}(|\operatorname{tr} M|/2)$. For instance, a matrix of determinant one and trace three gives a loop of length about **1.925**. Many distinct loops can have the same length, an important feature of this arithmetic geometry. [Ginzburg and Rudnick on the length spectrum](https://www.math.tau.ac.il/~rudnick/papers/ginzburg-rudnick.pdf)
+The two kinds of “length” have different formulas. On the zeta side, the oscillation rate associated with $p^k$ is $k\log p$. On the modular surface, a hyperbolic integer matrix $M$ gives a closed geodesic of length $2\mathrm{arcosh}(|\mathrm{tr} M|/2)$. For instance, a matrix of determinant one and trace three gives a loop of length about **1.925**. Many distinct loops can have the same length, an important feature of this arithmetic geometry. [Ginzburg and Rudnick on the length spectrum](https://www.math.tau.ac.il/~rudnick/papers/ginzburg-rudnick.pdf)
 
 ### Where does the prime 2 show up in a wave?
 
