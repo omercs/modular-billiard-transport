@@ -1,0 +1,22 @@
+[
+  {
+    "label": "fourier_nodes32",
+    "option": [
+      "--nodes",
+      "32"
+    ],
+    "return_code": 1,
+    "wall_seconds_with_driver": 2.8031434169970453,
+    "last_line": "ArithmeticError: Contraction stalled: {'depth': 16, 'iteration': 2, 'lambda_width': 5.1939533133298617e-20, 'a5_width': 5.244414801315969e-13}"
+  },
+  {
+    "label": "fourier_modes12",
+    "option": [
+      "--modes",
+      "12"
+    ],
+    "return_code": 1,
+    "wall_seconds_with_driver": 1.3020073338411748,
+    "last_line": "ArithmeticError: Contraction stalled: {'depth': 16, 'iteration': 2, 'lambda_width': 3.1280160095266746e-21, 'a5_width': 2.641683493382603e-14}"
+  }
+]

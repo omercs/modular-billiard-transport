@@ -1,0 +1,38 @@
+{
+  "modes_20": {
+    "time_ratio_for_extra_bits_with_tight_bounds": 1.5384218015711502,
+    "lambda": {
+      "old_over_new_width_first_stop": "1",
+      "old_over_new_width_eighth_iteration": "862995030736896/156626791",
+      "old_stop_over_new_eighth_width": "15689186953946473156380196864/783133955",
+      "tight_width_ratio_for_extra_bits": "1",
+      "low_and_high_precision_endpoints_identical": false
+    },
+    "a5": {
+      "old_over_new_width_first_stop": "1",
+      "old_over_new_width_eighth_iteration": "5193823797903360/879623447",
+      "old_stop_over_new_eighth_width": "8570306847322431876497408/879623447",
+      "tight_width_ratio_for_extra_bits": "1",
+      "low_and_high_precision_endpoints_identical": true
+    }
+  },
+  "modes_22": {
+    "time_ratio_for_extra_bits_with_tight_bounds": 1.597645536627883,
+    "lambda": {
+      "old_over_new_width_first_stop": "283504177/283490917",
+      "old_over_new_width_eighth_iteration": "125102374086770688/894343685",
+      "old_stop_over_new_eighth_width": "514103279315843852002895465545728/894343685",
+      "tight_width_ratio_for_extra_bits": "1",
+      "low_and_high_precision_endpoints_identical": false
+    },
+    "a5": {
+      "old_over_new_width_first_stop": "951493897/951449391",
+      "old_over_new_width_eighth_iteration": "150200845617594368/1045878367",
+      "old_stop_over_new_eighth_width": "280831430490488904211687800832/1045878367",
+      "tight_width_ratio_for_extra_bits": "1",
+      "low_and_high_precision_endpoints_identical": true
+    }
+  },
+  "lambda_primary_over_confirmation_width": "5132346687488/178868737",
+  "a5_primary_over_confirmation_width": "28823501111296/1045878367"
+}

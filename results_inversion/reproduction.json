@@ -1,0 +1,42 @@
+{
+  "status": "fresh recomputations agreed",
+  "runs": [
+    {
+      "prime": 2,
+      "integration_bits": 192,
+      "order": "x",
+      "identical_endpoints": true
+    },
+    {
+      "prime": 2,
+      "integration_bits": 384,
+      "order": "y",
+      "identical_endpoints": true
+    },
+    {
+      "prime": 3,
+      "integration_bits": 192,
+      "order": "x",
+      "identical_endpoints": true
+    },
+    {
+      "prime": 3,
+      "integration_bits": 384,
+      "order": "y",
+      "identical_endpoints": true
+    },
+    {
+      "prime": 5,
+      "integration_bits": 192,
+      "order": "x",
+      "identical_endpoints": true
+    },
+    {
+      "prime": 5,
+      "integration_bits": 384,
+      "order": "y",
+      "identical_endpoints": true
+    }
+  ],
+  "validation": "validation.json"
+}

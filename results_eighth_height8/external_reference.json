@@ -1,0 +1,19 @@
+{
+  "source": "https://zenodo.org/records/15490636",
+  "download": "https://zenodo.org/records/15490636/files/MaassForms.txt",
+  "credit": "The LMFDB Collaboration and David Lowry-Duda, May 22, 2025, CC BY 4.0",
+  "byte_range": "970000-1232143",
+  "block_hash": "e3a40d6ec85c91db34e9b4f49c2391e2cb2fa69a8a4de268b8e60f78020b2ad8",
+  "full_line_hash_without_linebreak": "33e7d01c43ea11b3f63f57b15d235edff5da26800a40a7785c87358d34cec93e",
+  "label": "1.0.1.11.1",
+  "level": "1",
+  "R": "20.106695",
+  "odd": "1",
+  "fricke": "1",
+  "coefficients": {
+    "1": "1.000000",
+    "2": "0.858848",
+    "3": "0.187279",
+    "5": "-1.395548"
+  }
+}

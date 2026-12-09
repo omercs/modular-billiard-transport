@@ -1,0 +1,18 @@
+{
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "python": "3.10.16",
+  "packages": {
+    "numpy": "2.2.6",
+    "scipy": "1.15.3",
+    "python-flint": "0.9.0",
+    "mpmath": "1.3.0",
+    "matplotlib": "3.10.7"
+  },
+  "default_flint_threads": 1,
+  "polynomial_ritz_blas_cap": 8,
+  "polynomial_tile_workers": 16,
+  "blas_cap_per_tile_worker": 1,
+  "fourier_workers": 1,
+  "clock": "time.perf_counter (monotonic wall time)",
+  "same_host_serial_measured_runs": true
+}

@@ -1,0 +1,109 @@
+{
+  "status": "all checks passed",
+  "scope": "Implementation corroboration, not an independent formal proof.",
+  "prime_checks": [
+    {
+      "prime": 2,
+      "all_reported_intervals_identical": true,
+      "reverse_order_ball_overlap": true,
+      "geometry_subdivision_recheck": 16,
+      "quadrature_orders": [
+        49,
+        79
+      ],
+      "independent_quotient": -1.0683335510440428,
+      "quotient_difference": 0.0,
+      "mass_relative_difference": 6.542524405996037e-16,
+      "random_branch_points": 128,
+      "maximum_branch_difference": 8.43769498715119e-15,
+      "normalization_error_detected": true,
+      "outward_rational_endpoint_checks": true,
+      "interval_width_improvement": 8.371426135156621
+    },
+    {
+      "prime": 3,
+      "all_reported_intervals_identical": true,
+      "reverse_order_ball_overlap": true,
+      "geometry_subdivision_recheck": 16,
+      "quadrature_orders": [
+        49,
+        79
+      ],
+      "independent_quotient": -0.45619735455226174,
+      "quotient_difference": 1.1102230246251565e-16,
+      "mass_relative_difference": 1.250788270587781e-15,
+      "random_branch_points": 128,
+      "maximum_branch_difference": 8.43769498715119e-15,
+      "normalization_error_detected": true,
+      "outward_rational_endpoint_checks": true,
+      "interval_width_improvement": 1343.5308905567965
+    },
+    {
+      "prime": 5,
+      "all_reported_intervals_identical": true,
+      "reverse_order_ball_overlap": true,
+      "geometry_subdivision_recheck": 16,
+      "quadrature_orders": [
+        49,
+        79
+      ],
+      "independent_quotient": -0.29067255534576275,
+      "quotient_difference": 5.551115123125783e-17,
+      "mass_relative_difference": 1.1540405476649974e-15,
+      "random_branch_points": 128,
+      "maximum_branch_difference": 1.354472090042691e-14,
+      "normalization_error_detected": true,
+      "outward_rational_endpoint_checks": true
+    }
+  ],
+  "rejected_geometric_controls": [
+    {
+      "box": [
+        "1/5",
+        "6/25",
+        "6/5",
+        "31/25"
+      ],
+      "initial": [
+        5,
+        0,
+        0,
+        1
+      ],
+      "refusal": "Final modular region not uniform: (5, 0, 0, 1), cell 0,0."
+    },
+    {
+      "box": [
+        "41/200",
+        "6/25",
+        "6/5",
+        "31/25"
+      ],
+      "initial": [
+        1,
+        2,
+        0,
+        5
+      ],
+      "refusal": "Final modular region not uniform: (1, 2, 0, 5), cell 0,3."
+    }
+  ],
+  "complex_pole_returned_nonfinite": true,
+  "posthoc_numerical_comparison": [
+    {
+      "prime": 2,
+      "previous_numerical_value": -1.0683335512237258,
+      "inside_interval": true
+    },
+    {
+      "prime": 3,
+      "previous_numerical_value": -0.45619735450614385,
+      "inside_interval": true
+    },
+    {
+      "prime": 5,
+      "previous_numerical_value": -0.29067255498512573,
+      "inside_interval": true
+    }
+  ]
+}

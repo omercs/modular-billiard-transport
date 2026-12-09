@@ -1,0 +1,35 @@
+{
+  "arch": "arm64",
+  "os": "Darwin",
+  "release": "25.6.0",
+  "python": "3.10.16",
+  "python_flint": "0.9.0",
+  "flint": "3.6.0",
+  "workers": 1,
+  "blocks": [
+    [
+      22,
+      20
+    ],
+    [
+      20,
+      22
+    ],
+    [
+      20,
+      22
+    ],
+    [
+      22,
+      20
+    ]
+  ],
+  "source_sha256": {
+    "state8_fourier_interval.py": "8aa24ef36f17e1e0e5fb2923ad5f578c23f3578d03d4645a597e88a57e83297f",
+    "state8_fourier_refinement.py": "de7e8207c1f2fd5607b3314ad50d617e71a526dc5b2b762de90e52a8f953caca",
+    "state8_fixed_walls.py": "00cf8357aaf19cd177f71f9227db986f5b52f29901f559803c48016952c0fe5d",
+    "run_state8_fixed_walls.py": "991e4e75c26cc3ca5a6f4aa33151fc35dda86c1b9879d4299f89c002e0ebce62",
+    "run_state8_fourier_refinement.py": "8a14496ab4605e94cbea3d1c941d26270703f087cebdb09a2d86cc1b61d0202e",
+    "state8_fixed_walls_protocol.txt": "fcf0c58fb9c23eb3e4c487e981e6f053200a9b6deac3952ecf3e5f03aaecc0b3"
+  }
+}

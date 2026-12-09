@@ -1,0 +1,23 @@
+[
+  {
+    "box": [
+      "1/5",
+      "6/25",
+      "6/5",
+      "31/25"
+    ],
+    "reason": "Touches a parity boundary in the upward branch.",
+    "action": "Move x minimum to 41/200."
+  },
+  {
+    "box": [
+      "41/200",
+      "6/25",
+      "6/5",
+      "31/25"
+    ],
+    "reason": "The b=2 downward image crosses the unit circle after its first inversion and translation. A single branch word is not valid on the whole rectangle.",
+    "boundary": "y^2=1+(8/3)*x-x^2",
+    "action": "Reduce y maximum to 61/50; preserve positive distance from the branch boundary."
+  }
+]

@@ -1,0 +1,245 @@
+{
+  "addendum_sha256": "b21841629632752504106b3bf7d73bd7722747e8a800938d63ecdc8e68b9c31b",
+  "forecast_sha256": "2c99e58a927edf7e1b4256e2b63d31b52c164b9991aa65a672d217806f0eb36d",
+  "contour_sha256": "a9ee069e44136b81b6bba19372827bd02aeaa0632fdc11d50689d2c0d0803397",
+  "rows": [
+    {
+      "state": 1,
+      "cases": {
+        "no_prime": {
+          "slope": [
+            "-41.1543233630",
+            "47.2169092659"
+          ],
+          "sign": "unresolved",
+          "heldout_overlap": true,
+          "mellin_overlap": true,
+          "known_terms_interval": [
+            "-37.8984837172",
+            "43.9610696200"
+          ],
+          "unknown_radius_upper": "3.2558395249"
+        },
+        "one_prime": {
+          "slope": [
+            "-36.8200856323",
+            "45.4054217463"
+          ],
+          "sign": "unresolved",
+          "heldout_overlap": true,
+          "mellin_overlap": true,
+          "known_terms_interval": [
+            "-36.6545370693",
+            "45.2398731833"
+          ],
+          "unknown_radius_upper": "0.1655485429"
+        }
+      },
+      "series_tail_radius": "0.0000000000000076674066852"
+    },
+    {
+      "state": 2,
+      "cases": {
+        "no_prime": {
+          "slope": [
+            "-402.8708614490",
+            "409.9098296979"
+          ],
+          "sign": "unresolved",
+          "heldout_overlap": true,
+          "mellin_overlap": true,
+          "known_terms_interval": [
+            "-397.5732316158",
+            "404.6121998647"
+          ],
+          "unknown_radius_upper": "5.2976293702"
+        },
+        "one_prime": {
+          "slope": [
+            "-398.9167195771",
+            "404.4175194291"
+          ],
+          "sign": "unresolved",
+          "heldout_overlap": true,
+          "mellin_overlap": true,
+          "known_terms_interval": [
+            "-398.3770162079",
+            "403.8778160599"
+          ],
+          "unknown_radius_upper": "0.5397023713"
+        }
+      },
+      "series_tail_radius": "0.0000000000000779564386701"
+    },
+    {
+      "state": 3,
+      "cases": {
+        "no_prime": {
+          "slope": [
+            "-2075.4293228646",
+            "2083.1289504509"
+          ],
+          "sign": "unresolved",
+          "heldout_overlap": true,
+          "mellin_overlap": true,
+          "known_terms_interval": [
+            "-2067.6919037362",
+            "2075.3915313225"
+          ],
+          "unknown_radius_upper": "7.7374168393"
+        },
+        "one_prime": {
+          "slope": [
+            "-2068.9484194477",
+            "2076.4213696759"
+          ],
+          "sign": "unresolved",
+          "heldout_overlap": true,
+          "mellin_overlap": true,
+          "known_terms_interval": [
+            "-2067.9259432514",
+            "2075.3988934797"
+          ],
+          "unknown_radius_upper": "1.0224738921"
+        }
+      },
+      "series_tail_radius": "0.0000000000004172235954517"
+    },
+    {
+      "state": 4,
+      "cases": {
+        "no_prime": {
+          "slope": [
+            "-6874.1723738064",
+            "6882.3395280491"
+          ],
+          "sign": "unresolved",
+          "heldout_overlap": true,
+          "mellin_overlap": true,
+          "known_terms_interval": [
+            "-6862.8018827786",
+            "6870.9690370213"
+          ],
+          "unknown_radius_upper": "11.3704892056"
+        },
+        "one_prime": {
+          "slope": [
+            "-6868.0415508207",
+            "6872.3190754001"
+          ],
+          "sign": "unresolved",
+          "heldout_overlap": true,
+          "mellin_overlap": true,
+          "known_terms_interval": [
+            "-6866.5446102079",
+            "6870.8221347873"
+          ],
+          "unknown_radius_upper": "1.4969412216"
+        }
+      },
+      "series_tail_radius": "0.0000000000014304525707866"
+    },
+    {
+      "state": 5,
+      "cases": {
+        "no_prime": {
+          "slope": [
+            "-9571.9966006381",
+            "9580.2873959441"
+          ],
+          "sign": "unresolved",
+          "heldout_overlap": true,
+          "mellin_overlap": true,
+          "known_terms_interval": [
+            "-9558.9116854769",
+            "9567.2024807829"
+          ],
+          "unknown_radius_upper": "13.0849046075"
+        },
+        "one_prime": {
+          "slope": [
+            "-9559.8898143622",
+            "9576.1934070735"
+          ],
+          "sign": "unresolved",
+          "heldout_overlap": true,
+          "mellin_overlap": true,
+          "known_terms_interval": [
+            "-9558.2468242498",
+            "9574.5504169612"
+          ],
+          "unknown_radius_upper": "1.6429884382"
+        }
+      },
+      "series_tail_radius": "0.0000000000019920800668598"
+    },
+    {
+      "state": 6,
+      "cases": {
+        "no_prime": {
+          "slope": [
+            "-24095.8223466855",
+            "24104.4667158146"
+          ],
+          "sign": "unresolved",
+          "heldout_overlap": true,
+          "mellin_overlap": true,
+          "known_terms_interval": [
+            "-24074.6731157285",
+            "24083.3174848575"
+          ],
+          "unknown_radius_upper": "21.1492186215"
+        },
+        "one_prime": {
+          "slope": [
+            "-24080.2141720481",
+            "24086.1123660380"
+          ],
+          "sign": "unresolved",
+          "heldout_overlap": true,
+          "mellin_overlap": true,
+          "known_terms_interval": [
+            "-24078.0993038840",
+            "24083.9974978739"
+          ],
+          "unknown_radius_upper": "2.1148351286"
+        }
+      },
+      "series_tail_radius": "0.0000000000051941731484675"
+    },
+    {
+      "state": 7,
+      "cases": {
+        "no_prime": {
+          "slope": [
+            "-51103.0244566550",
+            "51111.9440492045"
+          ],
+          "sign": "unresolved",
+          "heldout_overlap": true,
+          "mellin_overlap": true,
+          "known_terms_interval": [
+            "-51068.0453306784",
+            "51076.9649232280"
+          ],
+          "unknown_radius_upper": "34.9791022520"
+        },
+        "one_prime": {
+          "slope": [
+            "-51084.5625422286",
+            "51104.5314519121"
+          ],
+          "sign": "unresolved",
+          "heldout_overlap": true,
+          "mellin_overlap": true,
+          "known_terms_interval": [
+            "-51082.0142023848",
+            "51101.9831120684"
+          ],
+          "unknown_radius_upper": "2.5483554634"
+        }
+      },
+      "series_tail_radius": "0.0000000000111331193413904"
+    }
+  ]
+}

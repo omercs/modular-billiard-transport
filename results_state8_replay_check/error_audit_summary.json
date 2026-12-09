@@ -1,0 +1,114 @@
+{
+  "grids": [
+    {
+      "modes": 20,
+      "rows": 20,
+      "probes": 6,
+      "tail": {
+        "largest_solver_bound_approx": 4.1536272626216014e-48,
+        "largest_audit_bound_approx": 4.791484658065851e-49,
+        "smallest_bound_ratio_approx": 8.668768782614178
+      },
+      "interpolation": {
+        "largest_solver_bound_approx": 3.749665797538321e-46,
+        "largest_audit_bound_approx": 6.550238008476275e-54,
+        "smallest_bound_ratio_approx": 57244725.95783695
+      },
+      "entire_probe_difference_within_analytic_allowance": 4,
+      "all_shifted_rejected": true,
+      "last_mode_precision_study": [
+        {
+          "row": 11,
+          "mode": 20,
+          "t": "7/19",
+          "original_bits": 384,
+          "increased_bits": 640,
+          "difference_below_analytic_allowance": true,
+          "old_radius_approx": 2.912916137312436e-71,
+          "new_radius_approx": 5.5030400822158026e-148,
+          "analytic_allowance_approx": 1.956567696826412e-96
+        },
+        {
+          "row": 20,
+          "mode": 20,
+          "t": "1",
+          "original_bits": 384,
+          "increased_bits": 640,
+          "difference_below_analytic_allowance": true,
+          "old_radius_approx": 1.2858880221107156e-64,
+          "new_radius_approx": 1.80583504875369e-141,
+          "analytic_allowance_approx": 2.0043628056665738e-91
+        }
+      ]
+    },
+    {
+      "modes": 22,
+      "rows": 22,
+      "probes": 6,
+      "tail": {
+        "largest_solver_bound_approx": 9.381711128353539e-53,
+        "largest_audit_bound_approx": 1.0344068748476643e-53,
+        "smallest_bound_ratio_approx": 9.06965272222806
+      },
+      "interpolation": {
+        "largest_solver_bound_approx": 9.191404409425484e-50,
+        "largest_audit_bound_approx": 4.01581156449715e-58,
+        "smallest_bound_ratio_approx": 228880371.04839623
+      },
+      "entire_probe_difference_within_analytic_allowance": 4,
+      "all_shifted_rejected": true,
+      "last_mode_precision_study": [
+        {
+          "row": 12,
+          "mode": 22,
+          "t": "7/19",
+          "original_bits": 416,
+          "increased_bits": 672,
+          "difference_below_analytic_allowance": true,
+          "old_radius_approx": 2.5643622136206775e-74,
+          "new_radius_approx": 3.261817375785039e-151,
+          "analytic_allowance_approx": 2.4802659152873936e-105
+        },
+        {
+          "row": 22,
+          "mode": 22,
+          "t": "1",
+          "original_bits": 416,
+          "increased_bits": 672,
+          "difference_below_analytic_allowance": true,
+          "old_radius_approx": 3.4705655221090155e-67,
+          "new_radius_approx": 4.024894725966666e-144,
+          "analytic_allowance_approx": 9.176785237376153e-100
+        }
+      ]
+    }
+  ],
+  "wall_controls": [
+    {
+      "x": "1/9",
+      "contains_zero": true,
+      "residual_endpoints_approx": [
+        -5.440257782958589e-56,
+        5.439593913802969e-56
+      ],
+      "shifted_endpoints_approx": [
+        -2.85195616738505e-24,
+        -2.85195616738505e-24
+      ],
+      "shift_excludes_zero": true
+    },
+    {
+      "x": "19/41",
+      "contains_zero": true,
+      "residual_endpoints_approx": [
+        -8.532195459509161e-50,
+        8.533194495238982e-50
+      ],
+      "shifted_endpoints_approx": [
+        9.988420140802273e-23,
+        9.988420140802273e-23
+      ],
+      "shift_excludes_zero": true
+    }
+  ]
+}

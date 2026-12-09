@@ -1,0 +1,99 @@
+{
+  "status": "fresh verification reproduced all reported endpoints",
+  "comparisons": [
+    {
+      "file": "isolation.json",
+      "fields": [
+        "lambda_interval",
+        "r_interval",
+        "second_eigenvalue_lower_decimal"
+      ],
+      "identical": true
+    },
+    {
+      "file": "hecke_p2.json",
+      "fields": [
+        "coefficient_interval"
+      ],
+      "identical": true
+    },
+    {
+      "file": "hecke_p3.json",
+      "fields": [
+        "coefficient_interval"
+      ],
+      "identical": true
+    }
+  ],
+  "python": "3.10.16 (main, Jun 11 2025, 15:51:44) [Clang 17.0.0 (clang-1700.0.13.5)]",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "source_hashes": {
+    "certify_isolation.py": "511ba3837337b00d3ce2ad6923c4ab88345912bb93cd9f74a818f0849dc07fa7",
+    "certify_hecke.py": "a38ea67743beeb981c258bff93644d31a3eadf86be0acb0601edf04bee5788dc",
+    "check_isolation.py": "70eceaa204c7e501e481e4a69868d920d18ac1fffc31a289a708da4d0839473f",
+    "certify_quasimode.py": "418077d6c318384329fc2d2e9b52f4478f0bcb77987dcf303408741b6d6e8661"
+  },
+  "fresh_validation": {
+    "status": "all checks passed",
+    "precision_checks": [
+      {
+        "precision": 512,
+        "lambda_and_r_intervals_identical": true
+      },
+      {
+        "precision": 1024,
+        "lambda_and_r_intervals_identical": true
+      }
+    ],
+    "coarse_rational_bound_also_isolates": true,
+    "rayleigh_energy_identity_checked": true,
+    "alternative_moment_formula_checked": true,
+    "prime_checks": [
+      {
+        "prime": 2,
+        "all_three_precisions_agree": true,
+        "split_rectangle_agreement": true,
+        "numerical_quotient": -1.0683335494712576,
+        "quotient_difference": 2.220446049250313e-16,
+        "relative_mass_error": 2.665061453782155e-14,
+        "quadrature_orders": [
+          61,
+          103
+        ],
+        "modular_reducer": "maass_experiment.pullback",
+        "sign_certified_negative": true,
+        "missing_sqrt_p_normalization_detected": true
+      },
+      {
+        "prime": 3,
+        "all_three_precisions_agree": true,
+        "split_rectangle_agreement": true,
+        "numerical_quotient": -0.4561969264750352,
+        "quotient_difference": 3.902433931557425e-14,
+        "relative_mass_error": 2.1625945282286508e-13,
+        "quadrature_orders": [
+          61,
+          103
+        ],
+        "modular_reducer": "maass_experiment.pullback",
+        "sign_certified_negative": true,
+        "missing_sqrt_p_normalization_detected": true
+      }
+    ],
+    "weak_comparison_cut_does_not_isolate": true,
+    "unsupported_prime_refusal": "Only primes 2 and 3 are covered by this finite experiment.",
+    "posthoc_numerical_comparison": [
+      {
+        "prime": 2,
+        "previous_numerical_coefficient": -1.0683335512237258,
+        "inside_certificate": true
+      },
+      {
+        "prime": 3,
+        "previous_numerical_coefficient": -0.45619735450614385,
+        "inside_certificate": true
+      }
+    ],
+    "scope": "Corroborating implementation tests, not an independent formal proof."
+  }
+}

@@ -1,0 +1,74 @@
+[
+  {
+    "file": "candidate_Y4_6x12.json",
+    "nx": 6,
+    "ny": 12,
+    "Y": 4.0,
+    "mu": 91.14173899557457,
+    "floating_residual_bound": 1.049678569660151,
+    "seconds": 0.004677833057940006
+  },
+  {
+    "file": "candidate_Y4_8x18.json",
+    "nx": 8,
+    "ny": 18,
+    "Y": 4.0,
+    "mu": 91.14134534865599,
+    "floating_residual_bound": 0.010550221872316128,
+    "seconds": 0.00781608372926712
+  },
+  {
+    "file": "candidate_Y4_10x24.json",
+    "nx": 10,
+    "ny": 24,
+    "Y": 4.0,
+    "mu": 91.14134533672488,
+    "floating_residual_bound": 0.0023053799550628424,
+    "seconds": 0.013526792172342539
+  },
+  {
+    "file": "candidate_Y4_12x30.json",
+    "nx": 12,
+    "ny": 30,
+    "Y": 4.0,
+    "mu": 91.14134533673979,
+    "floating_residual_bound": 0.0027854744871694203,
+    "seconds": 0.025751249864697456
+  },
+  {
+    "file": "candidate_Y5_6x12.json",
+    "nx": 6,
+    "ny": 12,
+    "Y": 5.0,
+    "mu": 91.14262155449774,
+    "floating_residual_bound": 1.7394283266653834,
+    "seconds": 0.0032114163041114807
+  },
+  {
+    "file": "candidate_Y5_8x18.json",
+    "nx": 8,
+    "ny": 18,
+    "Y": 5.0,
+    "mu": 91.14134664471803,
+    "floating_residual_bound": 0.08930440711446591,
+    "seconds": 0.006157583091408014
+  },
+  {
+    "file": "candidate_Y5_10x24.json",
+    "nx": 10,
+    "ny": 24,
+    "Y": 5.0,
+    "mu": 91.14134533686729,
+    "floating_residual_bound": 0.0024892204899709465,
+    "seconds": 0.011677499860525131
+  },
+  {
+    "file": "candidate_Y5_12x30.json",
+    "nx": 12,
+    "ny": 30,
+    "Y": 5.0,
+    "mu": 91.14134533634032,
+    "floating_residual_bound": 1.2389435229970251e-05,
+    "seconds": 0.021694875322282314
+  }
+]

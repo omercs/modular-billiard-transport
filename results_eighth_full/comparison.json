@@ -1,0 +1,65 @@
+{
+  "certificate_hash": "83c22731e32b3ed5082eb059098eef17a009dc005ee134e2ad8f1e9880d75510",
+  "local_interval": [
+    "0.857511889389",
+    "0.860183397515"
+  ],
+  "local_width": "1335754063/500000000000",
+  "width_ratio_exact": "667877031500/1860249",
+  "improvement_factor": 359025.60974364186,
+  "fourier_estimate": 0.8588476191915126,
+  "fourier_inside": true,
+  "fourier_minus_expectation_midpoint": -3.91138537839584e-11,
+  "fourier_distance_to_lower": 2.1750866456422057e-09,
+  "fourier_distance_to_upper": 5.265909354357794e-09,
+  "original_summary_hash": "d3ff64d4d7ee5a03c32aca9408ae9aa8ecc9bc94c77d22e04aec6c886afa71a5",
+  "local_source_hash": "10dc8e14b3cd5dbaa2190eee12f3b4fc23131b83aec3d285a926c95a394a341d",
+  "numerical_checks": {
+    "seed": 20261201082,
+    "interior_points": 2880,
+    "zero_region_points": 512,
+    "largest_coordinate_error": 4.652682298944613e-16,
+    "grids": [
+      {
+        "orders": [
+          61,
+          89
+        ],
+        "raw_patch_integrals": [
+          0.25273377778158024,
+          0.23356392519314384,
+          0.1474823624681139,
+          -0.027206606311204466,
+          0.138232287569617,
+          0.25273377778158024,
+          0.010697107763024169,
+          -0.02720660631120448,
+          0.23356392519314384
+        ],
+        "max_patch_error": 4.274358644806853e-15,
+        "mass": 1.0000000000000027,
+        "expectation": 0.8588476192306229
+      },
+      {
+        "orders": [
+          87,
+          127
+        ],
+        "raw_patch_integrals": [
+          0.2527337777815753,
+          0.23356392519313937,
+          0.14748236246811197,
+          -0.027206606311203856,
+          0.138232287569615,
+          0.2527337777815753,
+          0.010697107763023805,
+          -0.027206606311204,
+          0.23356392519313934
+        ],
+        "max_patch_error": 3.1363800445660672e-15,
+        "mass": 0.9999999999999766,
+        "expectation": 0.8588476192306299
+      }
+    ]
+  }
+}

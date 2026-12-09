@@ -1,0 +1,205 @@
+{
+  "state": 6,
+  "records": [
+    {
+      "config": {
+        "nx": 24,
+        "nt": 48,
+        "ceiling": 6.0,
+        "qx": 60,
+        "qt": 120
+      },
+      "r": 18.180917834548826,
+      "primes": [
+        {
+          "p": 2,
+          "coefficient": 0.37406334689481174,
+          "zero_extended": 0,
+          "residual": 4.2916738170859087e-10
+        },
+        {
+          "p": 3,
+          "coefficient": 0.10195871022097519,
+          "zero_extended": 0,
+          "residual": 5.119106196944687e-08
+        },
+        {
+          "p": 5,
+          "coefficient": 0.6373308774345962,
+          "zero_extended": 36,
+          "residual": 1.0718910485454964e-07
+        },
+        {
+          "p": 13,
+          "coefficient": 0.4787037128833419,
+          "zero_extended": 140,
+          "residual": 9.84562379809679e-08
+        },
+        {
+          "p": 37,
+          "coefficient": -0.10874153712627731,
+          "zero_extended": 329,
+          "residual": 7.360570373268383e-08
+        },
+        {
+          "p": 97,
+          "coefficient": -0.20086209039942074,
+          "zero_extended": 797,
+          "residual": 6.581658907713681e-08
+        }
+      ],
+      "max_hecke_holdout": 1.0718910485454964e-07,
+      "strong_PDE_holdout": 2.8212437347271804e-09
+    },
+    {
+      "config": {
+        "nx": 32,
+        "nt": 64,
+        "ceiling": 6.0,
+        "qx": 76,
+        "qt": 152
+      },
+      "r": 18.18091783453767,
+      "primes": [
+        {
+          "p": 2,
+          "coefficient": 0.37406334670976504,
+          "zero_extended": 0,
+          "residual": 3.771404698715022e-11
+        },
+        {
+          "p": 3,
+          "coefficient": 0.10195871017272212,
+          "zero_extended": 0,
+          "residual": 5.1264356382352806e-08
+        },
+        {
+          "p": 5,
+          "coefficient": 0.6373308777461159,
+          "zero_extended": 36,
+          "residual": 1.0731752926999163e-07
+        },
+        {
+          "p": 13,
+          "coefficient": 0.4787037130116785,
+          "zero_extended": 140,
+          "residual": 9.835125112929778e-08
+        },
+        {
+          "p": 37,
+          "coefficient": -0.10874153707665131,
+          "zero_extended": 329,
+          "residual": 7.367606660798732e-08
+        },
+        {
+          "p": 97,
+          "coefficient": -0.20086209050737666,
+          "zero_extended": 797,
+          "residual": 6.585833938291589e-08
+        }
+      ],
+      "max_hecke_holdout": 1.0731752926999163e-07,
+      "strong_PDE_holdout": 1.013015622219551e-11
+    },
+    {
+      "config": {
+        "nx": 24,
+        "nt": 48,
+        "ceiling": 8.0,
+        "qx": 60,
+        "qt": 120
+      },
+      "r": 18.18091783448949,
+      "primes": [
+        {
+          "p": 2,
+          "coefficient": 0.3740633676469617,
+          "zero_extended": 0,
+          "residual": 9.052053385186213e-08
+        },
+        {
+          "p": 3,
+          "coefficient": 0.10195868245338405,
+          "zero_extended": 0,
+          "residual": 7.928531791621323e-08
+        },
+        {
+          "p": 5,
+          "coefficient": 0.6373308122796373,
+          "zero_extended": 17,
+          "residual": 8.216452208372482e-08
+        },
+        {
+          "p": 13,
+          "coefficient": 0.4787037566528399,
+          "zero_extended": 87,
+          "residual": 8.233426644117919e-08
+        },
+        {
+          "p": 37,
+          "coefficient": -0.10874155519132157,
+          "zero_extended": 260,
+          "residual": 6.275818903842531e-08
+        },
+        {
+          "p": 97,
+          "coefficient": -0.20086209285831325,
+          "zero_extended": 594,
+          "residual": 6.511473632022957e-08
+        }
+      ],
+      "max_hecke_holdout": 9.052053385186213e-08,
+      "strong_PDE_holdout": 4.2547278102716317e-07
+    },
+    {
+      "config": {
+        "nx": 32,
+        "nt": 64,
+        "ceiling": 8.0,
+        "qx": 76,
+        "qt": 152
+      },
+      "r": 18.180917834695848,
+      "primes": [
+        {
+          "p": 2,
+          "coefficient": 0.3740633467104896,
+          "zero_extended": 0,
+          "residual": 5.3327322314749225e-11
+        },
+        {
+          "p": 3,
+          "coefficient": 0.10195869761645675,
+          "zero_extended": 0,
+          "residual": 4.2040925634572985e-11
+        },
+        {
+          "p": 5,
+          "coefficient": 0.6373308293210375,
+          "zero_extended": 17,
+          "residual": 2.8298390078967417e-11
+        },
+        {
+          "p": 13,
+          "coefficient": 0.4787037296467686,
+          "zero_extended": 87,
+          "residual": 3.784500342326369e-11
+        },
+        {
+          "p": 37,
+          "coefficient": -0.10874155647521967,
+          "zero_extended": 260,
+          "residual": 3.8345290761786897e-11
+        },
+        {
+          "p": 97,
+          "coefficient": -0.20086206809753845,
+          "zero_extended": 594,
+          "residual": 3.7050992512892087e-11
+        }
+      ],
+      "max_hecke_holdout": 5.3327322314749225e-11,
+      "strong_PDE_holdout": 5.286799987578653e-11
+    }
+  ]
+}

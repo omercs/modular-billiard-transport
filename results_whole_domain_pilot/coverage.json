@@ -1,0 +1,25 @@
+{
+  "status": "exact identities passed",
+  "patch_count": 9,
+  "circle_numerators": {
+    "(2, 0, 0, 1)": "4*x^2 + 4*y^2 - 1",
+    "(2, -1, 0, 1)": "4*x^2 - 4*x + 4*y^2",
+    "(0, -2, 1, 0)": "-x^4 - 2*x^2*y^2 + 4*x^2 - y^4 + 4*y^2",
+    "(1, -2, 1, 0)": "-4*x^3 + 4*x^2 - 4*x*y^2 + 4*y^2",
+    "(1, 0, 0, 2)": "4*x^2 + 4*y^2 - 16",
+    "(-1, -1, 1, -1)": "4*x^3 - 8*x^2 + 4*x*y^2 + 4*x",
+    "(0, -2, 1, -1)": "-x^4 + 4*x^3 - 2*x^2*y^2 - 2*x^2 + 4*x*y^2 - 4*x - y^4 + 2*y^2 + 3",
+    "(1, -1, 0, 2)": "4*x^2 - 8*x + 4*y^2 - 12"
+  },
+  "radicand_differences": {
+    "a^2-g^2": "4*x - 1",
+    "b^2-a^2": "-4*x + 4",
+    "b^2-g^2": "3",
+    "c^2-g^2": "-2*x + 2",
+    "d^2-c^2": "4*x"
+  },
+  "source_cutoff": "y>5 gives zero",
+  "upward_cutoff": "y>5/2 gives zero",
+  "downward_height_bound_squared": "16/3 < 25",
+  "analytic_counting_argument": "whole_domain_proof.txt; identities do not replace its inequalities"
+}

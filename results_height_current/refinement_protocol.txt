@@ -1,0 +1,8 @@
+Higher-block refinement after the primary twenty-mode calculation.
+The primary instantaneous bounds at nonzero time include zero. As a
+separate error check, directly resolve odd modes 21–40 from the published
+series, then bound the entire remaining spectrum by the same trace and
+charge inequalities. Keep the detector, packets, time samples and
+denominator convention fixed. Enclose J-J20 as the computed correction
+through forty plus the high-mode error. The original twenty-mode results
+and their limitations stay in current.json.

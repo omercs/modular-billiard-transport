@@ -1,0 +1,59 @@
+{'depth': 0, 'iteration': 0, 'lambda_width': 0.4370700758881867, 'a5_width': 0.10700489033479244}
+{'depth': 0, 'iteration': 1, 'lambda_width': 0.0034831873199436814, 'a5_width': 0.0002528186892050144}
+{'depth': 0, 'iteration': 2, 'lambda_width': 1.0223938218256734e-07, 'a5_width': 7.150743601413989e-09}
+{'depth': 0, 'iteration': 3, 'lambda_width': 3.4479327154487714e-15, 'a5_width': 5.244445548611954e-13}
+{'depth': 0, 'iteration': 4, 'lambda_width': 3.4039103022150422e-15, 'a5_width': 5.244414801315969e-13}
+{'depth': 1, 'iteration': 0, 'lambda_width': 1.7019551544162436e-15, 'a5_width': 5.244414801315969e-13}
+{'depth': 1, 'iteration': 1, 'lambda_width': 1.701955157724966e-15, 'a5_width': 5.244414801315969e-13}
+{'depth': 1, 'iteration': 2, 'lambda_width': 1.7019551610336885e-15, 'a5_width': 5.244414801315969e-13}
+{'depth': 2, 'iteration': 0, 'lambda_width': 8.509775805168442e-16, 'a5_width': 5.244414801315969e-13}
+{'depth': 2, 'iteration': 1, 'lambda_width': 8.509775854799279e-16, 'a5_width': 5.244414801315969e-13}
+{'depth': 2, 'iteration': 2, 'lambda_width': 8.509775871342891e-16, 'a5_width': 5.244414801315969e-13}
+{'depth': 3, 'iteration': 0, 'lambda_width': 4.254887943943252e-16, 'a5_width': 5.244414801315969e-13}
+{'depth': 3, 'iteration': 1, 'lambda_width': 4.254887943943252e-16, 'a5_width': 5.244414801315969e-13}
+{'depth': 3, 'iteration': 2, 'lambda_width': 4.254887943943252e-16, 'a5_width': 5.244414801315969e-13}
+{'depth': 4, 'iteration': 0, 'lambda_width': 2.127443980243432e-16, 'a5_width': 5.244414801315969e-13}
+{'depth': 4, 'iteration': 1, 'lambda_width': 2.127443980243432e-16, 'a5_width': 5.244414801315969e-13}
+{'depth': 4, 'iteration': 2, 'lambda_width': 2.127443984379335e-16, 'a5_width': 5.244414801315969e-13}
+{'depth': 5, 'iteration': 0, 'lambda_width': 1.0637219921896675e-16, 'a5_width': 5.244414801315969e-13}
+{'depth': 5, 'iteration': 1, 'lambda_width': 1.063721990121716e-16, 'a5_width': 5.244414801315969e-13}
+{'depth': 5, 'iteration': 2, 'lambda_width': 1.0637219942576191e-16, 'a5_width': 5.244414801315969e-13}
+{'depth': 6, 'iteration': 0, 'lambda_width': 5.3186100023073683e-17, 'a5_width': 5.244414801315969e-13}
+{'depth': 6, 'iteration': 1, 'lambda_width': 5.318610012647126e-17, 'a5_width': 5.244414801315969e-13}
+{'depth': 6, 'iteration': 2, 'lambda_width': 5.318610043666399e-17, 'a5_width': 5.244414801315969e-13}
+{'depth': 7, 'iteration': 0, 'lambda_width': 2.659305032172957e-17, 'a5_width': 5.244414801315969e-13}
+{'depth': 7, 'iteration': 1, 'lambda_width': 2.659305037342836e-17, 'a5_width': 5.244414801315969e-13}
+{'depth': 7, 'iteration': 2, 'lambda_width': 2.6593050528524724e-17, 'a5_width': 5.244414801315969e-13}
+{'depth': 8, 'iteration': 0, 'lambda_width': 1.329652531596115e-17, 'a5_width': 5.244414801315969e-13}
+{'depth': 8, 'iteration': 1, 'lambda_width': 1.3296525367659939e-17, 'a5_width': 5.244414801315969e-13}
+{'depth': 8, 'iteration': 2, 'lambda_width': 1.3296525419358727e-17, 'a5_width': 5.244414801315969e-13}
+{'depth': 9, 'iteration': 0, 'lambda_width': 6.648262748453455e-18, 'a5_width': 5.244414801315969e-13}
+{'depth': 9, 'iteration': 1, 'lambda_width': 6.648262761378152e-18, 'a5_width': 5.244414801315969e-13}
+{'depth': 9, 'iteration': 2, 'lambda_width': 6.648262787227546e-18, 'a5_width': 5.244414801315969e-13}
+{'depth': 10, 'iteration': 0, 'lambda_width': 3.3241314130008186e-18, 'a5_width': 5.244414801315969e-13}
+{'depth': 10, 'iteration': 1, 'lambda_width': 3.324131419463167e-18, 'a5_width': 5.244414801315969e-13}
+{'depth': 10, 'iteration': 2, 'lambda_width': 3.3241314388502127e-18, 'a5_width': 5.244414801315969e-13}
+{'depth': 11, 'iteration': 0, 'lambda_width': 1.6620649471744564e-18, 'a5_width': 5.244414801315969e-13}
+{'depth': 11, 'iteration': 1, 'lambda_width': 1.6620649536368049e-18, 'a5_width': 5.244414801315969e-13}
+{'depth': 11, 'iteration': 2, 'lambda_width': 1.6620649600991534e-18, 'a5_width': 5.244414801315969e-13}
+{'depth': 12, 'iteration': 0, 'lambda_width': 8.31032483280751e-19, 'a5_width': 5.244414801315969e-13}
+{'depth': 12, 'iteration': 1, 'lambda_width': 8.310324881275124e-19, 'a5_width': 5.244414801315969e-13}
+{'depth': 12, 'iteration': 2, 'lambda_width': 8.310324897430995e-19, 'a5_width': 5.244414801315969e-13}
+{'depth': 13, 'iteration': 0, 'lambda_width': 4.155162464871369e-19, 'a5_width': 5.244414801315969e-13}
+{'depth': 13, 'iteration': 1, 'lambda_width': 4.155162489105176e-19, 'a5_width': 5.244414801315969e-13}
+{'depth': 13, 'iteration': 2, 'lambda_width': 4.1551624971831116e-19, 'a5_width': 5.244414801315969e-13}
+{'depth': 14, 'iteration': 0, 'lambda_width': 2.0775812607084593e-19, 'a5_width': 5.244414801315969e-13}
+{'depth': 14, 'iteration': 1, 'lambda_width': 2.077581268786395e-19, 'a5_width': 5.244414801315969e-13}
+{'depth': 14, 'iteration': 2, 'lambda_width': 2.0775812768643307e-19, 'a5_width': 5.244414801315969e-13}
+{'depth': 15, 'iteration': 0, 'lambda_width': 1.0387906424711332e-19, 'a5_width': 5.244414801315969e-13}
+{'depth': 15, 'iteration': 1, 'lambda_width': 1.0387906485295849e-19, 'a5_width': 5.244414801315969e-13}
+{'depth': 15, 'iteration': 2, 'lambda_width': 1.0387906505490688e-19, 'a5_width': 5.244414801315969e-13}
+{'depth': 16, 'iteration': 0, 'lambda_width': 5.1939532729401833e-20, 'a5_width': 5.244414801315969e-13}
+{'depth': 16, 'iteration': 1, 'lambda_width': 5.193953303232442e-20, 'a5_width': 5.244414801315969e-13}
+{'depth': 16, 'iteration': 2, 'lambda_width': 5.1939533133298617e-20, 'a5_width': 5.244414801315969e-13}
+Traceback (most recent call last):
+  File "/private/var/folders/7w/yst88vg52gbfjm573m_hv9sh0000gn/T/state8-fourier-ayq6913a/state8_fourier_interval.py", line 209, in <module>
+    result=run(args.modes,args.nodes,args.bits,args.trace)
+  File "/private/var/folders/7w/yst88vg52gbfjm573m_hv9sh0000gn/T/state8-fourier-ayq6913a/state8_fourier_interval.py", line 178, in run
+    raise ArithmeticError(f'Contraction stalled: {history[-1]}')
+ArithmeticError: Contraction stalled: {'depth': 16, 'iteration': 2, 'lambda_width': 5.1939533133298617e-20, 'a5_width': 5.244414801315969e-13}

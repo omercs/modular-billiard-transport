@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+title: "Hecke symmetry and certified cusp transport in a quantum cosmological billiard"
+message: "If you use these verification scripts or certified enclosures, please cite this archive."
+type: software
+authors:
+  - family-names: "YOUR_LAST_NAME"
+    given-names: "Omer"
+version: "1.0.0"
+date-released: "2026-12-09"
+license: "MIT"
+keywords:
+  - "quantum cosmology"
+  - "BKL billiard"
+  - "Maass cusp forms"
+  - "Hecke operators"
+  - "interval arithmetic"
+  - "python-flint"

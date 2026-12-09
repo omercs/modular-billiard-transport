@@ -1,0 +1,31 @@
+{
+  "trials": [
+    {
+      "path": "results_eighth_richer/candidate_eight_Y7_22x60.json",
+      "sha256": "ff5081bb3d3578da601c40192c4a1c3b99fb9a1376d90d711a59da9f44669d1d",
+      "byte_identical": true,
+      "initial_constructor_warnings": [],
+      "final_constructor": "eighth_richer_trial.py",
+      "constructor_sha256": "575ec5bf8aa2a1fc0ab8ba6f1ea35de433c03a39829e44754b43f61f6b5ad511",
+      "final_constructor_warnings": []
+    },
+    {
+      "path": "results_eighth_richer/candidate_eight_Y7_22x60_residual_fit.json",
+      "sha256": "05cf15785568cfd6228b118f06ee57df11c40ae1363f8ef2a17a9ad48144181e",
+      "byte_identical": true,
+      "initial_constructor_warnings": [
+        "divide by zero encountered in matmul",
+        "invalid value encountered in matmul",
+        "overflow encountered in matmul"
+      ],
+      "final_constructor": "eighth_residual_fit.py",
+      "constructor_sha256": "17b90337cce85fc1490bb892b300dc8295c49ff6eeb9ded8da4e27cea016df19",
+      "final_constructor_warnings": []
+    }
+  ],
+  "original_fit_constructor_sha256": "9986ccbbef8a9e4529478e0846f847012aeece8a1f7e63e6a46bfc1278560a39",
+  "python": "3.10.16",
+  "numpy": "2.2.6",
+  "scipy": "1.15.3",
+  "python_flint": "0.9.0"
+}

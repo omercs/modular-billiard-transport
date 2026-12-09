@@ -1,0 +1,7 @@
+{
+  "role": "comparison only; no reference input to either certificate",
+  "source": "https://www.lmfdb.org/ModularForm/GL2/Q/Maass/1.1",
+  "stored_reference_r": "9.533695261353557554344235235928770",
+  "inside_new_r_interval": true,
+  "note": "Published reference is corroboration, not part of the proof."
+}

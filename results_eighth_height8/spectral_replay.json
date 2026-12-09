@@ -1,0 +1,8 @@
+{
+  "candidate_sha256": "6a6798a407429af7e64f7882ff9230ad5b68e2fc3443b07b58c3f61586d22eaa",
+  "reproduced": {
+    "screen.json": "0ca317bf9a88d8166390d68b81fe25eaf0bbb38880c24ee03a2776d6a8647a1b",
+    "bands.json": "b27426d0fe429abe99cf8ffb6de8ae698f34f7c74796f6724e8796ede029ab98"
+  },
+  "identical": true
+}

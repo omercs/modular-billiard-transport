@@ -1,0 +1,138 @@
+{
+  "shift12_direct": {
+    "seconds": 4.173470832873136,
+    "rows": [
+      {
+        "state": 1,
+        "paired_seconds": 0.5961042093113065
+      },
+      {
+        "state": 2,
+        "paired_seconds": 0.5992342908866704
+      },
+      {
+        "state": 3,
+        "paired_seconds": 0.5946317501366138
+      },
+      {
+        "state": 4,
+        "paired_seconds": 0.5921011660248041
+      },
+      {
+        "state": 5,
+        "paired_seconds": 0.5971619170159101
+      },
+      {
+        "state": 6,
+        "paired_seconds": 0.5982098751701415
+      },
+      {
+        "state": 7,
+        "paired_seconds": 0.5952782919630408
+      }
+    ]
+  },
+  "shift12_analytic": {
+    "seconds": 4.968253832776099,
+    "rows": [
+      {
+        "state": 1,
+        "paired_seconds": 0.7040794165804982
+      },
+      {
+        "state": 2,
+        "paired_seconds": 0.6987752909772098
+      },
+      {
+        "state": 3,
+        "paired_seconds": 0.7068055830895901
+      },
+      {
+        "state": 4,
+        "paired_seconds": 0.7027604579925537
+      },
+      {
+        "state": 5,
+        "paired_seconds": 0.7116268747486174
+      },
+      {
+        "state": 6,
+        "paired_seconds": 0.7049152911640704
+      },
+      {
+        "state": 7,
+        "paired_seconds": 0.7385538341477513
+      }
+    ]
+  },
+  "shift4_direct": {
+    "seconds": 4.246865083929151,
+    "rows": [
+      {
+        "state": 1,
+        "paired_seconds": 0.6053903340362012
+      },
+      {
+        "state": 2,
+        "paired_seconds": 0.6094658328220248
+      },
+      {
+        "state": 3,
+        "paired_seconds": 0.6064650830812752
+      },
+      {
+        "state": 4,
+        "paired_seconds": 0.6073780418373644
+      },
+      {
+        "state": 5,
+        "paired_seconds": 0.6050578746944666
+      },
+      {
+        "state": 6,
+        "paired_seconds": 0.6047251247800887
+      },
+      {
+        "state": 7,
+        "paired_seconds": 0.6076437081210315
+      }
+    ]
+  },
+  "shift4_analytic": {
+    "seconds": 4.992086249869317,
+    "rows": [
+      {
+        "state": 1,
+        "paired_seconds": 0.7066538338549435
+      },
+      {
+        "state": 2,
+        "paired_seconds": 0.7110057501122355
+      },
+      {
+        "state": 3,
+        "paired_seconds": 0.7118053338490427
+      },
+      {
+        "state": 4,
+        "paired_seconds": 0.7115163751877844
+      },
+      {
+        "state": 5,
+        "paired_seconds": 0.71820595767349
+      },
+      {
+        "state": 6,
+        "paired_seconds": 0.7182357502169907
+      },
+      {
+        "state": 7,
+        "paired_seconds": 0.7139689172618091
+      }
+    ]
+  },
+  "total_seconds": 18.383725290652364,
+  "machine": "arm64",
+  "python": "3.10.16",
+  "python_flint": "0.9.0"
+}

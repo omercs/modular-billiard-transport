@@ -1,0 +1,12 @@
+{
+  "identical": true,
+  "hashes": {
+    "certificate.json": "f24f43f0d65e31f48468950a3d1bba9fae5c20186b031c0f40096752003f8c9d",
+    "comparison.json": "a9a3ee3934552540295388ff82111acf3cc3dee23c50c86869bad531eedba48b",
+    "weighted_traces.json": "7ef7f52eb4920fde34f35b61a53416f9c7c835597a4043eefd35769fe8344de1",
+    "holdout_points.npz": "4c6212bba1408d741a2ce8fcd89bdd41b45846dda69f45c27f67bcf2ec95dd49",
+    "eight_state_summary.json": "928923b7ca6b8ccae328bd284633e8a0950930e80d393fe8082ed7ab6567d8e9"
+  },
+  "tiles": 356,
+  "verified": true
+}

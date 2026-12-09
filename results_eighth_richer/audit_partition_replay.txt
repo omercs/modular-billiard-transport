@@ -1,0 +1,1 @@
+Verified 9 branch Jacobians, 7 interfaces, 23 vertices, 30 invalid covers and the rational endpoint transfer.

@@ -1,0 +1,610 @@
+[
+  {
+    "file": "candidate_Y4_6x12.json",
+    "Y": 4.0,
+    "nx": 6,
+    "ny": 12,
+    "count": 1,
+    "method": "generalized",
+    "threshold": 1e-11,
+    "status": "candidate",
+    "conditioning": {},
+    "mus": [
+      91.14173899557457
+    ],
+    "floating_residual_bounds": [
+      1.049678569660151
+    ],
+    "seconds": 0.004556416999548674
+  },
+  {
+    "file": "candidate_Y4_8x18.json",
+    "Y": 4.0,
+    "nx": 8,
+    "ny": 18,
+    "count": 1,
+    "method": "generalized",
+    "threshold": 1e-11,
+    "status": "candidate",
+    "conditioning": {},
+    "mus": [
+      91.14134534865599
+    ],
+    "floating_residual_bounds": [
+      0.010550221872316128
+    ],
+    "seconds": 0.007508416660130024
+  },
+  {
+    "file": "candidate_Y4_10x24.json",
+    "Y": 4.0,
+    "nx": 10,
+    "ny": 24,
+    "count": 1,
+    "method": "generalized",
+    "threshold": 1e-11,
+    "status": "candidate",
+    "conditioning": {},
+    "mus": [
+      91.14134533672488
+    ],
+    "floating_residual_bounds": [
+      0.0023053799550628424
+    ],
+    "seconds": 0.013252040836960077
+  },
+  {
+    "file": "candidate_Y4_12x30.json",
+    "Y": 4.0,
+    "nx": 12,
+    "ny": 30,
+    "count": 1,
+    "method": "generalized",
+    "threshold": 1e-11,
+    "status": "candidate",
+    "conditioning": {},
+    "mus": [
+      91.14134533673979
+    ],
+    "floating_residual_bounds": [
+      0.0027854744871694203
+    ],
+    "seconds": 0.025798500049859285
+  },
+  {
+    "file": "candidate_Y5_6x12.json",
+    "Y": 5.0,
+    "nx": 6,
+    "ny": 12,
+    "count": 1,
+    "method": "generalized",
+    "threshold": 1e-11,
+    "status": "candidate",
+    "conditioning": {},
+    "mus": [
+      91.14262155449774
+    ],
+    "floating_residual_bounds": [
+      1.7394283266653834
+    ],
+    "seconds": 0.0029852078296244144
+  },
+  {
+    "file": "candidate_Y5_8x18.json",
+    "Y": 5.0,
+    "nx": 8,
+    "ny": 18,
+    "count": 1,
+    "method": "generalized",
+    "threshold": 1e-11,
+    "status": "candidate",
+    "conditioning": {},
+    "mus": [
+      91.14134664471803
+    ],
+    "floating_residual_bounds": [
+      0.08930440711446591
+    ],
+    "seconds": 0.006104041822254658
+  },
+  {
+    "file": "candidate_Y5_10x24.json",
+    "Y": 5.0,
+    "nx": 10,
+    "ny": 24,
+    "count": 1,
+    "method": "generalized",
+    "threshold": 1e-11,
+    "status": "candidate",
+    "conditioning": {},
+    "mus": [
+      91.14134533686729
+    ],
+    "floating_residual_bounds": [
+      0.0024892204899709465
+    ],
+    "seconds": 0.011309290770441294
+  },
+  {
+    "file": "candidate_Y5_12x30.json",
+    "Y": 5.0,
+    "nx": 12,
+    "ny": 30,
+    "count": 1,
+    "method": "generalized",
+    "threshold": 1e-11,
+    "status": "candidate",
+    "conditioning": {},
+    "mus": [
+      91.14134533634032
+    ],
+    "floating_residual_bounds": [
+      1.2389435229970251e-05
+    ],
+    "seconds": 0.021680292207747698
+  },
+  {
+    "file": "candidate_Y5_14x36_states1.json",
+    "Y": 5.0,
+    "nx": 14,
+    "ny": 36,
+    "count": 1,
+    "method": "generalized",
+    "threshold": 1e-11,
+    "status": "construction failed",
+    "error": "The leading minor of order 389 of B is not positive definite. The factorization of B could not be completed and no eigenvalues or eigenvectors were computed.",
+    "seconds": 0.039369792211800814
+  },
+  {
+    "file": "candidate_Y5_16x42_states1.json",
+    "Y": 5.0,
+    "nx": 16,
+    "ny": 42,
+    "count": 1,
+    "method": "generalized",
+    "threshold": 1e-11,
+    "status": "construction failed",
+    "error": "The leading minor of order 123 of B is not positive definite. The factorization of B could not be completed and no eigenvalues or eigenvectors were computed.",
+    "seconds": 0.07276470819488168
+  },
+  {
+    "file": "candidate_Y5_12x30_states6.json",
+    "Y": 5.0,
+    "nx": 12,
+    "ny": 30,
+    "count": 6,
+    "method": "generalized",
+    "threshold": 1e-11,
+    "status": "candidate",
+    "conditioning": {},
+    "mus": [
+      91.14134533634072,
+      148.4321316727233,
+      206.4167955863831,
+      260.6874057007436,
+      277.2813643987432,
+      330.7957740785082
+    ],
+    "floating_residual_bounds": [
+      1.2389431352457677e-05,
+      0.0004601936130652916,
+      0.002569581136884482,
+      0.01895412338239112,
+      0.022534524695175872,
+      0.1073838500058834
+    ],
+    "seconds": 0.02676716586574912
+  },
+  {
+    "file": "candidate_Y6_12x30_states6.json",
+    "Y": 6.0,
+    "nx": 12,
+    "ny": 30,
+    "count": 6,
+    "method": "generalized",
+    "threshold": 1e-11,
+    "status": "candidate",
+    "conditioning": {},
+    "mus": [
+      91.14134533632426,
+      148.4321316732523,
+      206.4167956221758,
+      260.6874058658925,
+      277.2813661214595,
+      330.7957894148597
+    ],
+    "floating_residual_bounds": [
+      0.00019098535206550965,
+      0.0028341840951177887,
+      0.023610177920856065,
+      0.048612187531893274,
+      0.16779412665629198,
+      0.4680469521988408
+    ],
+    "seconds": 0.026494916062802076
+  },
+  {
+    "file": "candidate_Y6_12x36_states6.json",
+    "Y": 6.0,
+    "nx": 12,
+    "ny": 36,
+    "count": 6,
+    "method": "generalized",
+    "threshold": 1e-11,
+    "status": "candidate",
+    "conditioning": {},
+    "mus": [
+      91.14134533645009,
+      148.43213167269136,
+      206.41679558597627,
+      260.68740568945407,
+      277.2813643810591,
+      330.7957733111451
+    ],
+    "floating_residual_bounds": [
+      1.1311731020888112e-05,
+      5.8401138461284076e-05,
+      0.0002708417936376538,
+      0.0014483176416342336,
+      0.005484208925086976,
+      0.011214696283587048
+    ],
+    "seconds": 0.038731958251446486
+  },
+  {
+    "file": "candidate_Y6_14x36_states6.json",
+    "Y": 6.0,
+    "nx": 14,
+    "ny": 36,
+    "count": 6,
+    "method": "generalized",
+    "threshold": 1e-11,
+    "status": "candidate",
+    "conditioning": {},
+    "mus": [
+      91.14134533634035,
+      148.43213167273294,
+      206.41679558596311,
+      260.68740568941496,
+      277.2813643811396,
+      330.7957733110976
+    ],
+    "floating_residual_bounds": [
+      1.4803157303647e-05,
+      4.1838694280162104e-05,
+      0.00025253055291080524,
+      0.0012402635637028458,
+      0.005318095030490473,
+      0.011095100599723113
+    ],
+    "seconds": 0.05007512494921684
+  },
+  {
+    "file": "candidate_Y6_16x42_states6.json",
+    "Y": 6.0,
+    "nx": 16,
+    "ny": 42,
+    "count": 6,
+    "method": "generalized",
+    "threshold": 1e-11,
+    "status": "construction failed",
+    "error": "The leading minor of order 534 of B is not positive definite. The factorization of B could not be completed and no eigenvalues or eigenvectors were computed.",
+    "seconds": 0.061426708009094
+  },
+  {
+    "file": "candidate_Y7_12x36_states6.json",
+    "Y": 7.0,
+    "nx": 12,
+    "ny": 36,
+    "count": 6,
+    "method": "generalized",
+    "threshold": 1e-11,
+    "status": "candidate",
+    "conditioning": {},
+    "mus": [
+      91.14134533640707,
+      148.43213167268664,
+      206.41679558700207,
+      260.6874057150502,
+      277.28136439801,
+      330.79577421757784
+    ],
+    "floating_residual_bounds": [
+      1.939509219238334e-05,
+      0.0007920293503566193,
+      0.005530105396566012,
+      0.024651562770222363,
+      0.021211838836160055,
+      0.15031893314478473
+    ],
+    "seconds": 0.04085083305835724
+  },
+  {
+    "file": "candidate_Y7_16x42_states6.json",
+    "Y": 7.0,
+    "nx": 16,
+    "ny": 42,
+    "count": 6,
+    "method": "generalized",
+    "threshold": 1e-11,
+    "status": "construction failed",
+    "error": "The leading minor of order 458 of B is not positive definite. The factorization of B could not be completed and no eigenvalues or eigenvectors were computed.",
+    "seconds": 0.062354084104299545
+  },
+  {
+    "file": "candidate_Y7_18x48_states6.json",
+    "Y": 7.0,
+    "nx": 18,
+    "ny": 48,
+    "count": 6,
+    "method": "generalized",
+    "threshold": 1e-11,
+    "status": "construction failed",
+    "error": "The leading minor of order 184 of B is not positive definite. The factorization of B could not be completed and no eigenvalues or eigenvectors were computed.",
+    "seconds": 0.12755341734737158
+  },
+  {
+    "file": "candidate_svd_Y6_16x42_states6.json",
+    "Y": 6.0,
+    "nx": 16,
+    "ny": 42,
+    "count": 6,
+    "method": "svd",
+    "threshold": 1e-11,
+    "status": "candidate",
+    "conditioning": {
+      "svd_threshold": 1e-11,
+      "retained": 672,
+      "total": 672,
+      "smallest_relative_singular": 9.778207451402648e-10
+    },
+    "mus": [
+      91.14134533624576,
+      148.43213167286405,
+      206.41679558608791,
+      260.6874056894268,
+      277.28136437989565,
+      330.7957733060423
+    ],
+    "floating_residual_bounds": [
+      2.6275837324308076e-05,
+      9.232098666149113e-06,
+      2.4022685901389896e-05,
+      8.71714449225869e-05,
+      0.0001456222948512421,
+      0.0009743919247395449
+    ],
+    "seconds": 0.6592055410146713
+  },
+  {
+    "file": "candidate_svd_Y6_18x48_states6.json",
+    "Y": 6.0,
+    "nx": 18,
+    "ny": 48,
+    "count": 6,
+    "method": "svd",
+    "threshold": 1e-11,
+    "status": "candidate",
+    "conditioning": {
+      "svd_threshold": 1e-11,
+      "retained": 864,
+      "total": 864,
+      "smallest_relative_singular": 5.943115126900224e-11
+    },
+    "mus": [
+      91.14134533616735,
+      148.43213167280143,
+      206.41679558593484,
+      260.68740568934516,
+      277.2813643799983,
+      330.79577330608686
+    ],
+    "floating_residual_bounds": [
+      0.00013700346574953547,
+      0.00020778786103374546,
+      0.00011009944329526347,
+      0.00020316300863376186,
+      0.00046693980488658586,
+      0.0010731224655938425
+    ],
+    "seconds": 1.2756269169040024
+  },
+  {
+    "file": "candidate_svd_Y7_18x48_states6.json",
+    "Y": 7.0,
+    "nx": 18,
+    "ny": 48,
+    "count": 6,
+    "method": "svd",
+    "threshold": 1e-11,
+    "status": "candidate",
+    "conditioning": {
+      "svd_threshold": 1e-11,
+      "retained": 864,
+      "total": 864,
+      "smallest_relative_singular": 3.2258375932890106e-10
+    },
+    "mus": [
+      91.14134533652653,
+      148.43213167287868,
+      206.41679558564033,
+      260.6874056893173,
+      277.2813643797715,
+      330.79577330605696
+    ],
+    "floating_residual_bounds": [
+      2.002430043350271e-05,
+      6.726858855741542e-05,
+      0.0001225273075058748,
+      4.493784806717577e-05,
+      6.5316711770303e-05,
+      0.00013640209589349148
+    ],
+    "seconds": 1.2704682080075145
+  },
+  {
+    "file": "candidate_svd_Y7_20x54_states6.json",
+    "Y": 7.0,
+    "nx": 20,
+    "ny": 54,
+    "count": 6,
+    "method": "svd",
+    "threshold": 1e-11,
+    "status": "candidate",
+    "conditioning": {
+      "svd_threshold": 1e-11,
+      "retained": 1080,
+      "total": 1080,
+      "smallest_relative_singular": 2.4920774175025618e-11
+    },
+    "mus": [
+      91.14134533666527,
+      148.43213167260694,
+      206.41679558639285,
+      260.6874056888935,
+      277.2813643801626,
+      330.79577330592144
+    ],
+    "floating_residual_bounds": [
+      0.0007030344364515017,
+      0.0010187611926162268,
+      0.0006359731419998071,
+      0.0003592505439785405,
+      0.000969379672698599,
+      0.002338534519428077
+    ],
+    "seconds": 2.3850381658412516
+  },
+  {
+    "file": "candidate_svd_Y6_18x48_cut1e-08.json",
+    "Y": 6.0,
+    "nx": 18,
+    "ny": 48,
+    "count": 6,
+    "method": "svd",
+    "threshold": 1e-08,
+    "status": "candidate",
+    "conditioning": {
+      "svd_threshold": 1e-08,
+      "retained": 854,
+      "total": 864,
+      "smallest_relative_singular": 5.943115126900224e-11
+    },
+    "mus": [
+      91.14134533640254,
+      148.43213167266805,
+      206.4167955860583,
+      260.6874056894527,
+      277.28136438015827,
+      330.79577330607333
+    ],
+    "floating_residual_bounds": [
+      0.0002457426104515303,
+      0.00013883824131368763,
+      5.360583809068499e-05,
+      0.00037665538576762465,
+      0.00041638922121680694,
+      0.0009639163673303715
+    ],
+    "seconds": 1.2549409167841077
+  },
+  {
+    "file": "candidate_svd_Y6_18x48_cut1e-07.json",
+    "Y": 6.0,
+    "nx": 18,
+    "ny": 48,
+    "count": 6,
+    "method": "svd",
+    "threshold": 1e-07,
+    "status": "candidate",
+    "conditioning": {
+      "svd_threshold": 1e-07,
+      "retained": 842,
+      "total": 864,
+      "smallest_relative_singular": 5.943115126900224e-11
+    },
+    "mus": [
+      91.14134533641997,
+      148.43213167255703,
+      206.41679558587032,
+      260.6874056894554,
+      277.2813643802552,
+      330.79577330603087
+    ],
+    "floating_residual_bounds": [
+      0.0014799329539991134,
+      0.0012822613588619927,
+      0.001453686809040491,
+      0.003037574485335909,
+      0.0018028366792374904,
+      0.0020276638789440554
+    ],
+    "seconds": 1.2481749579310417
+  },
+  {
+    "file": "candidate_svd_Y7_18x48_cut1e-08.json",
+    "Y": 7.0,
+    "nx": 18,
+    "ny": 48,
+    "count": 6,
+    "method": "svd",
+    "threshold": 1e-08,
+    "status": "candidate",
+    "conditioning": {
+      "svd_threshold": 1e-08,
+      "retained": 859,
+      "total": 864,
+      "smallest_relative_singular": 3.2258375932890106e-10
+    },
+    "mus": [
+      91.14134533644042,
+      148.43213167266504,
+      206.41679558611213,
+      260.68740568943645,
+      277.28136438024035,
+      330.79577330594566
+    ],
+    "floating_residual_bounds": [
+      0.00013675802555500777,
+      3.270818346211567e-05,
+      6.117039438815505e-05,
+      0.00017430812016487168,
+      9.363092304398845e-05,
+      0.00013651597510342596
+    ],
+    "seconds": 1.269451624713838
+  },
+  {
+    "file": "candidate_svd_Y7_18x48_cut1e-07.json",
+    "Y": 7.0,
+    "nx": 18,
+    "ny": 48,
+    "count": 6,
+    "method": "svd",
+    "threshold": 1e-07,
+    "status": "candidate",
+    "conditioning": {
+      "svd_threshold": 1e-07,
+      "retained": 850,
+      "total": 864,
+      "smallest_relative_singular": 3.2258375932890106e-10
+    },
+    "mus": [
+      91.14134533666211,
+      148.43213167257346,
+      206.4167955858735,
+      260.6874056894147,
+      277.28136437993845,
+      330.7957733061642
+    ],
+    "floating_residual_bounds": [
+      0.003272085304182082,
+      0.003371105016787064,
+      0.0042207961362811155,
+      0.008229600897856,
+      0.0042072364776410435,
+      0.005727098574227237
+    ],
+    "seconds": 1.249890707898885
+  }
+]

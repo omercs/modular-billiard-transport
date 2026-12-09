@@ -1,0 +1,23 @@
+{
+  "lambda_interval": [
+    "404.52917105737745300986",
+    "404.52917105737745309687"
+  ],
+  "a5_interval": [
+    "-1.39554793201881301849",
+    "-1.39554793201881292939"
+  ],
+  "trial_hash": "6a6798a407429af7e64f7882ff9230ad5b68e2fc3443b07b58c3f61586d22eaa",
+  "trial_byte_match": true,
+  "workers": 16,
+  "tile_count": 356,
+  "stage_seconds": {
+    "construct": 16.595323292072862,
+    "spectral_and_bands": 7.919589417055249,
+    "integrate": 464.3906779997051,
+    "assemble": 0.9397818329744041
+  },
+  "lambda_seconds": 24.514948041643947,
+  "joint_seconds": 489.8454466247931,
+  "frozen_trial": false
+}

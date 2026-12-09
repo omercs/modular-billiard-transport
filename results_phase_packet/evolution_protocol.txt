@@ -1,0 +1,8 @@
+Internal model observable, fixed before evaluating the time-dependent sum.
+Compare the squared overlap of each state with itself one unit later in
+the dimensionless collapse coordinate τ. Use the conserved positive norm:
+F(1)=|sum_k r_k w_k exp(i r_k)/sum_k r_k w_k|². Use the twenty-mode
+results and enclose the contribution of all omitted phases by their full
+conserved-norm budget. Check that the same formulas contain F(0)=1.
+One unit is a benchmark clock separation, chosen without fitting it to
+a peak or trough. No conversion to an observer's proper time is assumed.

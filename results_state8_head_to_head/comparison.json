@@ -1,0 +1,84 @@
+{
+  "quantities": {
+    "lambda": {
+      "target": "8.701e-17",
+      "polynomial": [
+        "404.52917105737745300986",
+        "404.52917105737745309687"
+      ],
+      "fourier_outward": [
+        "404.529171057377453029939729",
+        "404.529171057377453073910198"
+      ],
+      "native_fourier_width": 4.3970467170140295e-17,
+      "native_confirmation_width": 4.397046727353787e-17,
+      "fourier_at_common_width": [
+        "20226458552868872650421/50000000000000000000",
+        "40452917105737745309543/100000000000000000000"
+      ],
+      "fourier_at_common_width_decimal": [
+        "404.529171057377453008420000",
+        "404.529171057377453095430000"
+      ],
+      "common_interval_overlap": true,
+      "published_interval_contained_by_all": true
+    },
+    "a5": {
+      "target": "8.91e-17",
+      "polynomial": [
+        "-1.39554793201881301849",
+        "-1.39554793201881292939"
+      ],
+      "fourier_outward": [
+        "-1.395547932018812973068053",
+        "-1.395547932018812969993605"
+      ],
+      "native_fourier_width": 3.0744468029300194e-18,
+      "native_confirmation_width": 3.0744425959411227e-18,
+      "fourier_at_common_width": [
+        "-1744434915023516270101/1250000000000000000000",
+        "-872217457511758079363/625000000000000000000"
+      ],
+      "fourier_at_common_width_decimal": [
+        "-1.395547932018813016080800",
+        "-1.395547932018812926980800"
+      ],
+      "common_interval_overlap": true,
+      "published_interval_contained_by_all": true
+    }
+  },
+  "input_hashes": {
+    "state8_head_to_head_protocol.txt": "c22735e5a06286fb6681e0794868712e1ebdd5e5a6d8cf8d3d62ecba70cd347d",
+    "state8_head_to_head_fourier_settings.txt": "9774fe75abe6d5b38733c3598ae37dd205fd8ebb6082c0454b62a0094708f9e3",
+    "state8_fourier_interval.py": "8aa24ef36f17e1e0e5fb2923ad5f578c23f3578d03d4645a597e88a57e83297f",
+    "state8_time_fourier.py": "544db925666bd449982197394aae31672bf0be7c1b5d62a529adf41367f9bbcb",
+    "state8_time_polynomial.py": "1ccf6a1bb6bd2235fc40eb11d36fcfe34dee2d369bfa22cde6286ebff275f911",
+    "state_eight_replay.zip": "0145960acd3acc9e474a60b929903f64948c1c1263adc3fec0863942b6d0a581",
+    "results_eighth/prediction.json": "c83a0a769313c59d1b8b6f5df2b94be25d69d04e85089eda63e32cfceca454bc",
+    "reference_comparison/state8_widths.json": "44c9eb1c23f29830a7e1f8a62cb7377067868cce1073e04da1b91e15aa881e53"
+  },
+  "fourier_repeated_seconds": [
+    3.629399583209306,
+    3.6188128339126706,
+    3.579426458105445
+  ],
+  "fourier_median_seconds": 3.6188128339126706,
+  "other_successful_settings": {
+    "fourier_modes16": {
+      "seconds": 2.180615917313844,
+      "passed": true
+    },
+    "fourier_nodes40": {
+      "seconds": 3.0971959163434803,
+      "passed": true
+    }
+  },
+  "polynomial_lambda_seconds": 24.053818750195205,
+  "fourier_lambda_seconds": 3.6249112910591066,
+  "polynomial_joint_seconds": 483.3164722910151,
+  "fourier_joint_seconds": 3.629399583209306,
+  "polynomial_over_fourier_joint": 133.16706006331805,
+  "polynomial_quadrature_percent_of_native_component_sum": 89.35958035323759,
+  "fourier_setup_percent_of_joint": 97.16891648575,
+  "fourier_confirmation_seconds": 5.049034208059311
+}

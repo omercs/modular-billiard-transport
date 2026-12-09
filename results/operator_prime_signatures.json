@@ -1,0 +1,1044 @@
+{
+  "construction_sha256": "c1573ba59f0e79fd58b84e59fcedb74f1f5a348bb6a22a3ca26efd59ed2115cd",
+  "seed": 713102,
+  "extraction_count": 12,
+  "holdout_count": 24,
+  "fourier_modes": 16,
+  "states": [
+    {
+      "index": 1,
+      "r": 9.533695261353111,
+      "primes": [
+        {
+          "prime": 2,
+          "coefficient": -1.0683335512237258,
+          "extraction_residual": 5.031448223855826e-13,
+          "holdout_residual": 5.468304990467247e-13,
+          "raw_coefficient": -1.0683335512259131,
+          "raw_difference": 2.1873614031164834e-12
+        },
+        {
+          "prime": 3,
+          "coefficient": -0.45619735450614385,
+          "extraction_residual": 1.851693637169205e-13,
+          "holdout_residual": 2.0655464126750718e-13,
+          "raw_coefficient": -0.4561973545052589,
+          "raw_difference": 8.849587729287123e-13
+        },
+        {
+          "prime": 5,
+          "coefficient": -0.29067255498512573,
+          "extraction_residual": 2.2688258876292947e-13,
+          "holdout_residual": 2.4853714986553467e-13,
+          "raw_coefficient": -0.29067255498526745,
+          "raw_difference": 1.4171996909340123e-13
+        },
+        {
+          "prime": 7,
+          "coefficient": -0.7449416121476151,
+          "extraction_residual": 3.6411934005866455e-13,
+          "holdout_residual": 3.5968346086824697e-13,
+          "raw_coefficient": -0.7449416121475791,
+          "raw_difference": 3.597122599785507e-14
+        },
+        {
+          "prime": 11,
+          "coefficient": 0.16616359661454866,
+          "extraction_residual": 2.723397991280051e-13,
+          "holdout_residual": 2.7845644069700826e-13,
+          "raw_coefficient": 0.1661635966152107,
+          "raw_difference": 6.620537451595965e-13
+        },
+        {
+          "prime": 13,
+          "coefficient": -0.586688527862566,
+          "extraction_residual": 2.1954296540885046e-13,
+          "holdout_residual": 3.376907050066694e-13,
+          "raw_coefficient": -0.5866885278602572,
+          "raw_difference": 2.3088198020104755e-12
+        },
+        {
+          "prime": 17,
+          "coefficient": 0.5706958024722674,
+          "extraction_residual": 3.6619512968013324e-13,
+          "holdout_residual": 4.575244964253045e-13,
+          "raw_coefficient": 0.5706958024340043,
+          "raw_difference": 3.826305938758878e-11
+        },
+        {
+          "prime": 19,
+          "coefficient": -0.9819385865119933,
+          "extraction_residual": 3.7188657102516005e-13,
+          "holdout_residual": 4.033336967454763e-13,
+          "raw_coefficient": -0.9819385862446993,
+          "raw_difference": 2.672939647396788e-10
+        },
+        {
+          "prime": 23,
+          "coefficient": 0.6629689585925381,
+          "extraction_residual": 3.8833405848267987e-13,
+          "holdout_residual": 4.038377697169669e-13,
+          "raw_coefficient": 0.6629689500857006,
+          "raw_difference": 8.506837567701098e-09
+        },
+        {
+          "prime": 29,
+          "coefficient": -1.0486885639820387,
+          "extraction_residual": 5.423333619816307e-13,
+          "holdout_residual": 6.178446797389694e-13,
+          "raw_coefficient": -1.0486871600435006,
+          "raw_difference": 1.4039385380915093e-06
+        },
+        {
+          "prime": 31,
+          "coefficient": 0.7862684413841009,
+          "extraction_residual": 6.046335037557013e-13,
+          "holdout_residual": 5.811585581055143e-13,
+          "raw_coefficient": 0.7862549924928763,
+          "raw_difference": 1.3448891224565607e-05
+        },
+        {
+          "prime": 37,
+          "coefficient": -0.44819811991111513,
+          "extraction_residual": 1.348292688039951e-13,
+          "holdout_residual": 2.54190722329923e-13,
+          "raw_coefficient": -0.4455731434366734,
+          "raw_difference": 0.0026249764744417092
+        },
+        {
+          "prime": 41,
+          "coefficient": -1.1982526381661522,
+          "extraction_residual": 3.473227830706745e-13,
+          "holdout_residual": 5.296746158276934e-13,
+          "raw_coefficient": null,
+          "raw_difference": null
+        },
+        {
+          "prime": 43,
+          "coefficient": 1.5620309163831652,
+          "extraction_residual": 6.227090593658434e-13,
+          "holdout_residual": 8.040851177946652e-13,
+          "raw_coefficient": null,
+          "raw_difference": null
+        },
+        {
+          "prime": 47,
+          "coefficient": -0.6031522395002424,
+          "extraction_residual": 3.160480878879301e-13,
+          "holdout_residual": 4.2330383643946163e-13,
+          "raw_coefficient": null,
+          "raw_difference": null
+        },
+        {
+          "prime": 53,
+          "coefficient": 0.594710333419202,
+          "extraction_residual": 2.8744632253076465e-13,
+          "holdout_residual": 3.077397817945461e-13,
+          "raw_coefficient": null,
+          "raw_difference": null
+        },
+        {
+          "prime": 59,
+          "coefficient": 0.24077640077632628,
+          "extraction_residual": 3.9040350177622086e-13,
+          "holdout_residual": 2.7648921339251073e-13,
+          "raw_coefficient": null,
+          "raw_difference": null
+        },
+        {
+          "prime": 61,
+          "coefficient": -1.2690157569176306,
+          "extraction_residual": 3.3723867218771933e-13,
+          "holdout_residual": 4.903620850403006e-13,
+          "raw_coefficient": null,
+          "raw_difference": null
+        },
+        {
+          "prime": 67,
+          "coefficient": -0.29109461135592934,
+          "extraction_residual": 3.8042265650827097e-13,
+          "holdout_residual": 3.3289662742921594e-13,
+          "raw_coefficient": null,
+          "raw_difference": null
+        },
+        {
+          "prime": 71,
+          "coefficient": 0.1858669544522868,
+          "extraction_residual": 3.0984326250942113e-13,
+          "holdout_residual": 2.797651064089516e-13,
+          "raw_coefficient": null,
+          "raw_difference": null
+        },
+        {
+          "prime": 73,
+          "coefficient": 0.6390723950143695,
+          "extraction_residual": 3.8317263426462357e-13,
+          "holdout_residual": 4.873701885625735e-13,
+          "raw_coefficient": null,
+          "raw_difference": null
+        },
+        {
+          "prime": 79,
+          "coefficient": -1.454497046707817,
+          "extraction_residual": 4.328330462393456e-13,
+          "holdout_residual": 6.800998832289639e-13,
+          "raw_coefficient": null,
+          "raw_difference": null
+        },
+        {
+          "prime": 83,
+          "coefficient": 0.07449750847710417,
+          "extraction_residual": 4.1315267142546645e-13,
+          "holdout_residual": 4.0660509915167006e-13,
+          "raw_coefficient": null,
+          "raw_difference": null
+        },
+        {
+          "prime": 89,
+          "coefficient": 0.310514384425089,
+          "extraction_residual": 3.1440635795459683e-13,
+          "holdout_residual": 3.537763651366201e-13,
+          "raw_coefficient": null,
+          "raw_difference": null
+        },
+        {
+          "prime": 97,
+          "coefficient": -1.7779845731056616,
+          "extraction_residual": 3.5744171802896535e-13,
+          "holdout_residual": 6.51424648315442e-13,
+          "raw_coefficient": null,
+          "raw_difference": null
+        }
+      ],
+      "mpmath_p37_holdout": 1.149587026128439e-13
+    },
+    {
+      "index": 2,
+      "r": 12.173008324680003,
+      "primes": [
+        {
+          "prime": 2,
+          "coefficient": 0.28925187146239495,
+          "extraction_residual": 7.866118268437626e-13,
+          "holdout_residual": 7.036502547892906e-13,
+          "raw_coefficient": 0.28925187146103837,
+          "raw_difference": 1.3565815137894788e-12
+        },
+        {
+          "prime": 3,
+          "coefficient": -1.201858761011912,
+          "extraction_residual": 1.9130107220587047e-13,
+          "holdout_residual": 7.545226626024146e-13,
+          "raw_coefficient": -1.2018587610116962,
+          "raw_difference": 2.1582735598713043e-13
+        },
+        {
+          "prime": 5,
+          "coefficient": 0.039552707287519855,
+          "extraction_residual": 5.073707526457498e-13,
+          "holdout_residual": 5.421465699421609e-13,
+          "raw_coefficient": 0.03955270728788108,
+          "raw_difference": 3.612249388496025e-13
+        },
+        {
+          "prime": 7,
+          "coefficient": 0.44813310449112737,
+          "extraction_residual": 2.6466579157503533e-13,
+          "holdout_residual": 5.741866606166283e-13,
+          "raw_coefficient": 0.44813310449151894,
+          "raw_difference": 3.915756607852927e-13
+        },
+        {
+          "prime": 11,
+          "coefficient": -0.6914507833947927,
+          "extraction_residual": 5.194899651481182e-13,
+          "holdout_residual": 7.891604814698554e-13,
+          "raw_coefficient": -0.6914507833945663,
+          "raw_difference": 2.2637447472106942e-13
+        },
+        {
+          "prime": 13,
+          "coefficient": -0.8027800033321306,
+          "extraction_residual": 4.1042313743547444e-13,
+          "holdout_residual": 8.810590056132386e-13,
+          "raw_coefficient": -0.8027800033315413,
+          "raw_difference": 5.893063814710331e-13
+        },
+        {
+          "prime": 17,
+          "coefficient": -1.0376753734632413,
+          "extraction_residual": 6.318953325768666e-13,
+          "holdout_residual": 9.207530467299751e-13,
+          "raw_coefficient": -1.037675373467878,
+          "raw_difference": 4.636735440044504e-12
+        },
+        {
+          "prime": 19,
+          "coefficient": 0.6371788071678893,
+          "extraction_residual": 6.643484206589848e-13,
+          "holdout_residual": 1.050828790945323e-12,
+          "raw_coefficient": 0.6371788072024834,
+          "raw_difference": 3.459410535811003e-11
+        },
+        {
+          "prime": 23,
+          "coefficient": 0.5087986923694162,
+          "extraction_residual": 7.364454986732095e-13,
+          "holdout_residual": 8.223242514731723e-13,
+          "raw_coefficient": 0.5087986915717009,
+          "raw_difference": 7.977153382299207e-10
+        },
+        {
+          "prime": 29,
+          "coefficient": 0.7799968812141856,
+          "extraction_residual": 7.636112353091454e-13,
+          "holdout_residual": 1.0394805875253854e-12,
+          "raw_coefficient": 0.7799969659876685,
+          "raw_difference": 8.477348290014675e-08
+        },
+        {
+          "prime": 31,
+          "coefficient": -1.598013583708373,
+          "extraction_residual": 7.772109952974017e-13,
+          "holdout_residual": 1.527619180027747e-12,
+          "raw_coefficient": -1.5980144492818895,
+          "raw_difference": 8.655735164175837e-07
+        },
+        {
+          "prime": 37,
+          "coefficient": -0.4292151609567887,
+          "extraction_residual": 3.5199411037118935e-13,
+          "holdout_residual": 5.060343251087763e-13,
+          "raw_coefficient": -0.42908253507006466,
+          "raw_difference": 0.00013262588672402487
+        },
+        {
+          "prime": 41,
+          "coefficient": -0.5485241877062006,
+          "extraction_residual": 3.840695816565939e-13,
+          "holdout_residual": 5.35250410978475e-13,
+          "raw_coefficient": null,
+          "raw_difference": null
+        },
+        {
+          "prime": 43,
+          "coefficient": -0.48935502226350086,
+          "extraction_residual": 5.395156192479863e-13,
+          "holdout_residual": 8.932073050936476e-13,
+          "raw_coefficient": null,
+          "raw_difference": null
+        },
+        {
+          "prime": 47,
+          "coefficient": 0.8168680058960157,
+          "extraction_residual": 5.909534548715274e-13,
+          "holdout_residual": 7.867253608266045e-13,
+          "raw_coefficient": null,
+          "raw_difference": null
+        },
+        {
+          "prime": 53,
+          "coefficient": -0.9787560476088215,
+          "extraction_residual": 6.823226385569867e-13,
+          "holdout_residual": 1.0102153699184365e-12,
+          "raw_coefficient": null,
+          "raw_difference": null
+        },
+        {
+          "prime": 59,
+          "coefficient": 1.342931384528781,
+          "extraction_residual": 3.1835331549495164e-13,
+          "holdout_residual": 1.1618683769454798e-12,
+          "raw_coefficient": null,
+          "raw_difference": null
+        },
+        {
+          "prime": 61,
+          "coefficient": -0.45173934589144094,
+          "extraction_residual": 5.129733512062483e-13,
+          "holdout_residual": 5.514450155738662e-13,
+          "raw_coefficient": null,
+          "raw_difference": null
+        },
+        {
+          "prime": 67,
+          "coefficient": 0.40705964690973745,
+          "extraction_residual": 5.059290667178132e-13,
+          "holdout_residual": 6.356698636020765e-13,
+          "raw_coefficient": null,
+          "raw_difference": null
+        },
+        {
+          "prime": 71,
+          "coefficient": -1.2183623895429312,
+          "extraction_residual": 6.076368391337999e-13,
+          "holdout_residual": 9.963693677938167e-13,
+          "raw_coefficient": null,
+          "raw_difference": null
+        },
+        {
+          "prime": 73,
+          "coefficient": 0.8476232291366282,
+          "extraction_residual": 6.965274035740875e-13,
+          "holdout_residual": 1.1927652410253974e-12,
+          "raw_coefficient": null,
+          "raw_difference": null
+        },
+        {
+          "prime": 79,
+          "coefficient": -0.15219785944390374,
+          "extraction_residual": 4.93943973825736e-13,
+          "holdout_residual": 7.766881674122882e-13,
+          "raw_coefficient": null,
+          "raw_difference": null
+        },
+        {
+          "prime": 83,
+          "coefficient": 1.5126814859564492,
+          "extraction_residual": 5.751274939970426e-13,
+          "holdout_residual": 1.2350473856191579e-12,
+          "raw_coefficient": null,
+          "raw_difference": null
+        },
+        {
+          "prime": 89,
+          "coefficient": -0.351411890893032,
+          "extraction_residual": 4.870755498065437e-13,
+          "holdout_residual": 4.627298292647752e-13,
+          "raw_coefficient": null,
+          "raw_difference": null
+        },
+        {
+          "prime": 97,
+          "coefficient": -0.43487762559415866,
+          "extraction_residual": 5.682542249557203e-13,
+          "holdout_residual": 7.603587372602762e-13,
+          "raw_coefficient": null,
+          "raw_difference": null
+        }
+      ],
+      "mpmath_p37_holdout": 5.818003014921446e-13
+    },
+    {
+      "index": 3,
+      "r": 14.358509518258794,
+      "primes": [
+        {
+          "prime": 2,
+          "coefficient": -0.230915191201818,
+          "extraction_residual": 2.9402502176829096e-12,
+          "holdout_residual": 2.523491316379703e-12,
+          "raw_coefficient": -0.23091519119746481,
+          "raw_difference": 4.353184479555239e-12
+        },
+        {
+          "prime": 3,
+          "coefficient": 0.6955949862655623,
+          "extraction_residual": 2.7609422803043727e-12,
+          "holdout_residual": 2.633461108040402e-12,
+          "raw_coefficient": 0.6955949862482531,
+          "raw_difference": 1.7309154110023428e-11
+        },
+        {
+          "prime": 5,
+          "coefficient": -1.2982845988736966,
+          "extraction_residual": 5.794140478394705e-12,
+          "holdout_residual": 3.954266227391086e-12,
+          "raw_coefficient": -1.2982845988704936,
+          "raw_difference": 3.2029934260435766e-12
+        },
+        {
+          "prime": 7,
+          "coefficient": -0.48328198177235676,
+          "extraction_residual": 2.3727973779534074e-12,
+          "holdout_residual": 2.4118246039268703e-12,
+          "raw_coefficient": -0.4832819817744205,
+          "raw_difference": 2.0637380693244722e-12
+        },
+        {
+          "prime": 11,
+          "coefficient": 0.17749807288718045,
+          "extraction_residual": 4.4518130485286456e-12,
+          "holdout_residual": 3.1180885322492562e-12,
+          "raw_coefficient": 0.17749807288656697,
+          "raw_difference": 6.134814878322459e-13
+        },
+        {
+          "prime": 13,
+          "coefficient": 0.6254435422231301,
+          "extraction_residual": 5.882833660901137e-12,
+          "holdout_residual": 5.1042547364307056e-12,
+          "raw_coefficient": 0.6254435422207025,
+          "raw_difference": 2.4276136656453673e-12
+        },
+        {
+          "prime": 17,
+          "coefficient": -0.1515594989347303,
+          "extraction_residual": 2.57570911147275e-12,
+          "holdout_residual": 1.9284066283235636e-12,
+          "raw_coefficient": -0.15155949893948628,
+          "raw_difference": 4.7559733928892456e-12
+        },
+        {
+          "prime": 19,
+          "coefficient": -0.9802647965186184,
+          "extraction_residual": 5.002905084878798e-12,
+          "holdout_residual": 3.925012572168646e-12,
+          "raw_coefficient": -0.9802647965097525,
+          "raw_difference": 8.865908007749113e-12
+        },
+        {
+          "prime": 23,
+          "coefficient": -0.5680152937319578,
+          "extraction_residual": 4.7503505727065515e-12,
+          "holdout_residual": 3.1289151896366948e-12,
+          "raw_coefficient": -0.568015293884502,
+          "raw_difference": 1.5254419949428666e-10
+        },
+        {
+          "prime": 29,
+          "coefficient": 0.38134455245478144,
+          "extraction_residual": 2.940888926953833e-12,
+          "holdout_residual": 2.094453711954474e-12,
+          "raw_coefficient": 0.381344586046624,
+          "raw_difference": 3.359184258533432e-08
+        },
+        {
+          "prime": 31,
+          "coefficient": -0.12958423119233986,
+          "extraction_residual": 2.9422324718849532e-12,
+          "holdout_residual": 2.575021293496926e-12,
+          "raw_coefficient": -0.12958439287895054,
+          "raw_difference": 1.61686610683498e-07
+        },
+        {
+          "prime": 37,
+          "coefficient": -1.4860236750375204,
+          "extraction_residual": 9.622135555582173e-12,
+          "holdout_residual": 9.228485352220745e-12,
+          "raw_coefficient": -1.485986281111721,
+          "raw_difference": 3.739392579937828e-05
+        },
+        {
+          "prime": 41,
+          "coefficient": 1.2936373589034302,
+          "extraction_residual": 6.502359529345303e-12,
+          "holdout_residual": 4.6704254432826295e-12,
+          "raw_coefficient": null,
+          "raw_difference": null
+        },
+        {
+          "prime": 43,
+          "coefficient": -1.3888699728835998,
+          "extraction_residual": 6.4372094567902754e-12,
+          "holdout_residual": 4.713067645401731e-12,
+          "raw_coefficient": null,
+          "raw_difference": null
+        },
+        {
+          "prime": 47,
+          "coefficient": 0.053102429274410175,
+          "extraction_residual": 4.432362536190743e-12,
+          "holdout_residual": 2.683744606659128e-12,
+          "raw_coefficient": null,
+          "raw_difference": null
+        },
+        {
+          "prime": 53,
+          "coefficient": 1.307122837656441,
+          "extraction_residual": 7.387117872325322e-12,
+          "holdout_residual": 6.8669997008717486e-12,
+          "raw_coefficient": null,
+          "raw_difference": null
+        },
+        {
+          "prime": 59,
+          "coefficient": 0.04055710383233913,
+          "extraction_residual": 2.1533634062078144e-12,
+          "holdout_residual": 1.4996679419389361e-12,
+          "raw_coefficient": null,
+          "raw_difference": null
+        },
+        {
+          "prime": 61,
+          "coefficient": 0.025628293630892304,
+          "extraction_residual": 1.8184997644222076e-12,
+          "holdout_residual": 1.7283162019363562e-12,
+          "raw_coefficient": null,
+          "raw_difference": null
+        },
+        {
+          "prime": 67,
+          "coefficient": 1.238556435234269,
+          "extraction_residual": 8.822327436575705e-12,
+          "holdout_residual": 7.697329291931077e-12,
+          "raw_coefficient": null,
+          "raw_difference": null
+        },
+        {
+          "prime": 71,
+          "coefficient": 0.9031640205381214,
+          "extraction_residual": 3.6300569160701954e-12,
+          "holdout_residual": 2.7437602174068735e-12,
+          "raw_coefficient": null,
+          "raw_difference": null
+        },
+        {
+          "prime": 73,
+          "coefficient": -1.8261848869477635,
+          "extraction_residual": 9.986563331596126e-12,
+          "holdout_residual": 8.301268321129175e-12,
+          "raw_coefficient": null,
+          "raw_difference": null
+        },
+        {
+          "prime": 79,
+          "coefficient": 0.5283917005116452,
+          "extraction_residual": 5.867274631892439e-12,
+          "holdout_residual": 4.441812657889724e-12,
+          "raw_coefficient": null,
+          "raw_difference": null
+        },
+        {
+          "prime": 83,
+          "coefficient": 0.326121778247228,
+          "extraction_residual": 2.081477986716354e-12,
+          "holdout_residual": 2.7656821613415493e-12,
+          "raw_coefficient": null,
+          "raw_difference": null
+        },
+        {
+          "prime": 89,
+          "coefficient": -1.0688453123702084,
+          "extraction_residual": 4.457527614050119e-12,
+          "holdout_residual": 3.663150353343324e-12,
+          "raw_coefficient": null,
+          "raw_difference": null
+        },
+        {
+          "prime": 97,
+          "coefficient": -0.2938127377026308,
+          "extraction_residual": 3.681811611777438e-12,
+          "holdout_residual": 2.687233181533481e-12,
+          "raw_coefficient": null,
+          "raw_difference": null
+        }
+      ],
+      "mpmath_p37_holdout": 1.0504470080910335e-11
+    },
+    {
+      "index": 4,
+      "r": 16.1380731715207,
+      "primes": [
+        {
+          "prime": 2,
+          "coefficient": 1.1618555924109408,
+          "extraction_residual": 9.14268104348963e-12,
+          "holdout_residual": 1.1035321074539213e-11,
+          "raw_coefficient": 1.161855592426133,
+          "raw_difference": 1.5192069824365717e-11
+        },
+        {
+          "prime": 3,
+          "coefficient": -1.281972561149056,
+          "extraction_residual": 8.111927453608586e-12,
+          "holdout_residual": 1.0070817554394726e-11,
+          "raw_coefficient": -1.2819725611748807,
+          "raw_difference": 2.582467573120084e-11
+        },
+        {
+          "prime": 5,
+          "coefficient": -0.7568064138577874,
+          "extraction_residual": 2.980229265492371e-12,
+          "holdout_residual": 3.262205899257306e-12,
+          "raw_coefficient": -0.7568064138607115,
+          "raw_difference": 2.9241054022577373e-12
+        },
+        {
+          "prime": 7,
+          "coefficient": -0.29851911659920677,
+          "extraction_residual": 2.2946185052615316e-12,
+          "holdout_residual": 2.6709395143861597e-12,
+          "raw_coefficient": -0.2985191165925851,
+          "raw_difference": 6.62164767462059e-12
+        },
+        {
+          "prime": 11,
+          "coefficient": 0.764090704450699,
+          "extraction_residual": 6.375010552687971e-12,
+          "holdout_residual": 7.309546493167037e-12,
+          "raw_coefficient": 0.7640907044591809,
+          "raw_difference": 8.481881863531271e-12
+        },
+        {
+          "prime": 13,
+          "coefficient": 0.16260231764474445,
+          "extraction_residual": 4.88499466222755e-12,
+          "holdout_residual": 6.55336273700042e-12,
+          "raw_coefficient": 0.16260231765353964,
+          "raw_difference": 8.79518680108049e-12
+        },
+        {
+          "prime": 17,
+          "coefficient": 0.416417432526355,
+          "extraction_residual": 1.5843959889634405e-12,
+          "holdout_residual": 2.7839785603590877e-12,
+          "raw_coefficient": 0.41641743252283564,
+          "raw_difference": 3.519351476910515e-12
+        },
+        {
+          "prime": 19,
+          "coefficient": -0.7556763840812747,
+          "extraction_residual": 3.8606314090893856e-12,
+          "holdout_residual": 4.73948825906178e-12,
+          "raw_coefficient": -0.7556763840798973,
+          "raw_difference": 1.3773426843499692e-12
+        },
+        {
+          "prime": 23,
+          "coefficient": -1.6016444876996803,
+          "extraction_residual": 8.013458151054682e-12,
+          "holdout_residual": 9.31687339440465e-12,
+          "raw_coefficient": -1.6016444878019562,
+          "raw_difference": 1.0227596547451867e-10
+        },
+        {
+          "prime": 29,
+          "coefficient": -1.4843721310792775,
+          "extraction_residual": 8.215507669430505e-12,
+          "holdout_residual": 9.90508534509662e-12,
+          "raw_coefficient": -1.484372123270086,
+          "raw_difference": 7.80919151566195e-09
+        },
+        {
+          "prime": 31,
+          "coefficient": 0.9593759910625743,
+          "extraction_residual": 6.12128648787995e-12,
+          "holdout_residual": 8.099020467642688e-12,
+          "raw_coefficient": 0.9593759239001757,
+          "raw_difference": 6.71623986425729e-08
+        },
+        {
+          "prime": 37,
+          "coefficient": 0.40047380747297157,
+          "extraction_residual": 2.3820243239080946e-12,
+          "holdout_residual": 5.0156083232404355e-12,
+          "raw_coefficient": 0.4004793729221919,
+          "raw_difference": 5.565449220312768e-06
+        },
+        {
+          "prime": 41,
+          "coefficient": -0.39041127567156125,
+          "extraction_residual": 2.5614583954007144e-12,
+          "holdout_residual": 3.898791134718024e-12,
+          "raw_coefficient": null,
+          "raw_difference": null
+        },
+        {
+          "prime": 43,
+          "coefficient": 0.15805251280178048,
+          "extraction_residual": 2.3319516705091114e-12,
+          "holdout_residual": 3.2608696417754783e-12,
+          "raw_coefficient": null,
+          "raw_difference": null
+        },
+        {
+          "prime": 47,
+          "coefficient": 1.5617328821209093,
+          "extraction_residual": 6.955004950265045e-12,
+          "holdout_residual": 8.490380226931436e-12,
+          "raw_coefficient": null,
+          "raw_difference": null
+        },
+        {
+          "prime": 53,
+          "coefficient": 0.4278140010960798,
+          "extraction_residual": 2.907552369056103e-12,
+          "holdout_residual": 4.882841951365515e-12,
+          "raw_coefficient": null,
+          "raw_difference": null
+        },
+        {
+          "prime": 59,
+          "coefficient": 0.2242236151286525,
+          "extraction_residual": 2.0217608150052834e-12,
+          "holdout_residual": 2.3684189979339298e-12,
+          "raw_coefficient": null,
+          "raw_difference": null
+        },
+        {
+          "prime": 61,
+          "coefficient": -0.5480555691379516,
+          "extraction_residual": 3.6151544469845524e-12,
+          "holdout_residual": 5.267280784202056e-12,
+          "raw_coefficient": null,
+          "raw_difference": null
+        },
+        {
+          "prime": 67,
+          "coefficient": -0.7374072482900552,
+          "extraction_residual": 2.290377809115549e-12,
+          "holdout_residual": 3.3649369165062956e-12,
+          "raw_coefficient": null,
+          "raw_difference": null
+        },
+        {
+          "prime": 71,
+          "coefficient": -0.7249968211853942,
+          "extraction_residual": 5.8768577920896286e-12,
+          "holdout_residual": 7.205937466320495e-12,
+          "raw_coefficient": null,
+          "raw_difference": null
+        },
+        {
+          "prime": 73,
+          "coefficient": -0.7794937108509292,
+          "extraction_residual": 5.828804699366479e-12,
+          "holdout_residual": 7.69081708433401e-12,
+          "raw_coefficient": null,
+          "raw_difference": null
+        },
+        {
+          "prime": 79,
+          "coefficient": 0.9680063745221555,
+          "extraction_residual": 8.356906340799744e-12,
+          "holdout_residual": 9.722465699774042e-12,
+          "raw_coefficient": null,
+          "raw_difference": null
+        },
+        {
+          "prime": 83,
+          "coefficient": -0.2664003777643778,
+          "extraction_residual": 4.799204453254887e-12,
+          "holdout_residual": 6.912807370186351e-12,
+          "raw_coefficient": null,
+          "raw_difference": null
+        },
+        {
+          "prime": 89,
+          "coefficient": -0.1941503265665943,
+          "extraction_residual": 2.87068336225569e-12,
+          "holdout_residual": 4.44531945850898e-12,
+          "raw_coefficient": null,
+          "raw_difference": null
+        },
+        {
+          "prime": 97,
+          "coefficient": -0.9051482535776968,
+          "extraction_residual": 4.895054682771743e-12,
+          "holdout_residual": 6.802314252403233e-12,
+          "raw_coefficient": null,
+          "raw_difference": null
+        }
+      ],
+      "mpmath_p37_holdout": 5.373566648215118e-12
+    },
+    {
+      "index": 5,
+      "r": 16.644259201892066,
+      "primes": [
+        {
+          "prime": 2,
+          "coefficient": -1.5402278257564024,
+          "extraction_residual": 5.551634058523217e-11,
+          "holdout_residual": 5.292395395025399e-11,
+          "raw_coefficient": -1.5402278256627722,
+          "raw_difference": 9.363021469255273e-11
+        },
+        {
+          "prime": 3,
+          "coefficient": 0.9774925915029024,
+          "extraction_residual": 4.800316116251457e-11,
+          "holdout_residual": 4.390618496230907e-11,
+          "raw_coefficient": 0.9774925914185648,
+          "raw_difference": 8.43375369541377e-11
+        },
+        {
+          "prime": 5,
+          "coefficient": -0.10524236261855359,
+          "extraction_residual": 1.2933503370596321e-11,
+          "holdout_residual": 1.463762458762337e-11,
+          "raw_coefficient": -0.10524236265247185,
+          "raw_difference": 3.3918257091869464e-11
+        },
+        {
+          "prime": 7,
+          "coefficient": -0.6926408590901879,
+          "extraction_residual": 1.1577357937273193e-11,
+          "holdout_residual": 9.807473431283271e-12,
+          "raw_coefficient": -0.6926408590796209,
+          "raw_difference": 1.0566991726079777e-11
+        },
+        {
+          "prime": 11,
+          "coefficient": -0.7602012759768454,
+          "extraction_residual": 3.2273795752933865e-11,
+          "holdout_residual": 2.998414093152005e-11,
+          "raw_coefficient": -0.760201275923906,
+          "raw_difference": 5.2939430617016114e-11
+        },
+        {
+          "prime": 13,
+          "coefficient": -1.5704370620764554,
+          "extraction_residual": 4.086850270522295e-11,
+          "holdout_residual": 3.7660522568758506e-11,
+          "raw_coefficient": -1.5704370620080232,
+          "raw_difference": 6.843214883645032e-11
+        },
+        {
+          "prime": 17,
+          "coefficient": 0.2818898226194749,
+          "extraction_residual": 4.4207628045738866e-12,
+          "holdout_residual": 7.789933751741362e-12,
+          "raw_coefficient": 0.2818898226189956,
+          "raw_difference": 4.792832797306801e-13
+        },
+        {
+          "prime": 19,
+          "coefficient": 0.10404609052862265,
+          "extraction_residual": 2.3228039089094253e-11,
+          "holdout_residual": 2.1182544385710112e-11,
+          "raw_coefficient": 0.10404609052734654,
+          "raw_difference": 1.2761181000797706e-12
+        },
+        {
+          "prime": 23,
+          "coefficient": -0.14387947061557702,
+          "extraction_residual": 2.7382364967573068e-11,
+          "holdout_residual": 2.772849353688142e-11,
+          "raw_coefficient": -0.14387947089409567,
+          "raw_difference": 2.7851865258554653e-10
+        },
+        {
+          "prime": 29,
+          "coefficient": 0.7912440813540229,
+          "extraction_residual": 4.580075946491992e-11,
+          "holdout_residual": 4.359768211806158e-11,
+          "raw_coefficient": 0.7912440829766827,
+          "raw_difference": 1.622659784317193e-09
+        },
+        {
+          "prime": 31,
+          "coefficient": -0.7571755136677776,
+          "extraction_residual": 3.286400927077151e-11,
+          "holdout_residual": 3.4706670482457983e-11,
+          "raw_coefficient": -0.7571756223817945,
+          "raw_difference": 1.0871401689982463e-07
+        },
+        {
+          "prime": 37,
+          "coefficient": 1.272559864141286,
+          "extraction_residual": 2.760085094153561e-11,
+          "holdout_residual": 2.628667542325409e-11,
+          "raw_coefficient": 1.2725589837671605,
+          "raw_difference": 8.803741256002695e-07
+        },
+        {
+          "prime": 41,
+          "coefficient": 0.5474899861464125,
+          "extraction_residual": 2.02409213942591e-11,
+          "holdout_residual": 1.857211697749872e-11,
+          "raw_coefficient": null,
+          "raw_difference": null
+        },
+        {
+          "prime": 43,
+          "coefficient": -0.2354229830947659,
+          "extraction_residual": 6.328306045205419e-12,
+          "holdout_residual": 9.035653051944786e-12,
+          "raw_coefficient": null,
+          "raw_difference": null
+        },
+        {
+          "prime": 47,
+          "coefficient": 0.5657438021494637,
+          "extraction_residual": 2.1172495849693705e-11,
+          "holdout_residual": 2.0458300277126147e-11,
+          "raw_coefficient": null,
+          "raw_difference": null
+        },
+        {
+          "prime": 53,
+          "coefficient": -0.35975317361179904,
+          "extraction_residual": 1.41823032724371e-11,
+          "holdout_residual": 1.6916548110421935e-11,
+          "raw_coefficient": null,
+          "raw_difference": null
+        },
+        {
+          "prime": 59,
+          "coefficient": -0.2455730871370307,
+          "extraction_residual": 9.881162036366273e-12,
+          "holdout_residual": 9.057518350404097e-12,
+          "raw_coefficient": null,
+          "raw_difference": null
+        },
+        {
+          "prime": 61,
+          "coefficient": 0.5693020507245491,
+          "extraction_residual": 2.4400477522256854e-11,
+          "holdout_residual": 2.2162166851138407e-11,
+          "raw_coefficient": null,
+          "raw_difference": null
+        },
+        {
+          "prime": 67,
+          "coefficient": -1.2716305409825608,
+          "extraction_residual": 2.0957034383887754e-11,
+          "holdout_residual": 1.8897385396876104e-11,
+          "raw_coefficient": null,
+          "raw_difference": null
+        },
+        {
+          "prime": 71,
+          "coefficient": 0.8755424547866065,
+          "extraction_residual": 3.459583338488342e-11,
+          "holdout_residual": 3.308480764580139e-11,
+          "raw_coefficient": null,
+          "raw_difference": null
+        },
+        {
+          "prime": 73,
+          "coefficient": 1.1012929521415824,
+          "extraction_residual": 4.1145296316452077e-11,
+          "holdout_residual": 3.926088436093754e-11,
+          "raw_coefficient": null,
+          "raw_difference": null
+        },
+        {
+          "prime": 79,
+          "coefficient": -1.0271565742622035,
+          "extraction_residual": 4.389663117400179e-11,
+          "holdout_residual": 3.867303608152903e-11,
+          "raw_coefficient": null,
+          "raw_difference": null
+        },
+        {
+          "prime": 83,
+          "coefficient": 1.506895397981032,
+          "extraction_residual": 3.886459834799005e-11,
+          "holdout_residual": 3.540317900244726e-11,
+          "raw_coefficient": null,
+          "raw_difference": null
+        },
+        {
+          "prime": 89,
+          "coefficient": -1.4623860262975,
+          "extraction_residual": 3.0287097172019386e-11,
+          "holdout_residual": 2.838273920388114e-11,
+          "raw_coefficient": null,
+          "raw_difference": null
+        },
+        {
+          "prime": 97,
+          "coefficient": 0.4397866168948298,
+          "extraction_residual": 2.579703811785992e-11,
+          "holdout_residual": 2.6972666865791826e-11,
+          "raw_coefficient": null,
+          "raw_difference": null
+        }
+      ],
+      "mpmath_p37_holdout": 2.1928077558007098e-11
+    }
+  ]
+}

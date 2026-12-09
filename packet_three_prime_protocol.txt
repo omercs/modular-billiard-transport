@@ -1,0 +1,16 @@
+December 6, 2026. Three gravitational Hecke expectations on the exact modular billiard.
+
+Use p=2,3,5, the original packet and both opposite phase kicks. Use the
+positive-frequency DeWitt norm and the a_1=1 normalized Hecke operators.
+First combine the archived eight geometric coefficient certificates for
+each prime with the independently enclosed packet weights. Then use 20
+and 40 odd modes from the cached rigorous level-one records on both packet
+quadrature grids. Check labels, spectral ordering, the first eight levels,
+the 24 coefficient intervals and available coprime and prime-power relations.
+
+Enclose each full mean and the signed change from the original. Bound the
+unresolved charge with the existing moment certificates. Report an elementary
+Hecke operator bound and the unconditional Kim–Sarnak bound for cusp forms.
+Check conservation analytically and by propagating the finite sums at all
+65 archived times. Compare the p=2 elementary result with the earlier run.
+Keep the deformed-wall experiment as a separate comparison.

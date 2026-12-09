@@ -1,0 +1,177 @@
+[
+  {
+    "file": "candidate_Y5_14x36_states1.json",
+    "nx": 14,
+    "ny": 36,
+    "Y": 5.0,
+    "count": 1,
+    "status": "construction failed",
+    "error": "The leading minor of order 389 of B is not positive definite. The factorization of B could not be completed and no eigenvalues or eigenvectors were computed.",
+    "seconds": 0.03932916698977351
+  },
+  {
+    "file": "candidate_Y5_16x42_states1.json",
+    "nx": 16,
+    "ny": 42,
+    "Y": 5.0,
+    "count": 1,
+    "status": "construction failed",
+    "error": "The leading minor of order 123 of B is not positive definite. The factorization of B could not be completed and no eigenvalues or eigenvectors were computed.",
+    "seconds": 0.07228724984452128
+  },
+  {
+    "file": "candidate_Y5_12x30_states6.json",
+    "nx": 12,
+    "ny": 30,
+    "Y": 5.0,
+    "count": 6,
+    "status": "candidate",
+    "mus": [
+      91.14134533634072,
+      148.4321316727233,
+      206.4167955863831,
+      260.6874057007436,
+      277.2813643987432,
+      330.7957740785082
+    ],
+    "floating_residual_bounds": [
+      1.2389431352457677e-05,
+      0.0004601936130652916,
+      0.002569581136884482,
+      0.01895412338239112,
+      0.022534524695175872,
+      0.1073838500058834
+    ],
+    "seconds": 0.027095584198832512
+  },
+  {
+    "file": "candidate_Y6_12x30_states6.json",
+    "nx": 12,
+    "ny": 30,
+    "Y": 6.0,
+    "count": 6,
+    "status": "candidate",
+    "mus": [
+      91.14134533632426,
+      148.4321316732523,
+      206.4167956221758,
+      260.6874058658925,
+      277.2813661214595,
+      330.7957894148597
+    ],
+    "floating_residual_bounds": [
+      0.00019098535206550965,
+      0.0028341840951177887,
+      0.023610177920856065,
+      0.048612187531893274,
+      0.16779412665629198,
+      0.4680469521988408
+    ],
+    "seconds": 0.026575999800115824
+  },
+  {
+    "file": "candidate_Y6_12x36_states6.json",
+    "nx": 12,
+    "ny": 36,
+    "Y": 6.0,
+    "count": 6,
+    "status": "candidate",
+    "mus": [
+      91.14134533645009,
+      148.43213167269136,
+      206.41679558597627,
+      260.68740568945407,
+      277.2813643810591,
+      330.7957733111451
+    ],
+    "floating_residual_bounds": [
+      1.1311731020888112e-05,
+      5.8401138461284076e-05,
+      0.0002708417936376538,
+      0.0014483176416342336,
+      0.005484208925086976,
+      0.011214696283587048
+    ],
+    "seconds": 0.038785625249147415
+  },
+  {
+    "file": "candidate_Y6_14x36_states6.json",
+    "nx": 14,
+    "ny": 36,
+    "Y": 6.0,
+    "count": 6,
+    "status": "candidate",
+    "mus": [
+      91.14134533634035,
+      148.43213167273294,
+      206.41679558596311,
+      260.68740568941496,
+      277.2813643811396,
+      330.7957733110976
+    ],
+    "floating_residual_bounds": [
+      1.4803157303647e-05,
+      4.1838694280162104e-05,
+      0.00025253055291080524,
+      0.0012402635637028458,
+      0.005318095030490473,
+      0.011095100599723113
+    ],
+    "seconds": 0.04618383338674903
+  },
+  {
+    "file": "candidate_Y6_16x42_states6.json",
+    "nx": 16,
+    "ny": 42,
+    "Y": 6.0,
+    "count": 6,
+    "status": "construction failed",
+    "error": "The leading minor of order 534 of B is not positive definite. The factorization of B could not be completed and no eigenvalues or eigenvectors were computed.",
+    "seconds": 0.06114008277654648
+  },
+  {
+    "file": "candidate_Y7_12x36_states6.json",
+    "nx": 12,
+    "ny": 36,
+    "Y": 7.0,
+    "count": 6,
+    "status": "candidate",
+    "mus": [
+      91.14134533640707,
+      148.43213167268664,
+      206.41679558700207,
+      260.6874057150502,
+      277.28136439801,
+      330.79577421757784
+    ],
+    "floating_residual_bounds": [
+      1.939509219238334e-05,
+      0.0007920293503566193,
+      0.005530105396566012,
+      0.024651562770222363,
+      0.021211838836160055,
+      0.15031893314478473
+    ],
+    "seconds": 0.03862258279696107
+  },
+  {
+    "file": "candidate_Y7_16x42_states6.json",
+    "nx": 16,
+    "ny": 42,
+    "Y": 7.0,
+    "count": 6,
+    "status": "construction failed",
+    "error": "The leading minor of order 458 of B is not positive definite. The factorization of B could not be completed and no eigenvalues or eigenvectors were computed.",
+    "seconds": 0.06106249988079071
+  },
+  {
+    "file": "candidate_Y7_18x48_states6.json",
+    "nx": 18,
+    "ny": 48,
+    "Y": 7.0,
+    "count": 6,
+    "status": "construction failed",
+    "error": "The leading minor of order 184 of B is not positive definite. The factorization of B could not be completed and no eigenvalues or eigenvectors were computed.",
+    "seconds": 0.1268591247498989
+  }
+]

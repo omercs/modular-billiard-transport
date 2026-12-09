@@ -1,0 +1,26 @@
+{
+  "window": [
+    "404.01",
+    "407.54"
+  ],
+  "sources": {
+    "eighth_fourier_precision.py": "456878fdd21cb96fa237eb12eb3d0009cf383a4c5fde6344df096ab18c9c7308",
+    "fourier_precision_kernel.py": "a9bed54ff52c417580e9e1f9db6a5b2b5cd41e236cd07cb80b14b8f5bb71501d",
+    "maass_experiment.py": "681320b41dda2b8c973a4903759fb9870372d2c90343c8ab3d2b4591e2434e7d",
+    "eighth_fourier_precision_protocol.txt": "8520813a32675f7b85a5cec3fccbedd2d24a09b0e25b364adfa08fe8715eb712"
+  },
+  "files": {
+    "contour.json": "0526b853223edcb06e86784359de91d6bd5277e5ccee0133e813bdd88ab94f8c",
+    "direct.json": "b85976914bc6e254b5e577eeaa9f58765a72a00a8c652a4d5e979834c55c6798",
+    "crossfits.json": "34162e37a9268d5b084031571666f1c08c2e2b76d1d0fa25b9e6a38d1557781a",
+    "holdouts.json": "9ae561d0683082321820cb5cb5602612ab825a6b2aaaba13ed8a6a9972f11317"
+  },
+  "numerical_versions": {
+    "python": "3.10.16",
+    "numpy": "2.2.6",
+    "scipy": "1.15.3",
+    "flint": "0.9.0"
+  },
+  "primary": "direct_160_48",
+  "number_of_fits": 23
+}

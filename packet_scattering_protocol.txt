@@ -1,0 +1,26 @@
+Packet evolution and the gravitational prime-two expectation
+December 5, 2026. Choices fixed before evaluating this comparison.
+
+Evolve the original real packet and the same packet with phase
+exp(-4i log(y/1.5)). Include the conjugate kick as a direction control.
+Use the previously fixed positive-frequency sign exp(+irτ) and odd
+level-one billiard. Sample τ=j/32 for j=0,...,64. Evaluate the normalized
+twenty-mode DeWitt charge density per log height at y=1+k/32, k=0,...,64.
+Integrate out the horizontal coordinate. Show the two primary packets
+on the same color scale and keep negative regional densities if present.
+
+At y=1.50 and 1.75 record charge above the line and net transfer since
+preparation. Compare the normalized twenty-mode projections with the
+complete preparations, bounding the infinite remainder by the archived
+moment method at cutoffs twenty and forty. Keep both quadrature grids.
+Check the five previously saved times. These finite-time observables
+describe charge moving in billiard shape space.
+
+Use the normalized Hecke operator from whole_domain_proof.txt. Compute
+the mean of the signed eigenvalues a_2 using r_j |c_j|² as weights.
+Normalize a projected packet by its own charge. For the complete packet
+include the missing charge in both the numerator and denominator, using
+the unconditional operator bound 3/sqrt(2). Compare twenty and forty,
+both spatial grids, the local first-eight Hecke certificates, evolved
+coefficients, and the equality of conjugate kick weights. Report the
+signed change from the original packet with its infinite-tail error.

@@ -1,0 +1,199 @@
+\documentclass[11pt, a4paper]{article}
+\usepackage[a4paper, margin=2.5cm]{geometry}
+\usepackage{fontspec}
+\usepackage[english, bidi=basic, provide=*]{babel}
+\babelprovide[import, onchar=ids fonts]{english}
+\babelfont{rm}{Noto Sans}
+\usepackage{amsmath, amssymb}
+\usepackage{booktabs}
+\usepackage{xcolor}
+\usepackage{hyperref}
+
+\definecolor{accent}{RGB}{24, 90, 125}
+\definecolor{softbg}{RGB}{243, 247, 250}
+\definecolor{muted}{RGB}{90, 102, 118}
+
+\hypersetup{
+  colorlinks=true,
+  linkcolor=accent,
+  citecolor=accent,
+  urlcolor=accent
+}
+
+\begin{document}
+
+\noindent{\small\color{muted} Working paper \textperiodcentered\ 8 December 2026}
+
+\vspace{0.5em}
+\noindent{\LARGE\bfseries Hecke symmetry and certified cusp transport in a quantum cosmological billiard}
+
+\vspace{1.0em}
+\noindent\textbf{Abstract.} Can the arithmetic quantum numbers of a cosmological billiard predict where its conserved charge goes? We compare two positive-frequency wavepackets with opposite initial phase gradients in the odd modular billiard. Their complete joint distribution of Hecke eigenvalues agrees exactly. At internal time $\tau = 1/2$ their fractions of gravitational charge above height $7/4$ differ by $34.0913\text{--}37.2967$ percentage points. The interval includes the entire omitted spectrum. A separate strip integral checks cumulative flux through two detectors and resolves a return to the initial strip charge. A pair of small wall deformations also produces a sign-resolved change in finite-window charge for both kicked packets. An ideal Hecke-sign readout gives a positive-probability observable on the same states.
+
+\vspace{1.1em}
+\noindent\fcolorbox{accent}{softbg}{%
+  \parbox{0.96\textwidth}{%
+    \vspace{0.4em}
+    \noindent{\color{accent}\textbf{Big-Picture Guide (for broader readers)}}\\[0.35em]
+    {\small
+    Near a spacelike cosmological singularity, Einstein's equations simplify at a single point to a chaotic hyperbolic billiard---the modular triangle $\mathrm{SL}_2(\mathbb{Z})\backslash\mathbb{H}$. Remarkably, this same curved triangle is a centerpiece of number theory: its quantum standing waves (Maass cusp forms) are simultaneous eigenstates of an infinite family of prime-indexed symmetries, the Hecke operators $T_2, T_3, T_5, \dots$. Unlike generic chaotic billiards, these hidden arithmetic symmetries suppress energy-level repulsion and pull the spectrum toward uncorrelated Poisson statistics.
+
+    This note asks a concrete physical question: \emph{if you know every prime-number quantum number of a moving wavepacket, does that tell you where the wavepacket travels?} By launching two opposite-momentum packets that share the exact same prime-Hecke distribution and bounding the entire infinite spectrum with interval arithmetic, we show the answer is no---interference phases drive over a third of the conserved charge into a different region of shape space. The same framework also lets us test how small boundary deformations perturb late-time transport and recast the prime-2 Hecke sign as a two-output quantum interferometer.
+    }
+    \vspace{0.4em}
+  }%
+}
+
+\section{States and the detector}
+
+In the leading Belinski--Khalatnikov--Lifshitz (BKL) description of four-dimensional vacuum gravity near a spacelike singularity, the dynamics of local metric shape at a spatial point is approximated by a hyperbolic billiard. We use the odd Dirichlet sector on $0 < x < 1/2$, $x^2 + y^2 > 1$, $y > 0$, with measure $d\mu = dx\,dy / y^2$. Let $A = -y^2(\partial_x^2 + \partial_y^2)$ denote its positive Dirichlet Laplacian and $R = \sqrt{A - 1/4}$. The rescaled positive-frequency field evolves as $\chi(\tau) = \exp(i\tau R)g$. Its conserved charge is $N = \langle g, R g \rangle > 0$. The sign convention fixes the names of the two kicks \cite{DHN2003, Koehn2012, HY2025}.
+
+At $\tau = 0$ the real envelope is $f = C y\, x(1/2 - x)(y - 1)^2(2 - y)^2$ on $1 \le y \le 2$ and zero elsewhere. Choose $C > 0$ for unit spatial norm. The original preparation is $f$. The cuspward and away preparations multiply it by $\exp(-4i \log(y/1.5))$ and $\exp(+4i \log(y/1.5))$, respectively. All three have the same initial spatial density. For a region $D$, also denoting its indicator, we study the signed charge $Q_D(\tau) = \operatorname{Re}\langle \chi, D R \chi \rangle$ as a fraction of $N$.
+
+\medskip
+\noindent\textbf{What the height selects.} Write the directional scale factors as $\exp(-\beta_i)$ in the ordered Iwasawa frame and put $S = \beta_1 + \beta_2$. Then $x = \beta_1 / S$ and $y^2 = \beta_3 / S + x(1 - x)$. The cap $y > 7/4$ selects shapes with $\beta_3 / S > 49/16 - x(1 - x)$. Thus a cusp excursion measures the relative logarithmic contraction of the third direction. The corresponding Kasner exponents also depend on velocities \cite{HY2025}.
+
+\section{What the Hecke data determine}
+
+Choose a real simultaneous eigenbasis $\varphi_j$ of $R$ and the normalized Hecke operators $T_p$, with eigenvalues $r_j$ and $a_j(p)$. For $g = \sum c_j \varphi_j$ the gravitational expectation is
+\[
+  \langle T_p \rangle_{\mathrm{grav}} = \frac{1}{N} \sum_{j=1}^{\infty} r_j |c_j|^2 a_j(p), \qquad N = \sum_{j=1}^{\infty} r_j |c_j|^2.
+\]
+Time evolution changes only modal phases. Conjugating the initial profile conjugates every $c_j$, preserving each weight $r_j |c_j|^2 / N$. The entire joint Hecke law therefore agrees for the opposite kicks at all times. Applying a kick to the original envelope does change those weights. Table~\ref{tab:hecke} gives outward enclosures over the odd spectrum.
+
+\begin{table}[ht]
+\centering
+\begin{tabular}{@{}clll@{}}
+\toprule
+Prime & Original & Either kick & Kick minus original \\
+\midrule
+2 & $[-0.53682, -0.53379]$ & $[-0.36943, -0.36647]$ & $[+0.16436, +0.17034]$ \\
+3 & $[-0.61348, -0.61043]$ & $[-0.59511, -0.59214]$ & $[+0.01532, +0.02133]$ \\
+5 & $[-0.23852, -0.23545]$ & $[-0.25362, -0.25062]$ & $[-0.01817, -0.01211]$ \\
+\bottomrule
+\end{tabular}
+\caption{Conserved means. The shift column compares either kick with the unkicked preparation.}
+\label{tab:hecke}
+\end{table}
+
+\begin{figure}[ht]
+\centering
+\framebox{\parbox{0.92\textwidth}{\centering\vspace{2.2em}{\small\color{muted}[Figure 1: \texttt{cusp\_charge.png} --- Signed charge above $y = 1.75$ (\% of total) vs.\ internal time $\tau \in [0, 2.0]$]}\vspace{2.2em}}}
+\caption{Each vertical bar encloses the full signed cap charge at one of 65 sampled times. Midpoints locate the bars. Bounds between samples require a separate argument. The dotted line marks $\tau = 1/2$.}
+\label{fig:cusp}
+\end{figure}
+
+\noindent\textbf{A quantitative consequence.} At $\tau = 1/2$ the cuspward and away fractions are $38.89\text{--}41.17\%$ and $3.86\text{--}4.81\%$. Subtracting the unrounded endpoints gives $[34.0913, 37.2967]$ percentage points. Any rule that predicts this fraction from the joint Hecke law and the clock alone must return the same value for both packets. By the triangle inequality its absolute error is at least $17.0456$ percentage points on one of them. The cap retains off-diagonal interference. Reality of $R$ gives $\chi_{\mathrm{away}}(\tau) = \overline{\chi_{\mathrm{toward}}(-\tau)}$, so the two records also compare opposite directions of internal time.
+
+\section{Two detectors and the spectral remainder}
+
+Take the strip $S$ between $h_1 = 3/2$ and $h_2 = 7/4$. At height $h$ define the upward current $J_h = -\operatorname{Im}\int_0^{1/2} \bar{\chi}\,\partial_y \chi\,dx$ and its cumulative flux $F_h(\tau) = \int_0^\tau J_h(s)\,ds$. The wave equation and Dirichlet side walls give the exact balance
+\[
+  Q_S(\tau) - Q_S(0) = F_{h_1}(\tau) - F_{h_2}(\tau).
+\]
+We evaluated the line integrals using Fourier--Bessel values and normal derivatives, and the volume independently using $\langle \varphi_i, \mathbf{1}_S \varphi_j \rangle$ integrated across the strip. The two routes share spectral inputs. For three packets, five times, two mode cutoffs and two quadrature grids, all 60 finite-mode residual intervals contain zero. Twelve are the identities at preparation. The largest absolute finite-mode residual bound is $4.425 \times 10^{-13}$ of $N$. The full-spectrum enclosures in Table~\ref{tab:strip} include a separate error budget.
+
+\begin{table}[ht]
+\centering
+\begin{tabular}{@{}llll@{}}
+\toprule
+Cuspward kick & Flux at $3/2$ & Flux at $7/4$ & Change in strip \\
+\midrule
+$\tau = 1/8$ & $[10.92, 14.73]$ & $[7.14, 9.93]$ & $[+2.12, +6.53]$ \\
+$\tau = 1/4$ & $[15.20, 18.87]$ & $[18.50, 21.39]$ & $[-5.05, -0.70]$ \\
+\bottomrule
+\end{tabular}
+\caption{Percent of the initial full charge since preparation. At $\tau = 1/4$ subtracting the two flux bounds alone gives $[-6.18, +0.36]\%$. The strip integral resolves the negative sign. Continuity then guarantees at least one return to the initial strip charge between $1/8$ and $1/4$.}
+\label{tab:strip}
+\end{table}
+
+\subsection*{How the uncomputed modes enter}
+
+On the odd modular domain the Dirichlet sides exclude the constant horizontal mode in the cusp. Horizontal Poincar\'e control bounds spatial mass beyond height $Y$ by horizontal energy divided by $(2\pi Y)^2$. We use geometric spectral and Hecke enclosures for the lowest eight states as a control and rigorous published level-one Maa\ss\ data through 40 odd modes for the modular evolution. Spectral and Fourier uncertainties enter the overlaps and cap matrices on two interval grids \cite{LMFDB2025}.
+
+Split $\chi$ into its first $K$ modes and a remainder $H$. Whole-packet moments bound $\langle H, R^j H \rangle$ uniformly in time. For a resolved $v$, with $P$ the spectral projector and $B = P D P$, the identity $\|(I - P)Dv\|^2 = \langle v, (B - B^2)v \rangle$ bounds the coupling across the cutoff. Cauchy--Schwarz then controls both mixed terms and the remainder's own signed charge. Beyond mode 40 the omitted fraction of total positive charge is below $0.07533\%$ for the original and $0.07350\%$ for either kick. Local charge errors can be larger because of interference. For the diagonal Hecke means the omitted fraction multiplies a uniform bound on $|a_j(p)|$. Table~\ref{tab:hecke} uses the Kim--Sarnak bound $p^{7/64} + p^{-7/64}$ \cite{KS2003}. The elementary bound $(p+1)/\sqrt{p}$ suffices for all three shift signs at cutoff 40.
+
+The distinction matters for the line detectors. For the cuspward packet the normalized current at $y = 7/4$ is $0.4809\text{--}0.4811$ at preparation. At cutoff 20 it is only $0.4058\text{--}0.4060$. A small omitted norm can have a substantial derivative at a line. The whole-spectrum current uses additional trace bounds. In contrast, time-integrated charge can also be bounded by a direct volume measurement.
+
+\section{Wall sensitivity at late times}
+
+We displaced the lower circular wall vertically by $\pm 16 z^2(1 - z)^2 / 512$. The parameter $z$ runs from $0$ to $1$ with $d = 2 - \sqrt{3}$, $x = 2dz / (1 + d^2 z^2)$, and undeformed height $(1 - d^2 z^2)/(1 + d^2 z^2)$. The end tangents, straight cusp, detector and initial spatial profiles agree across the three domains. Each domain has its own $R$, positive-frequency initial velocity and normalization $N$. We average $Q_{y>7/4} / N$ continuously over the preselected window $32 \le \tau \le 160$.
+
+\begin{table}[ht]
+\centering
+\begin{tabular}{@{}llll@{}}
+\toprule
+Preparation & Lowered $-$ modular & Raised $-$ modular & Raised $-$ lowered \\
+\midrule
+Original & $[-0.1195, +0.0431]$ & $[-0.0407, +0.1222]$ & $[-0.0041, +0.1621]$ \\
+Cuspward & $[-0.1385, +0.0235]$ & $[-0.0195, +0.1427]$ & $[+0.0354, +0.2028]$ \\
+Away & $[-0.1176, +0.0443]$ & $[-0.0277, +0.1345]$ & $[+0.0063, +0.1737]$ \\
+\bottomrule
+\end{tabular}
+\caption{Differences in average signed cap charge, in percentage points. Both kicked packets resolve raised versus lowered. The individual displacement signs relative to the modular control remain open on the primary window.}
+\label{tab:wall}
+\end{table}
+
+Independent trial spaces on each geometry give interval residuals and gap bounds for the resolved modes. Domain inclusion transfers counting bounds from the modular triangle. Analytic pairwise time averages and full-spectrum remainder bounds propagate these errors to Table~\ref{tab:wall}. The deformation changes area, frequencies, eigenfunctions and overlaps as well as the modular symmetry. These comparisons establish sensitivity to wall shape over this time window. Isolating a specifically arithmetic mechanism would require matched wall profiles and a separate observable for scrambling.
+
+For any retained pair with frequency difference $\Delta$, the average phase over $[a, b]$ is $\exp(i(a+b)\Delta/2)\operatorname{sinc}((b-a)\Delta/2)$, with $\operatorname{sinc}(0) = 1$. This controls all retained oscillations across the full window. For the raised wall and the cuspward kick, the mixed low--high contribution has radius about $0.00175$ percentage points on the deep 40-mode grid. The omitted field's own charge has radius about $0.038$ percentage points. Tightening that latter budget is the direct route to resolving a displacement against the modular control.
+
+\section{An ideal Hecke-sign detector}
+
+Assign bit $1$ to the positive spectral subspace of $T_2$. The probability is $34.12\text{--}34.21\%$ for the original packet and $43.02\text{--}43.10\%$ for either kick at every time. A different binary measurement uses the orthogonal cap projector in the gravitational Hilbert space, $R^{-1/2} D R^{1/2}$. Its click probability is $\|D R^{1/2}\chi\|^2 / N$. At $\tau = 1/2$ it is $39.11\text{--}40.59\%$ for the cuspward kick and $4.02\text{--}4.63\%$ for the away kick. The signed charge in Figure~\ref{fig:cusp} and the cap click answer different measurement questions.
+
+An exact balanced demonstration uses $e_j = \varphi_j / \sqrt{r_j}$. The two lowest odd modes have opposite $T_2$ signs. A fresh state $(e_1 + e_2)/\sqrt{2}$ gives half of its gravitational norm to each sign. Coherent recombination in that initial basis gives a return probability $[1 + \cos((r_2 - r_1)\tau)]/2$. The fair bit is a property of this chosen preparation and ideal projective measurement. The calculation supplies Born probabilities for the model.
+
+\section{Relation to earlier work}
+
+Damour, Henneaux and Nicolai developed the near-singularity billiard description \cite{DHN2003}. Koehn evolved relativistic wavepackets in the cosmological billiard and studied their spreading and redshift \cite{Koehn2012}. Hartnoll and Yang identified the four-dimensional modular structure, odd automorphic states and their prime data \cite{HY2025}. The result here is a quantitative example combining those ingredients. The same full arithmetic measurement law permits two signed cap histories separated by a certified finite amount. Reversing the initial phase gradient supplies the comparison without changing the envelope or the spectral weights.
+
+Orel studies small area-preserving deformations of an arithmetic hyperbolic billiard through spectral statistics and eigenstate localization \cite{Orel2026}. Our deformations address the finite-window transport of fixed preparations in a cusp. The present evidence supports neither a universal law for small wall displacements nor a causal assignment of transport to loss of Hecke symmetry. The model describes one local metric shape in the leading vacuum BKL approximation. Its detector is an observable in shape space.
+
+\subsection*{Data, checks and scope}
+
+The local project archive includes the packet specifications, input hashes, quadrature grids, geometric witnesses, omitted-mode budgets and full interval tables. The commands below replay the five result calculations from the stored inputs. Figure~\ref{fig:cusp} can be rebuilt with the accompanying \texttt{make\_figure.py}, which also verifies the pulse separation using rational endpoints. The certificates cover integrated observables. The sign of the previously examined narrow negative-charge patch remains open for the full spectrum. Independent-machine reproduction and external review remain open.
+
+\begin{verbatim}
+python3 packet_scattering.py --check
+python3 packet_three_prime.py --check
+python3 two_detector_balance.py --check
+python3 wall_transport_bounds.py --check
+python3 packet_binary_readout.py --check
+\end{verbatim}
+
+\begin{thebibliography}{9}
+
+\bibitem{DHN2003}
+T.~Damour, M.~Henneaux and H.~Nicolai,
+\emph{Cosmological billiards},
+Classical and Quantum Gravity \textbf{20} (2003), R145--R200.
+
+\bibitem{Koehn2012}
+M.~Koehn,
+\emph{Relativistic wavepackets in classically chaotic quantum cosmological billiards},
+Physical Review D \textbf{85} (2012), 063501.
+
+\bibitem{HY2025}
+S.~A.~Hartnoll and M.~Yang,
+\emph{The conformal primon gas at the end of time},
+Journal of High Energy Physics \textbf{07} (2025), 281.
+
+\bibitem{LMFDB2025}
+D.~Lowry-Duda,
+\emph{A database of rigorous Maass forms} (2025),
+Database description, LMFDB completeness record.
+
+\bibitem{Orel2026}
+M.~Orel,
+\emph{Perturbed quantum billiards on the hyperbolic plane} (2026),
+arXiv:2607.03786.
+
+\bibitem{KS2003}
+H.~Kim and P.~Sarnak,
+\emph{Refined estimates towards the Ramanujan and Selberg conjectures},
+Appendix 2 to H.~Kim, Journal of the American Mathematical Society \textbf{16} (2003), 139--183.
+
+\end{thebibliography}
+
+\end{document}

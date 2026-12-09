@@ -1,0 +1,10 @@
+{
+  "candidate_sha256": "c790e1e982fc7be5d619e87a9fb9f95a65ea1d57611e9bdea5cb3a24e87c803b",
+  "index": 6,
+  "prediction_sha256": "bca854fbbf244f833f1ece0e02965785132864f0bb4896d194704daead7abc21",
+  "lambda_interval": [
+    "379.903607593202",
+    "379.904540409115"
+  ],
+  "result": "Seventh independently constructed residual enclosure inside prior unique trace window."
+}

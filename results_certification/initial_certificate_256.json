@@ -1,0 +1,45 @@
+{
+  "status": "verified residual-based existence enclosure",
+  "scope": "At least one eigenvalue; no ordering, uniqueness, completeness, or Hecke certificate.",
+  "candidate": "results_certification/candidate_Y5_12x30.json",
+  "candidate_sha256": "bd374c0fc0c29ea0338684148259fef405fc2792139279c084485983dbd5e989",
+  "verifier_sha256": "418077d6c318384329fc2d2e9b52f4478f0bcb77987dcf303408741b6d6e8661",
+  "precision_bits": 256,
+  "moment_method": "recurrence",
+  "python_flint": "0.9.0",
+  "state_index_in_candidate": 0,
+  "mu_rational": "3206751006990531/35184372088832",
+  "Y": "5",
+  "domain": "0<x<1/2, y>sqrt(1-x^2); Dirichlet physical boundaries",
+  "operator": "-y^2 (d_x^2+d_y^2), measure dx dy/y^2; Friedrichs realization",
+  "norm_squared_ball": "[0.99999999999999617685309248413 +/- 2.12e-30]",
+  "residual_norm_squared_ball": "[1.534981053514e-10 +/- 8.24e-23]",
+  "radius_upper_decimal": "0.000012389435231337",
+  "radius_exact_dyadic": [
+    "1917172242125497068763",
+    "154742504910672534362390528"
+  ],
+  "norm_squared_lower_exact": [
+    "53919893334301073445660575554415937793971751517992981453890270725799",
+    "53919893334301279589334030174039261347274288845081144962207220498432"
+  ],
+  "residual_squared_upper_exact": [
+    "31572728987002515430444525392766718750226581610848163",
+    "205688069665150755269371147819668813122841983204197482918576128"
+  ],
+  "lambda_interval": [
+    "91.141332946905",
+    "91.141357725776"
+  ],
+  "r_interval": [
+    "9.533694611581",
+    "9.533695911124"
+  ],
+  "polynomial_terms": 506,
+  "residual_terms": 562,
+  "maximum_moment_indices": [
+    30,
+    70
+  ],
+  "seconds": 0.019572040997445583
+}

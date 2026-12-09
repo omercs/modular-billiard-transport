@@ -1,0 +1,102 @@
+{
+  "status": "all numerical acceptance checks passed",
+  "qualification": "Heuristic numerical criteria, not a rigorous spectral certificate.",
+  "construction_sha256": "c1573ba59f0e79fd58b84e59fcedb74f1f5a348bb6a22a3ca26efd59ed2115cd",
+  "states": [
+    {
+      "index": 1,
+      "checks": {
+        "normalization": true,
+        "training": true,
+        "holdout_S": true,
+        "holdout_pullback": true,
+        "confirmation": true,
+        "independent_evaluator": true,
+        "parameter_stability": true,
+        "unimposed_hecke_relations": true,
+        "pointwise_low_primes": true,
+        "operator_signatures": true,
+        "independent_operator": true,
+        "shift_control_rejected": true,
+        "shuffle_control_rejected": true,
+        "random_controls_rejected": true
+      }
+    },
+    {
+      "index": 2,
+      "checks": {
+        "normalization": true,
+        "training": true,
+        "holdout_S": true,
+        "holdout_pullback": true,
+        "confirmation": true,
+        "independent_evaluator": true,
+        "parameter_stability": true,
+        "unimposed_hecke_relations": true,
+        "pointwise_low_primes": true,
+        "operator_signatures": true,
+        "independent_operator": true,
+        "shift_control_rejected": true,
+        "shuffle_control_rejected": true,
+        "random_controls_rejected": true
+      }
+    },
+    {
+      "index": 3,
+      "checks": {
+        "normalization": true,
+        "training": true,
+        "holdout_S": true,
+        "holdout_pullback": true,
+        "confirmation": true,
+        "independent_evaluator": true,
+        "parameter_stability": true,
+        "unimposed_hecke_relations": true,
+        "pointwise_low_primes": true,
+        "operator_signatures": true,
+        "independent_operator": true,
+        "shift_control_rejected": true,
+        "shuffle_control_rejected": true,
+        "random_controls_rejected": true
+      }
+    },
+    {
+      "index": 4,
+      "checks": {
+        "normalization": true,
+        "training": true,
+        "holdout_S": true,
+        "holdout_pullback": true,
+        "confirmation": true,
+        "independent_evaluator": true,
+        "parameter_stability": true,
+        "unimposed_hecke_relations": true,
+        "pointwise_low_primes": true,
+        "operator_signatures": true,
+        "independent_operator": true,
+        "shift_control_rejected": true,
+        "shuffle_control_rejected": true,
+        "random_controls_rejected": true
+      }
+    },
+    {
+      "index": 5,
+      "checks": {
+        "normalization": true,
+        "training": true,
+        "holdout_S": true,
+        "holdout_pullback": true,
+        "confirmation": true,
+        "independent_evaluator": true,
+        "parameter_stability": true,
+        "unimposed_hecke_relations": true,
+        "pointwise_low_primes": true,
+        "operator_signatures": true,
+        "independent_operator": true,
+        "shift_control_rejected": true,
+        "shuffle_control_rejected": true,
+        "random_controls_rejected": true
+      }
+    }
+  ]
+}

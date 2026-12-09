@@ -1,0 +1,62 @@
+{
+  "state": 8,
+  "eigenvalue_interval": [
+    "404.529171014208509",
+    "404.529171100586417"
+  ],
+  "candidate_hash": "9ac54a13110b310bc28d8c1fbf73d74c6c4bf3f90f8c0d8ea48480ee82e28f84",
+  "witness_hash": "39cab5a3d870466d17bfe44e873990294111c2dca0a173495c0ec5bebfc73978",
+  "coefficients": [
+    {
+      "prime": 2,
+      "whole_domain_interval": [
+        "0.858847617016426",
+        "0.858847624457422"
+      ],
+      "local_interval": [
+        "0.857511889389",
+        "0.860183397515"
+      ],
+      "width": "1860249/250000000000000",
+      "strict_local_containment": true,
+      "fourier_estimate": 0.8588476191915126,
+      "fourier_inside": true,
+      "certificate": "results_eighth_full/certificate.json",
+      "sha256": "83c22731e32b3ed5082eb059098eef17a009dc005ee134e2ad8f1e9880d75510"
+    },
+    {
+      "prime": 3,
+      "whole_domain_interval": [
+        "0.187278610035333",
+        "0.187278618136064"
+      ],
+      "local_interval": [
+        "0.185411565774",
+        "0.189145701099"
+      ],
+      "width": "8100731/1000000000000000",
+      "strict_local_containment": true,
+      "fourier_estimate": 0.1872786137821474,
+      "fourier_inside": true,
+      "certificate": "results_eighth_p3/certificate.json",
+      "sha256": "da2d5dd9c9c158cbd42e33ceb5d64411ae720a0e3cd2a97bdd41d06cee1f9cd6"
+    },
+    {
+      "prime": 5,
+      "whole_domain_interval": [
+        "-1.395547939172499",
+        "-1.395547929760300"
+      ],
+      "local_interval": [
+        "-1.406405796217",
+        "-1.384689871987"
+      ],
+      "width": "9412199/1000000000000000",
+      "strict_local_containment": true,
+      "fourier_estimate": -1.395547931995194,
+      "fourier_inside": true,
+      "certificate": "results_eighth_p5/certificate.json",
+      "sha256": "237652e69b7b526349f78752ae930826a28164bb8b4af3956adf79cb98992910"
+    }
+  ]
+}

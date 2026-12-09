@@ -1,0 +1,23 @@
+{
+  "os": "Darwin",
+  "release": "25.6.0",
+  "arch": "arm64",
+  "python": "3.10.16",
+  "python_flint": "0.9.0",
+  "flint": "3.6.0",
+  "workers": 1,
+  "orders": [
+    "ABDC",
+    "BCAD",
+    "CDBA",
+    "DACB"
+  ],
+  "source_sha256": {
+    "state8_fixed_walls.py": "00cf8357aaf19cd177f71f9227db986f5b52f29901f559803c48016952c0fe5d",
+    "state8_fourier_interval.py": "8aa24ef36f17e1e0e5fb2923ad5f578c23f3578d03d4645a597e88a57e83297f",
+    "state8_split_tail.py": "57a939ff9329bb23bdf221c7a9cbd5156f3cfb4f8d54541b13d6c3cf411155a6",
+    "state8_split_tail_protocol.txt": "33366f91e0c31e926a8e9a8a210634f041cad055ce08a2c2a903cc901a2edfc9",
+    "run_state8_split_tail.py": "6fb15d63ef074b2d706cd74cbc63c24ca4f99506788110f46a902a84f99932b4",
+    "run_state8_fourier_refinement.py": "8a14496ab4605e94cbea3d1c941d26270703f087cebdb09a2d86cc1b61d0202e"
+  }
+}

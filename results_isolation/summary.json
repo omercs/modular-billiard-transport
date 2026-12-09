@@ -1,0 +1,28 @@
+{
+  "status": "exactly one eigenvalue in the original interval, counting multiplicity; two certified prime coefficients",
+  "sector": "lowest odd level-one Dirichlet Maa\u00df state",
+  "lambda_interval": [
+    "91.141345336316697",
+    "91.141345336355287"
+  ],
+  "r_interval": [
+    "9.533695261351534",
+    "9.533695261353559"
+  ],
+  "second_eigenvalue_lower_bound": "95.119054549246692",
+  "prime_signature": {
+    "2": [
+      "-1.068673238671",
+      "-1.067993860271"
+    ],
+    "3": [
+      "-0.547945068984",
+      "-0.364448783967"
+    ]
+  },
+  "limitations": [
+    "Other five eigenvalue intervals remain existence-only.",
+    "Other primes remain numerical.",
+    "Computer-assisted result; no independent human or proof-assistant audit."
+  ]
+}

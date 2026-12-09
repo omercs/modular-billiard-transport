@@ -1,0 +1,28 @@
+{
+  "forecast_sha256": "2587a066b2c69264d308eb52f9f60c8f45d304037d18b06711b110dcfa359776",
+  "reference_sha256": "1f07f6a3fb8d76811938e3bf4a1096b632a469eeb2e2de4e6ddcf09858b7a615",
+  "label": "1.0.1.11.1",
+  "direct_h_at_4_over_5": [
+    "0.0000000000000040023057921287173038136062",
+    "0.0000000000000040368884382031696989643327"
+  ],
+  "reference_trace_tail_upper": "0.0000000000000000172913229886539875352213",
+  "direct_L4": [
+    "0.9478691870553746446420145982720062443557",
+    "0.9480486082081541133264718407608673283402"
+  ],
+  "dirichlet_tail_upper": "0.0000575444971668739847331416310306680534",
+  "dirichlet_cut": 512,
+  "checks": {
+    "geometry_only": {
+      "predicted_overlaps_direct": true,
+      "wrong_sign_disjoint": false,
+      "L4_agrees": true
+    },
+    "with_predicted_7_11": {
+      "predicted_overlaps_direct": true,
+      "wrong_sign_disjoint": true,
+      "L4_agrees": true
+    }
+  }
+}

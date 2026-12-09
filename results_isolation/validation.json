@@ -1,0 +1,63 @@
+{
+  "status": "all checks passed",
+  "precision_checks": [
+    {
+      "precision": 512,
+      "lambda_and_r_intervals_identical": true
+    },
+    {
+      "precision": 1024,
+      "lambda_and_r_intervals_identical": true
+    }
+  ],
+  "coarse_rational_bound_also_isolates": true,
+  "rayleigh_energy_identity_checked": true,
+  "alternative_moment_formula_checked": true,
+  "prime_checks": [
+    {
+      "prime": 2,
+      "all_three_precisions_agree": true,
+      "split_rectangle_agreement": true,
+      "numerical_quotient": -1.0683335494712576,
+      "quotient_difference": 2.220446049250313e-16,
+      "relative_mass_error": 2.665061453782155e-14,
+      "quadrature_orders": [
+        61,
+        103
+      ],
+      "modular_reducer": "maass_experiment.pullback",
+      "sign_certified_negative": true,
+      "missing_sqrt_p_normalization_detected": true
+    },
+    {
+      "prime": 3,
+      "all_three_precisions_agree": true,
+      "split_rectangle_agreement": true,
+      "numerical_quotient": -0.4561969264750352,
+      "quotient_difference": 3.902433931557425e-14,
+      "relative_mass_error": 2.1625945282286508e-13,
+      "quadrature_orders": [
+        61,
+        103
+      ],
+      "modular_reducer": "maass_experiment.pullback",
+      "sign_certified_negative": true,
+      "missing_sqrt_p_normalization_detected": true
+    }
+  ],
+  "weak_comparison_cut_does_not_isolate": true,
+  "unsupported_prime_refusal": "Only primes 2 and 3 are covered by this finite experiment.",
+  "posthoc_numerical_comparison": [
+    {
+      "prime": 2,
+      "previous_numerical_coefficient": -1.0683335512237258,
+      "inside_certificate": true
+    },
+    {
+      "prime": 3,
+      "previous_numerical_coefficient": -0.45619735450614385,
+      "inside_certificate": true
+    }
+  ],
+  "scope": "Corroborating implementation tests, not an independent formal proof."
+}

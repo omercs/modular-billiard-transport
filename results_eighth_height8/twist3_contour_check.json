@@ -1,0 +1,20 @@
+{
+  "method": "Gaussian vertical contour and absolutely convergent Dirichlet series",
+  "c": 12,
+  "alpha": "1/32",
+  "stop": 64,
+  "step": "1/2",
+  "order": 40,
+  "nmax": 160,
+  "bits": 320,
+  "slope": [
+    "3.4982258742843864436918465064916996536377",
+    "3.4982414016618147141753524186168102798585"
+  ],
+  "overlap": true,
+  "dirichlet_radius_in_slope": "0.0000077636886434146001482381073475722635",
+  "contour_tail_in_slope": "0.0000000000000000000000000000000000000048",
+  "quadrature_radius_in_slope": "0.0000000000000000000000000013328487131406",
+  "reference_sha256": "1f07f6a3fb8d76811938e3bf4a1096b632a469eeb2e2de4e6ddcf09858b7a615",
+  "forecast_sha256": "2587a066b2c69264d308eb52f9f60c8f45d304037d18b06711b110dcfa359776"
+}

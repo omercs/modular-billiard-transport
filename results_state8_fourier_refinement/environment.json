@@ -1,0 +1,15 @@
+{
+  "system": "Darwin",
+  "release": "25.6.0",
+  "architecture": "arm64",
+  "python": "3.10.16",
+  "python_flint": "0.9.0",
+  "flint": "3.6.0",
+  "workers": 1,
+  "source_sha256": {
+    "state8_fourier_interval.py": "8aa24ef36f17e1e0e5fb2923ad5f578c23f3578d03d4645a597e88a57e83297f",
+    "state8_fourier_refinement.py": "de7e8207c1f2fd5607b3314ad50d617e71a526dc5b2b762de90e52a8f953caca",
+    "state8_fourier_refinement_protocol.txt": "e563e8577570f5d631c310d02ddd7d4d04498203a582a3eb5c202b8065ded9e5",
+    "run_state8_fourier_refinement.py": "8a14496ab4605e94cbea3d1c941d26270703f087cebdb09a2d86cc1b61d0202e"
+  }
+}

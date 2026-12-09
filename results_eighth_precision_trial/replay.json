@@ -1,0 +1,10 @@
+{
+  "candidate_sha256": "5092156db30a105fc0a3458ead2855ea030a787ff2ab7c80293ecfc15ec147e6",
+  "candidate_rebuilt_byte_identical": true,
+  "verified_artifact_hashes": {
+    "spectral_witness.json": "a206d5160b500e3cfcab64c74090c233f40439da357c8d583d14da4182c14be6",
+    "screen.json": "3ac4f15de4fd033c2a755f268cc44aa786710f231aad163841698fb21cf17f15",
+    "residual_by_height.json": "01f034eaab08216bf23b55d9dd4fde64ffee9bf72fbdea02241d44148504a3c4"
+  },
+  "artifacts_replayed_byte_identical": true
+}

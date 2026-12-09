@@ -1,0 +1,5 @@
+{'depth': 0, 'iteration': 0, 'lambda_width': 0.4370700712315738, 'a5_width': 0.10700489219743758}
+{'depth': 0, 'iteration': 1, 'lambda_width': 0.0034831873199436814, 'a5_width': 0.0002528205518501636}
+{'depth': 0, 'iteration': 2, 'lambda_width': 1.0223938218256734e-07, 'a5_width': 7.150219132057156e-09}
+{'depth': 0, 'iteration': 3, 'lambda_width': 4.3970467170140295e-17, 'a5_width': 3.0744468029300194e-18}
+Certified joint widths 4.3970467170140295e-17 3.0744468029300194e-18

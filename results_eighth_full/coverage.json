@@ -1,0 +1,508 @@
+{
+  "candidate_hash": "9ac54a13110b310bc28d8c1fbf73d74c6c4bf3f90f8c0d8ea48480ee82e28f84",
+  "patches": [
+    {
+      "name": "up_left",
+      "term": "up",
+      "x": [
+        "0",
+        "1/4"
+      ],
+      "matrix": [
+        2,
+        0,
+        0,
+        1
+      ],
+      "sign": 1,
+      "low": [
+        "0",
+        "0",
+        "1"
+      ],
+      "high": [
+        "1",
+        "0",
+        "49/4"
+      ]
+    },
+    {
+      "name": "up_right",
+      "term": "up",
+      "x": [
+        "1/4",
+        "1/2"
+      ],
+      "matrix": [
+        2,
+        -1,
+        0,
+        1
+      ],
+      "sign": -1,
+      "low": [
+        "0",
+        "0",
+        "1"
+      ],
+      "high": [
+        "1",
+        "0",
+        "49/4"
+      ]
+    },
+    {
+      "name": "down0_invert_left",
+      "term": 0,
+      "x": [
+        "0",
+        "1/4"
+      ],
+      "matrix": [
+        0,
+        -2,
+        1,
+        0
+      ],
+      "sign": -1,
+      "low": [
+        "0",
+        "0",
+        "1"
+      ],
+      "high": [
+        "0",
+        "0",
+        "4"
+      ]
+    },
+    {
+      "name": "down0_invert_translate",
+      "term": 0,
+      "x": [
+        "1/4",
+        "1/2"
+      ],
+      "matrix": [
+        1,
+        -2,
+        1,
+        0
+      ],
+      "sign": 1,
+      "low": [
+        "0",
+        "0",
+        "1"
+      ],
+      "high": [
+        "0",
+        "4",
+        "0"
+      ]
+    },
+    {
+      "name": "down0_invert_right",
+      "term": 0,
+      "x": [
+        "1/4",
+        "1/2"
+      ],
+      "matrix": [
+        0,
+        -2,
+        1,
+        0
+      ],
+      "sign": -1,
+      "low": [
+        "0",
+        "4",
+        "0"
+      ],
+      "high": [
+        "0",
+        "0",
+        "4"
+      ]
+    },
+    {
+      "name": "down0_direct",
+      "term": 0,
+      "x": [
+        "0",
+        "1/2"
+      ],
+      "matrix": [
+        1,
+        0,
+        0,
+        2
+      ],
+      "sign": 1,
+      "low": [
+        "0",
+        "0",
+        "4"
+      ],
+      "high": [
+        "1",
+        "0",
+        "49"
+      ]
+    },
+    {
+      "name": "down1_invert_translate",
+      "term": 1,
+      "x": [
+        "0",
+        "1/2"
+      ],
+      "matrix": [
+        -1,
+        -1,
+        1,
+        -1
+      ],
+      "sign": -1,
+      "low": [
+        "0",
+        "0",
+        "1"
+      ],
+      "high": [
+        "0",
+        "-2",
+        "3"
+      ]
+    },
+    {
+      "name": "down1_invert",
+      "term": 1,
+      "x": [
+        "0",
+        "1/2"
+      ],
+      "matrix": [
+        0,
+        -2,
+        1,
+        -1
+      ],
+      "sign": 1,
+      "low": [
+        "0",
+        "-2",
+        "3"
+      ],
+      "high": [
+        "0",
+        "2",
+        "3"
+      ]
+    },
+    {
+      "name": "down1_direct",
+      "term": 1,
+      "x": [
+        "0",
+        "1/2"
+      ],
+      "matrix": [
+        1,
+        -1,
+        0,
+        2
+      ],
+      "sign": -1,
+      "low": [
+        "0",
+        "2",
+        "3"
+      ],
+      "high": [
+        "1",
+        "0",
+        "49"
+      ]
+    }
+  ],
+  "common_segments": 7,
+  "vertices": [
+    {
+      "term": "up",
+      "x": "0",
+      "q": "1",
+      "cells": [
+        "up_left"
+      ]
+    },
+    {
+      "term": "up",
+      "x": "0",
+      "q": "49/4",
+      "cells": [
+        "up_left"
+      ]
+    },
+    {
+      "term": "up",
+      "x": "1/4",
+      "q": "1",
+      "cells": [
+        "up_left",
+        "up_right"
+      ]
+    },
+    {
+      "term": "up",
+      "x": "1/4",
+      "q": "197/16",
+      "cells": [
+        "up_left",
+        "up_right"
+      ]
+    },
+    {
+      "term": "up",
+      "x": "1/2",
+      "q": "1",
+      "cells": [
+        "up_right"
+      ]
+    },
+    {
+      "term": "up",
+      "x": "1/2",
+      "q": "25/2",
+      "cells": [
+        "up_right"
+      ]
+    },
+    {
+      "term": 0,
+      "x": "0",
+      "q": "1",
+      "cells": [
+        "down0_invert_left"
+      ]
+    },
+    {
+      "term": 0,
+      "x": "0",
+      "q": "4",
+      "cells": [
+        "down0_invert_left",
+        "down0_direct"
+      ]
+    },
+    {
+      "term": 0,
+      "x": "0",
+      "q": "49",
+      "cells": [
+        "down0_direct"
+      ]
+    },
+    {
+      "term": 0,
+      "x": "1/4",
+      "q": "1",
+      "cells": [
+        "down0_invert_left",
+        "down0_invert_translate",
+        "down0_invert_right"
+      ]
+    },
+    {
+      "term": 0,
+      "x": "1/4",
+      "q": "4",
+      "cells": [
+        "down0_invert_left",
+        "down0_invert_right",
+        "down0_direct"
+      ]
+    },
+    {
+      "term": 0,
+      "x": "1/4",
+      "q": "785/16",
+      "cells": [
+        "down0_direct"
+      ]
+    },
+    {
+      "term": 0,
+      "x": "1/2",
+      "q": "1",
+      "cells": [
+        "down0_invert_translate"
+      ]
+    },
+    {
+      "term": 0,
+      "x": "1/2",
+      "q": "2",
+      "cells": [
+        "down0_invert_translate",
+        "down0_invert_right"
+      ]
+    },
+    {
+      "term": 0,
+      "x": "1/2",
+      "q": "4",
+      "cells": [
+        "down0_invert_right",
+        "down0_direct"
+      ]
+    },
+    {
+      "term": 0,
+      "x": "1/2",
+      "q": "197/4",
+      "cells": [
+        "down0_direct"
+      ]
+    },
+    {
+      "term": 1,
+      "x": "0",
+      "q": "1",
+      "cells": [
+        "down1_invert_translate"
+      ]
+    },
+    {
+      "term": 1,
+      "x": "0",
+      "q": "3",
+      "cells": [
+        "down1_invert_translate",
+        "down1_invert",
+        "down1_direct"
+      ]
+    },
+    {
+      "term": 1,
+      "x": "0",
+      "q": "49",
+      "cells": [
+        "down1_direct"
+      ]
+    },
+    {
+      "term": 1,
+      "x": "1/2",
+      "q": "1",
+      "cells": [
+        "down1_invert_translate"
+      ]
+    },
+    {
+      "term": 1,
+      "x": "1/2",
+      "q": "2",
+      "cells": [
+        "down1_invert_translate",
+        "down1_invert"
+      ]
+    },
+    {
+      "term": 1,
+      "x": "1/2",
+      "q": "4",
+      "cells": [
+        "down1_invert",
+        "down1_direct"
+      ]
+    },
+    {
+      "term": 1,
+      "x": "1/2",
+      "q": "197/4",
+      "cells": [
+        "down1_direct"
+      ]
+    }
+  ],
+  "cutoff_checks": [
+    {
+      "name": "up_left",
+      "rule": "target height equals 2y, with exact last supported y=7/2"
+    },
+    {
+      "name": "up_right",
+      "rule": "target height equals 2y, with exact last supported y=7/2"
+    },
+    {
+      "name": "down0_invert_left",
+      "rule": "target height <= 2/y <= 4/sqrt(3) < 7"
+    },
+    {
+      "name": "down0_invert_translate",
+      "rule": "target height <= 2/y <= 4/sqrt(3) < 7"
+    },
+    {
+      "name": "down0_invert_right",
+      "rule": "target height <= 2/y <= 4/sqrt(3) < 7"
+    },
+    {
+      "name": "down0_direct",
+      "rule": "target height equals y/2 <= 7/2"
+    },
+    {
+      "name": "down1_invert_translate",
+      "rule": "target height <= 2/y <= 4/sqrt(3) < 7"
+    },
+    {
+      "name": "down1_invert",
+      "rule": "target height <= 2/y <= 4/sqrt(3) < 7"
+    },
+    {
+      "name": "down1_direct",
+      "rule": "target height equals y/2 <= 7/2"
+    }
+  ],
+  "controls_rejected": [
+    "omit up_left",
+    "duplicate up_left",
+    "flip up_left",
+    "omit up_right",
+    "duplicate up_right",
+    "flip up_right",
+    "omit down0_invert_left",
+    "duplicate down0_invert_left",
+    "flip down0_invert_left",
+    "omit down0_invert_translate",
+    "duplicate down0_invert_translate",
+    "flip down0_invert_translate",
+    "omit down0_invert_right",
+    "duplicate down0_invert_right",
+    "flip down0_invert_right",
+    "omit down0_direct",
+    "duplicate down0_direct",
+    "flip down0_direct",
+    "omit down1_invert_translate",
+    "duplicate down1_invert_translate",
+    "flip down1_invert_translate",
+    "omit down1_invert",
+    "duplicate down1_invert",
+    "flip down1_invert",
+    "omit down1_direct",
+    "duplicate down1_direct",
+    "flip down1_direct",
+    "upward high",
+    "upward matrix",
+    "downward cap at old height"
+  ],
+  "source_wall_checks": [
+    "x=0",
+    "x=1/2",
+    "q=1",
+    "u and du/dy at y=7"
+  ],
+  "power_basis_equals_original_polynomial": true,
+  "analytic_cut_and_pole_rejected": true
+}

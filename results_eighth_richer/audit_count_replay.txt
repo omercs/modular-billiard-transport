@@ -1,0 +1,1 @@
+Verified six-to-eight count, both ninth-level lower bounds, all 24 coefficients and 9 weighted trace intersections.

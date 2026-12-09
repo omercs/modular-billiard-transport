@@ -1,0 +1,87 @@
+{
+  "time": "13/16",
+  "band": [
+    "91/64",
+    "93/64"
+  ],
+  "packet": "away",
+  "grids": [
+    {
+      "bits": 320,
+      "order": 36,
+      "harmonics": 24,
+      "panels": 1,
+      "projected": [
+        "-0.00032880915391624946",
+        "-0.00032880915387083238"
+      ],
+      "low_with_full_denominator": [
+        "-0.00032858275062608300",
+        "-0.00032856749066922930"
+      ],
+      "full": [
+        "-0.00175143948763434310",
+        "0.00180605203240702395"
+      ],
+      "basic": [
+        "-0.00296885849820682779",
+        "0.00231169300241163001"
+      ],
+      "regional_control": [
+        "-0.00201749670304707252",
+        "0.00207210924781975337"
+      ],
+      "upper_carrier": 18,
+      "lower_carrier": 18
+    },
+    {
+      "bits": 384,
+      "order": 33,
+      "harmonics": 22,
+      "panels": 2,
+      "projected": [
+        "-0.00032880915389365474",
+        "-0.00032880915389342710"
+      ],
+      "low_with_full_denominator": [
+        "-0.00032858275062608300",
+        "-0.00032856749066922930"
+      ],
+      "full": [
+        "-0.00175143948763434310",
+        "0.00180605203240702395"
+      ],
+      "basic": [
+        "-0.00296885849820682779",
+        "0.00231169300241163001"
+      ],
+      "regional_control": [
+        "-0.00201749670304707252",
+        "0.00207210924781975337"
+      ],
+      "upper_carrier": 18,
+      "lower_carrier": 18
+    }
+  ],
+  "projected": [
+    "-0.00032880915389365474",
+    "-0.00032880915389342710"
+  ],
+  "full": [
+    "-0.00175143948763434310",
+    "0.00180605203240702395"
+  ],
+  "inputs": {
+    "results_eighth_height8/prime5/eight_state_summary.json": "928923b7ca6b8ccae328bd284633e8a0950930e80d393fe8082ed7ab6567d8e9",
+    "cusp_band_prime_protocol.txt": "589bb0560e332d1e910f65693b7d996c417403856306ddc3cd6264714cb55ed2",
+    "results_height_current/published_low_records.json": "c9fc75bdd586b940afe6b45556e8384a03f9bb5a6194c34bc54e33045170e78e",
+    "results_phase_packet/published_records.json": "1f07f6a3fb8d76811938e3bf4a1096b632a469eeb2e2de4e6ddcf09858b7a615",
+    "results_height_current/published_high_records.json": "d67c5caea60697ac31f608a3387e41414acc8abf71ecc059fc623b9a7aa2f0b2",
+    "results_height_current/current_higher.json": "7a0a738cef2c42aa43cb2a5605a2edd04d64b0bd99e000c5ffff0de238a968d1",
+    "results_two_detector/traces.json": "ed09882a53d681f211386b0eba7b29cfaa2b60bb61a3cd714067eab45db34139",
+    "results_two_detector/traces_higher.json": "daa89bc1ba52bb828fbdbd80250d5b0379a8fa863675a0c4d6399d6ed2c053d4",
+    "results_height_current/current_higher_control.json": "bf9b1795356fd56c2a3c3f8ee8a048048c260cc37454c8a5c6ddcb334797b705",
+    "results_two_detector/traces_control.json": "24b199bfc5a8b608bdd2c70abbf3e7b4c0ee696303fcfdf70c37fdafc3fbdb5e",
+    "results_two_detector/traces_higher_control.json": "5362c90fafa4709be9297d2569392d1bc07465a26c031817c77c522057109b91"
+  }
+}

@@ -1,0 +1,18 @@
+December 6, 2026. Fixed before computing transport on either deformed wall.
+
+Keep the vertical walls x=0 and x=1/2. Parameterize the modular arc by
+z in [0,1], d=2-sqrt(3), x=2dz/(1+d²z²), g=(1-d²z²)/(1+d²z²).
+Raise or lower this one arc by (±1/512)16 z²(1-z)² in y. Include the
+unaltered arc as the control. Both ends and endpoint tangents stay fixed.
+The packet support lies above the deformation. Keep the original and both
+opposite phase-gradient packets, the positive-frequency generator of each
+domain, and the detector y>7/4. Normalize by each packet's own full charge.
+
+Primary endpoint: continuous time-average of the signed cap charge fraction
+over model time [32,160]. Use signed deformed-minus-modular differences.
+Also inspect the two halves [32,96] and [96,160] for finite-window sensitivity.
+Compute averages with analytic pairwise time integrals. Compare numerical
+resolution, modal cutoffs and the independently archived modular modes.
+Give genuine continuum error bounds separately from numerical refinement
+differences. Report unresolved signs and distinguish a deformation effect
+from attribution to lost Hecke symmetry.

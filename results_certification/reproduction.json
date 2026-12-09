@@ -1,0 +1,329 @@
+{
+  "status": "fresh construction and enclosure verification succeeded",
+  "python": "3.10.16 (main, Jun 11 2025, 15:51:44) [Clang 17.0.0 (clang-1700.0.13.5)]",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "source_files": {
+    "polynomial_quasimode.py": "8811cd14f3264fd362f8d7817561338cb5bab8fbb8e2bb464c98d2181d6395d4",
+    "certify_quasimode.py": "418077d6c318384329fc2d2e9b52f4478f0bcb77987dcf303408741b6d6e8661",
+    "run_certification_study.py": "89d15aae390189ee3bad7e8791641d4be14968db45de30e29adc00baf0b8b36f",
+    "check_certification.py": "26eadbdb7e64bba52940fbff40bb35175add27122eb3e01056140036e4761165"
+  },
+  "checks": [
+    {
+      "label": 1,
+      "original_interval": [
+        "91.141332946905",
+        "91.141357725776"
+      ],
+      "reproduced_interval": [
+        "91.141332946905",
+        "91.141357725776"
+      ],
+      "overlap": true,
+      "identical": true
+    },
+    {
+      "label": 2,
+      "original_interval": [
+        "148.432122440765",
+        "148.432140904963"
+      ],
+      "reproduced_interval": [
+        "148.432122440765",
+        "148.432140904963"
+      ],
+      "overlap": true,
+      "identical": true
+    },
+    {
+      "label": 3,
+      "original_interval": [
+        "206.416771563402",
+        "206.416819608774"
+      ],
+      "reproduced_interval": [
+        "206.416771563402",
+        "206.416819608774"
+      ],
+      "overlap": true,
+      "identical": true
+    },
+    {
+      "label": 4,
+      "original_interval": [
+        "260.687360751469",
+        "260.687450627166"
+      ],
+      "reproduced_interval": [
+        "260.687360751469",
+        "260.687450627166"
+      ],
+      "overlap": true,
+      "identical": true
+    },
+    {
+      "label": 5,
+      "original_interval": [
+        "277.281299063059",
+        "277.281429696484"
+      ],
+      "reproduced_interval": [
+        "277.281299063059",
+        "277.281429696484"
+      ],
+      "overlap": true,
+      "identical": true
+    },
+    {
+      "label": 6,
+      "original_interval": [
+        "330.795636903961",
+        "330.795909708153"
+      ],
+      "reproduced_interval": [
+        "330.795636903961",
+        "330.795909708153"
+      ],
+      "overlap": true,
+      "identical": true
+    }
+  ],
+  "configuration_count": 26,
+  "independent_checks": {
+    "status": "all checks passed",
+    "scope": "Numerical/code corroboration plus exact rational endpoint checks; not an independent formal proof.",
+    "states": [
+      {
+        "label": 1,
+        "exact_radius_inequality": true,
+        "outward_endpoint_checks": true,
+        "repeated_checks": [
+          {
+            "precision": 512,
+            "method": "recurrence",
+            "rounded_intervals_identical": true
+          },
+          {
+            "precision": 1024,
+            "method": "recurrence",
+            "rounded_intervals_identical": true
+          },
+          {
+            "precision": 768,
+            "method": "hypergeometric",
+            "rounded_intervals_identical": true
+          }
+        ],
+        "holdout_quadrature": [
+          53,
+          97
+        ],
+        "holdout_residual": 1.2389435230942587e-05,
+        "relative_difference_from_ball_residual": 3.1514617097226e-11
+      },
+      {
+        "label": 2,
+        "exact_radius_inequality": true,
+        "outward_endpoint_checks": true,
+        "repeated_checks": [
+          {
+            "precision": 512,
+            "method": "recurrence",
+            "rounded_intervals_identical": true
+          },
+          {
+            "precision": 1024,
+            "method": "recurrence",
+            "rounded_intervals_identical": true
+          },
+          {
+            "precision": 768,
+            "method": "hypergeometric",
+            "rounded_intervals_identical": true
+          }
+        ],
+        "holdout_quadrature": [
+          61,
+          121
+        ],
+        "holdout_residual": 9.232098661819385e-06,
+        "relative_difference_from_ball_residual": 1.1183045831580263e-10
+      },
+      {
+        "label": 3,
+        "exact_radius_inequality": true,
+        "outward_endpoint_checks": true,
+        "repeated_checks": [
+          {
+            "precision": 512,
+            "method": "recurrence",
+            "rounded_intervals_identical": true
+          },
+          {
+            "precision": 1024,
+            "method": "recurrence",
+            "rounded_intervals_identical": true
+          },
+          {
+            "precision": 768,
+            "method": "hypergeometric",
+            "rounded_intervals_identical": true
+          }
+        ],
+        "holdout_quadrature": [
+          61,
+          121
+        ],
+        "holdout_residual": 2.402268590541229e-05,
+        "relative_difference_from_ball_residual": 5.404608405005954e-13
+      },
+      {
+        "label": 4,
+        "exact_radius_inequality": true,
+        "outward_endpoint_checks": true,
+        "repeated_checks": [
+          {
+            "precision": 512,
+            "method": "recurrence",
+            "rounded_intervals_identical": true
+          },
+          {
+            "precision": 1024,
+            "method": "recurrence",
+            "rounded_intervals_identical": true
+          },
+          {
+            "precision": 768,
+            "method": "hypergeometric",
+            "rounded_intervals_identical": true
+          }
+        ],
+        "holdout_quadrature": [
+          65,
+          133
+        ],
+        "holdout_residual": 4.493784804843926e-05,
+        "relative_difference_from_ball_residual": 1.5574541596067628e-11
+      },
+      {
+        "label": 5,
+        "exact_radius_inequality": true,
+        "outward_endpoint_checks": true,
+        "repeated_checks": [
+          {
+            "precision": 512,
+            "method": "recurrence",
+            "rounded_intervals_identical": true
+          },
+          {
+            "precision": 1024,
+            "method": "recurrence",
+            "rounded_intervals_identical": true
+          },
+          {
+            "precision": 768,
+            "method": "hypergeometric",
+            "rounded_intervals_identical": true
+          }
+        ],
+        "holdout_quadrature": [
+          65,
+          133
+        ],
+        "holdout_residual": 6.53167117555749e-05,
+        "relative_difference_from_ball_residual": 4.251894106150897e-11
+      },
+      {
+        "label": 6,
+        "exact_radius_inequality": true,
+        "outward_endpoint_checks": true,
+        "repeated_checks": [
+          {
+            "precision": 512,
+            "method": "recurrence",
+            "rounded_intervals_identical": true
+          },
+          {
+            "precision": 1024,
+            "method": "recurrence",
+            "rounded_intervals_identical": true
+          },
+          {
+            "precision": 768,
+            "method": "hypergeometric",
+            "rounded_intervals_identical": true
+          }
+        ],
+        "holdout_quadrature": [
+          65,
+          133
+        ],
+        "holdout_residual": 0.00013640209589931837,
+        "relative_difference_from_ball_residual": 6.703827431970669e-12
+      }
+    ],
+    "ball_moment_overlap_count": 13803,
+    "moment_indices": [
+      42,
+      106
+    ],
+    "direct_mpmath_moment_checks": [
+      {
+        "i": 0,
+        "j": 0,
+        "relative_difference": "1.07055702674e-121"
+      },
+      {
+        "i": 0,
+        "j": 1,
+        "relative_difference": "9.72456497494e-122"
+      },
+      {
+        "i": 1,
+        "j": 1,
+        "relative_difference": "1.92246665473e-120"
+      },
+      {
+        "i": 42,
+        "j": 1,
+        "relative_difference": "0.0"
+      },
+      {
+        "i": 42,
+        "j": 106,
+        "relative_difference": "2.62429929565e-120"
+      },
+      {
+        "i": 42,
+        "j": 0,
+        "relative_difference": "3.88936552273e-121"
+      },
+      {
+        "i": 4,
+        "j": 9,
+        "relative_difference": "1.76099195304e-121"
+      },
+      {
+        "i": 17,
+        "j": 32,
+        "relative_difference": "2.69060355289e-120"
+      }
+    ],
+    "low_precision_controls": [
+      {
+        "precision": 64,
+        "status": "refused enclosure",
+        "reason": "Insufficient precision or invalid norms: N=[+/- 7.39e+27], R=[+/- 5.04e+35]"
+      },
+      {
+        "precision": 128,
+        "status": "refused enclosure",
+        "reason": "Insufficient precision or invalid norms: N=[+/- 3.87e+8], R=[+/- 2.68e+16]"
+      }
+    ],
+    "wrong_center_radius_ball": "[1.00000000006178441886830307157 +/- 4.32e-30]",
+    "single_cutoff_factor_rejected": true,
+    "disjoint_intervals": true,
+    "certified_lower_count": 6
+  }
+}

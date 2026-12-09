@@ -1,0 +1,37 @@
+{
+  "status": "numerical checks passed; no rigorous certificate",
+  "strong_derivative_finite_difference_error": 2.138892281493989e-10,
+  "sixth_reference_r_error": "0.0000000001651436855267183478137796148682882236438",
+  "sixth_reference_coefficient_errors": [
+    {
+      "prime": 2,
+      "absolute_error": 3.27393739896209e-09
+    },
+    {
+      "prime": 3,
+      "absolute_error": 2.390545081332185e-09
+    },
+    {
+      "prime": 5,
+      "absolute_error": 6.758831272435373e-10
+    },
+    {
+      "prime": 7,
+      "absolute_error": 3.258825431728951e-09
+    },
+    {
+      "prime": 11,
+      "absolute_error": 3.2163031127296904e-09
+    },
+    {
+      "prime": 13,
+      "absolute_error": 3.43263584223763e-10
+    },
+    {
+      "prime": 37,
+      "absolute_error": 3.5184832547496825e-09
+    }
+  ],
+  "states": 6,
+  "prime_signatures": 150
+}

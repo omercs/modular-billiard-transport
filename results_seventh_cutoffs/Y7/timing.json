@@ -1,0 +1,16 @@
+{
+  "height": 7,
+  "construction_seconds": 16.30995645793155,
+  "verification_and_bands_seconds": 4.930570250377059,
+  "total_seconds": 21.240526708308607,
+  "serial_order": [
+    7,
+    8
+  ],
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "python": "3.10.16",
+  "numpy": "2.2.6",
+  "scipy": "1.15.3",
+  "python_flint": "0.9.0",
+  "blas_thread_cap": 8
+}

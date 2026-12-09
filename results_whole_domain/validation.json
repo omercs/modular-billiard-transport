@@ -1,0 +1,339 @@
+{
+  "status": "all checks passed",
+  "candidate_sha256": "bd374c0fc0c29ea0338684148259fef405fc2792139279c084485983dbd5e989",
+  "scope": "Computer-assisted certificate corroboration; no independent human or formal audit.",
+  "final_reverse_intervals_identical": true,
+  "all_nine_patch_intervals_overlap_in_three_runs": true,
+  "exact_outward_rounding": true,
+  "all_nine_matrix_words_checked": true,
+  "paired_integral_identities": [
+    [
+      "up_left",
+      "down0_direct"
+    ],
+    [
+      "up_right",
+      "down1_direct"
+    ],
+    [
+      "down0_invert_translate",
+      "down1_invert"
+    ]
+  ],
+  "exact_boundary_checks": [
+    {
+      "name": "upward_fold_left",
+      "target_wall": "half",
+      "source_boundary": "4*x - 1",
+      "exact_zero": true
+    },
+    {
+      "name": "upward_fold_right",
+      "target_wall": "half",
+      "source_boundary": "4*x - 1",
+      "exact_zero": true
+    },
+    {
+      "name": "upward_cutoff_left",
+      "target_wall": "cutoff",
+      "source_boundary": "2*y - 5",
+      "exact_zero": true
+    },
+    {
+      "name": "upward_cutoff_right",
+      "target_wall": "cutoff",
+      "source_boundary": "2*y - 5",
+      "exact_zero": true
+    },
+    {
+      "name": "down0_fold_untranslated",
+      "target_wall": "half",
+      "source_boundary": "x^2 - 4*x + y^2",
+      "exact_zero": true
+    },
+    {
+      "name": "down0_fold_translated",
+      "target_wall": "half",
+      "source_boundary": "x^2 - 4*x + y^2",
+      "exact_zero": true
+    },
+    {
+      "name": "down0_circle_inverted",
+      "target_wall": "circle",
+      "source_boundary": "x^2 + y^2 - 4",
+      "exact_zero": true
+    },
+    {
+      "name": "down0_circle_direct",
+      "target_wall": "circle",
+      "source_boundary": "x^2 + y^2 - 4",
+      "exact_zero": true
+    },
+    {
+      "name": "down1_fold_untranslated",
+      "target_wall": "half",
+      "source_boundary": "x^2 + 2*x + y^2 - 3",
+      "exact_zero": true
+    },
+    {
+      "name": "down1_fold_translated",
+      "target_wall": "half",
+      "source_boundary": "x^2 + 2*x + y^2 - 3",
+      "exact_zero": true
+    },
+    {
+      "name": "down1_circle_inverted",
+      "target_wall": "circle",
+      "source_boundary": "x^2 - 2*x + y^2 - 3",
+      "exact_zero": true
+    },
+    {
+      "name": "down1_circle_direct",
+      "target_wall": "circle",
+      "source_boundary": "x^2 - 2*x + y^2 - 3",
+      "exact_zero": true
+    }
+  ],
+  "rejected_coverage_controls": [
+    {
+      "name": "omitted_up_left",
+      "rejection": "Incomplete coverage of 2z over (0,1/4)."
+    },
+    {
+      "name": "omitted_up_right",
+      "rejection": "Incomplete coverage of 2z over (1/4,1/2)."
+    },
+    {
+      "name": "omitted_down0_invert_left",
+      "rejection": "Gap, overlap or duplicate in z/2 over (0,1/4)."
+    },
+    {
+      "name": "omitted_down0_invert_translate",
+      "rejection": "Gap, overlap or duplicate in z/2 over (1/4,1/2)."
+    },
+    {
+      "name": "omitted_down0_invert_right",
+      "rejection": "Gap, overlap or duplicate in z/2 over (1/4,1/2)."
+    },
+    {
+      "name": "omitted_down0_direct",
+      "rejection": "Incomplete coverage of z/2 over (0,1/4)."
+    },
+    {
+      "name": "omitted_down1_invert_translate",
+      "rejection": "Gap, overlap or duplicate in (z+1)/2 over (0,1/2)."
+    },
+    {
+      "name": "omitted_down1_invert",
+      "rejection": "Gap, overlap or duplicate in (z+1)/2 over (0,1/2)."
+    },
+    {
+      "name": "omitted_down1_direct",
+      "rejection": "Incomplete coverage of (z+1)/2 over (0,1/2)."
+    },
+    {
+      "name": "duplicate_patch",
+      "rejection": "Gap, overlap or duplicate in z/2 over (1/4,1/2)."
+    },
+    {
+      "name": "wrong_odd_sign",
+      "rejection": "Invalid upward branch/sign."
+    },
+    {
+      "name": "wrong_matrix",
+      "rejection": "Invalid second downward branch/sign."
+    },
+    {
+      "name": "wrong_curve",
+      "rejection": "Branch inequality failed: down0_invert_translate: {'positive_lower_radicand': 3/4, 'nonnegative_height': 3, 'above_physical_arc': 0, 'below_source_cutoff': 337/16, 'translated_strip': -3}"
+    },
+    {
+      "name": "crossed_target_cutoff",
+      "rejection": "Branch inequality failed: up_left: {'positive_lower_radicand': 15/16, 'nonnegative_height': 24, 'above_physical_arc': 0, 'below_source_cutoff': 0, 'below_upward_cutoff': -75/4, 'left_half': 0}"
+    }
+  ],
+  "analytic_branch_cut_and_pole_rejected": true,
+  "independent_real_quadrature": [
+    {
+      "orders": [
+        49,
+        79
+      ],
+      "patches": [
+        {
+          "name": "up_left",
+          "value": 0.009322270337805841,
+          "difference": 5.551115123125783e-17
+        },
+        {
+          "name": "up_right",
+          "value": -0.014163886430999138,
+          "difference": 9.367506770274758e-17
+        },
+        {
+          "name": "down0_invert_left",
+          "value": -0.4033058879700424,
+          "difference": 1.887379141862766e-15
+        },
+        {
+          "name": "down0_invert_translate",
+          "value": 0.03898799705760022,
+          "difference": 4.3021142204224816e-16
+        },
+        {
+          "name": "down0_invert_right",
+          "value": -0.3927253626664012,
+          "difference": 1.7208456881689926e-15
+        },
+        {
+          "name": "down0_direct",
+          "value": 0.009322270337805841,
+          "difference": 5.551115123125783e-17
+        },
+        {
+          "name": "down1_invert_translate",
+          "value": -0.7831133085709621,
+          "difference": 9.325873406851315e-15
+        },
+        {
+          "name": "down1_invert",
+          "value": 0.038987997057600164,
+          "difference": 3.7470027081099033e-16
+        },
+        {
+          "name": "down1_direct",
+          "value": -0.01416388643099914,
+          "difference": 9.540979117872439e-17
+        }
+      ],
+      "full_norm": 1.000000000000006,
+      "expectation": -1.0683335512235688,
+      "difference": 1.9984014443252818e-15
+    },
+    {
+      "orders": [
+        72,
+        112
+      ],
+      "patches": [
+        {
+          "name": "up_left",
+          "value": 0.009322270337805706,
+          "difference": 7.979727989493313e-17
+        },
+        {
+          "name": "up_right",
+          "value": -0.014163886430998921,
+          "difference": 1.231653667943533e-16
+        },
+        {
+          "name": "down0_invert_left",
+          "value": -0.4033058879700421,
+          "difference": 1.5543122344752192e-15
+        },
+        {
+          "name": "down0_invert_translate",
+          "value": 0.03898799705759938,
+          "difference": 4.0939474033052647e-16
+        },
+        {
+          "name": "down0_invert_right",
+          "value": -0.3927253626664011,
+          "difference": 1.6653345369377348e-15
+        },
+        {
+          "name": "down0_direct",
+          "value": 0.009322270337805706,
+          "difference": 7.979727989493313e-17
+        },
+        {
+          "name": "down1_invert_translate",
+          "value": -0.7831133085709445,
+          "difference": 8.215650382226158e-15
+        },
+        {
+          "name": "down1_invert",
+          "value": 0.038987997057599394,
+          "difference": 3.95516952522712e-16
+        },
+        {
+          "name": "down1_direct",
+          "value": -0.014163886430998914,
+          "difference": 1.3010426069826053e-16
+        }
+      ],
+      "full_norm": 0.999999999999986,
+      "expectation": -1.0683335512235783,
+      "difference": 7.549516567451064e-15
+    }
+  ],
+  "seed": 2026112907,
+  "holdouts": [
+    {
+      "name": "up_left",
+      "points": 256,
+      "maximum_difference": 0.0
+    },
+    {
+      "name": "up_right",
+      "points": 256,
+      "maximum_difference": 0.0
+    },
+    {
+      "name": "down0_invert_left",
+      "points": 256,
+      "maximum_difference": 5.329070518200751e-15
+    },
+    {
+      "name": "down0_invert_translate",
+      "points": 256,
+      "maximum_difference": 3.774758283725532e-15
+    },
+    {
+      "name": "down0_invert_right",
+      "points": 256,
+      "maximum_difference": 7.882583474838611e-15
+    },
+    {
+      "name": "down0_direct",
+      "points": 256,
+      "maximum_difference": 0.0
+    },
+    {
+      "name": "down1_invert_translate",
+      "points": 256,
+      "maximum_difference": 6.6058269965196814e-15
+    },
+    {
+      "name": "down1_invert",
+      "points": 256,
+      "maximum_difference": 3.774758283725532e-15
+    },
+    {
+      "name": "down1_direct",
+      "points": 256,
+      "maximum_difference": 3.552713678800501e-15
+    }
+  ],
+  "zero_region_samples_each": 256,
+  "missing_patch_and_normalization_controls_detected": true,
+  "coefficient_interval": [
+    "-1.068333551264731",
+    "-1.068333551182411"
+  ],
+  "width_exact": "1029/12500000000000",
+  "width_improvement_over_local": 985841.1078717201,
+  "posthoc_old_numerical_coefficient": -1.0683335512237258,
+  "posthoc_inside_interval": true,
+  "normalization_refinement": {
+    "coefficient_interval": [
+      "-1.068333551254516",
+      "-1.068333551213355"
+    ],
+    "width_exact": "41161/1000000000000000",
+    "width_improvement_over_local": 1971634.3140351304,
+    "reverse_result_identical": true,
+    "independent_exact_rational_bound_check": true,
+    "posthoc_old_numerical_coefficient_inside": true
+  }
+}

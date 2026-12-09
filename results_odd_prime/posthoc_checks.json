@@ -1,0 +1,36 @@
+{
+  "rows": [
+    {
+      "prime": 2,
+      "first_new_fourier_runs_inside": true,
+      "first_run_difference": 8.711e-36,
+      "first_old_inside": false,
+      "second_old_estimate": 0.28925187146239495,
+      "second_old_inside": true,
+      "second_local_hash": "53f2f952f51133139936cf3191c6cffc5b5c29d6065403f26cf547b4c49e2ec0"
+    },
+    {
+      "prime": 3,
+      "first_new_fourier_runs_inside": true,
+      "first_run_difference": 1.0076921e-33,
+      "first_old_inside": true,
+      "second_old_estimate": -1.201858761011912,
+      "second_old_inside": true,
+      "second_local_hash": "972fb08c673e27728e81a6d98db41efe2fb2044f03e7d4bf71220511dea4262e"
+    },
+    {
+      "prime": 5,
+      "first_new_fourier_runs_inside": true,
+      "first_run_difference": 1.25942479176e-29,
+      "first_old_inside": true,
+      "second_old_estimate": 0.039552707287519855,
+      "second_old_inside": true,
+      "second_local_hash": "52ffc0a6cdedc4232677bee82572696f2575a2cc87d7bb53eff415934c5415a7"
+    }
+  ],
+  "first_arithmetic_hash": "b8fe8f2104898a81ed05af1a7aa2d49ff95718c05d42c3a3a9b447f75820d8ad",
+  "fourier_hashes": [
+    "f76581396457d465b4bc57ee03a6eef2d32740e5c09fd3cb7298092f9e6b2adf",
+    "61e9f0b83e411f0742e277616a36849fbe9d577f8732284e1799610c47661e72"
+  ]
+}

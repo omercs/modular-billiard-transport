@@ -1,0 +1,19 @@
+Verified 9 branch Jacobians, 7 interfaces, 23 vertices, 30 invalid covers and the rational endpoint transfer.
+x up_left recomputed; saved interval overlaps
+x up_right recomputed; saved interval overlaps
+x down0_direct recomputed; saved interval overlaps
+x down0_invert_left recomputed; saved interval overlaps
+x down1_invert recomputed; saved interval overlaps
+x down1_direct recomputed; saved interval overlaps
+t up_left recomputed; saved interval overlaps
+t up_right recomputed; saved interval overlaps
+x down0_invert_right recomputed; saved interval overlaps
+x down0_invert_translate recomputed; saved interval overlaps
+t down0_invert_left recomputed; saved interval overlaps
+t down0_direct recomputed; saved interval overlaps
+x down1_invert_translate recomputed; saved interval overlaps
+t down1_invert recomputed; saved interval overlaps
+t down0_invert_translate recomputed; saved interval overlaps
+t down0_invert_right recomputed; saved interval overlaps
+t down1_direct recomputed; saved interval overlaps
+t down1_invert_translate recomputed; saved interval overlaps

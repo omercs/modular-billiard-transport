@@ -1,0 +1,11 @@
+{
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "python": "3.10.16",
+  "numpy": "2.2.6",
+  "scipy": "1.15.3",
+  "python_flint": "0.9.0",
+  "workers": 16,
+  "tiles": 356,
+  "elapsed_from_configuration_write_to_last_tile_seconds": 463.86,
+  "timing_scope": "Initial raw prime-5 run on this machine only, from saved configuration to last tile, excluding setup and postprocessing."
+}

@@ -1,0 +1,1192 @@
+{
+  "protocol_sha256": "58a4484b16f43009a2e78d141777a72a1bf0ff7791a14abc724e67aa705fabd0",
+  "forecast_sha256": "2c99e58a927edf7e1b4256e2b63d31b52c164b9991aa65a672d217806f0eb36d",
+  "reference_sha256": "a9ee069e44136b81b6bba19372827bd02aeaa0632fdc11d50689d2c0d0803397",
+  "geometry_sha256": "928923b7ca6b8ccae328bd284633e8a0950930e80d393fe8082ed7ab6567d8e9",
+  "result": {
+    "shift12_direct": [
+      {
+        "state": 1,
+        "cases": {
+          "no_prime": {
+            "slope": [
+              "-41.1543233630",
+              "47.2169092659"
+            ],
+            "sign": "unresolved",
+            "heldout_overlap": true,
+            "mellin_overlap": true,
+            "known_terms_interval": [
+              "-37.8984837172",
+              "43.9610696200"
+            ],
+            "unknown_radius_upper": "3.2558395249",
+            "contains_reference": true,
+            "known_halfwidth": "204648883343/5000000000",
+            "width": "883712326289/10000000000"
+          },
+          "one_prime": {
+            "slope": [
+              "-36.8200856323",
+              "45.4054217463"
+            ],
+            "sign": "unresolved",
+            "heldout_overlap": true,
+            "mellin_overlap": true,
+            "known_terms_interval": [
+              "-36.6545370693",
+              "45.2398731833"
+            ],
+            "unknown_radius_upper": "0.1655485429",
+            "contains_reference": true,
+            "known_halfwidth": "409472051263/10000000000",
+            "width": "411127536893/5000000000"
+          }
+        },
+        "series_tail_radius": "0.0000000000000076674066852",
+        "quadrature_radius_upper": "0.0000000000000000000000000000000000561996",
+        "height_tail_radius_upper": "0.0000000000000000000000000000000000000000000001982591"
+      },
+      {
+        "state": 2,
+        "cases": {
+          "no_prime": {
+            "slope": [
+              "-402.8708614490",
+              "409.9098296979"
+            ],
+            "sign": "unresolved",
+            "heldout_overlap": true,
+            "mellin_overlap": true,
+            "known_terms_interval": [
+              "-397.5732316158",
+              "404.6121998647"
+            ],
+            "unknown_radius_upper": "5.2976293702",
+            "contains_reference": true,
+            "known_halfwidth": "1604370862961/4000000000",
+            "width": "8127806911469/10000000000"
+          },
+          "one_prime": {
+            "slope": [
+              "-398.9167195771",
+              "404.4175194291"
+            ],
+            "sign": "unresolved",
+            "heldout_overlap": true,
+            "mellin_overlap": true,
+            "known_terms_interval": [
+              "-398.3770162079",
+              "403.8778160599"
+            ],
+            "unknown_radius_upper": "0.5397023713",
+            "contains_reference": true,
+            "known_halfwidth": "4011274161339/10000000000",
+            "width": "4016671195031/5000000000"
+          }
+        },
+        "series_tail_radius": "0.0000000000000779564386701",
+        "quadrature_radius_upper": "0.0000000000000000000000000000000040125989",
+        "height_tail_radius_upper": "0.0000000000000000000000000000000000000000000141555374"
+      },
+      {
+        "state": 3,
+        "cases": {
+          "no_prime": {
+            "slope": [
+              "-2075.4293228646",
+              "2083.1289504509"
+            ],
+            "sign": "unresolved",
+            "heldout_overlap": true,
+            "mellin_overlap": true,
+            "known_terms_interval": [
+              "-2067.6919037362",
+              "2075.3915313225"
+            ],
+            "unknown_radius_upper": "7.7374168393",
+            "contains_reference": true,
+            "known_halfwidth": "41430834350587/20000000000",
+            "width": "8317116546631/2000000000"
+          },
+          "one_prime": {
+            "slope": [
+              "-2068.9484194477",
+              "2076.4213696759"
+            ],
+            "sign": "unresolved",
+            "heldout_overlap": true,
+            "mellin_overlap": true,
+            "known_terms_interval": [
+              "-2067.9259432514",
+              "2075.3988934797"
+            ],
+            "unknown_radius_upper": "1.0224738921",
+            "contains_reference": true,
+            "known_halfwidth": "41433248367311/20000000000",
+            "width": "10363424472809/2500000000"
+          }
+        },
+        "series_tail_radius": "0.0000000000004172235954517",
+        "quadrature_radius_upper": "0.0000000000000000000000000000001349759646",
+        "height_tail_radius_upper": "0.0000000000000000000000000000000000000000004761645402"
+      },
+      {
+        "state": 4,
+        "cases": {
+          "no_prime": {
+            "slope": [
+              "-6874.1723738064",
+              "6882.3395280491"
+            ],
+            "sign": "unresolved",
+            "heldout_overlap": true,
+            "mellin_overlap": true,
+            "known_terms_interval": [
+              "-6862.8018827786",
+              "6870.9690370213"
+            ],
+            "unknown_radius_upper": "11.3704892056",
+            "contains_reference": true,
+            "known_halfwidth": "137337709197999/20000000000",
+            "width": "27513023803711/2000000000"
+          },
+          "one_prime": {
+            "slope": [
+              "-6868.0415508207",
+              "6872.3190754001"
+            ],
+            "sign": "unresolved",
+            "heldout_overlap": true,
+            "mellin_overlap": true,
+            "known_terms_interval": [
+              "-6866.5446102079",
+              "6870.8221347873"
+            ],
+            "unknown_radius_upper": "1.4969412216",
+            "contains_reference": true,
+            "known_halfwidth": "4292927107811/625000000",
+            "width": "2146931347847/156250000"
+          }
+        },
+        "series_tail_radius": "0.0000000000014304525707866",
+        "quadrature_radius_upper": "0.0000000000000000000000000000023423536816",
+        "height_tail_radius_upper": "0.0000000000000000000000000000000000000000082632916734"
+      },
+      {
+        "state": 5,
+        "cases": {
+          "no_prime": {
+            "slope": [
+              "-9571.9966006381",
+              "9580.2873959441"
+            ],
+            "sign": "unresolved",
+            "heldout_overlap": true,
+            "mellin_overlap": true,
+            "known_terms_interval": [
+              "-9558.9116854769",
+              "9567.2024807829"
+            ],
+            "unknown_radius_upper": "13.0849046075",
+            "contains_reference": true,
+            "known_halfwidth": "95630570831299/10000000000",
+            "width": "95761419982911/5000000000"
+          },
+          "one_prime": {
+            "slope": [
+              "-9559.8898143622",
+              "9576.1934070735"
+            ],
+            "sign": "unresolved",
+            "heldout_overlap": true,
+            "mellin_overlap": true,
+            "known_terms_interval": [
+              "-9558.2468242498",
+              "9574.5504169612"
+            ],
+            "unknown_radius_upper": "1.6429884382",
+            "contains_reference": true,
+            "known_halfwidth": "19132797241211/2000000000",
+            "width": "191360832214357/10000000000"
+          }
+        },
+        "series_tail_radius": "0.0000000000019920800668598",
+        "quadrature_radius_upper": "0.0000000000000000000000000000052684063278",
+        "height_tail_radius_upper": "0.0000000000000000000000000000000000000000185857406947"
+      },
+      {
+        "state": 6,
+        "cases": {
+          "no_prime": {
+            "slope": [
+              "-24095.8223466855",
+              "24104.4667158146"
+            ],
+            "sign": "unresolved",
+            "heldout_overlap": true,
+            "mellin_overlap": true,
+            "known_terms_interval": [
+              "-24074.6731157285",
+              "24083.3174848575"
+            ],
+            "unknown_radius_upper": "21.1492186215",
+            "contains_reference": true,
+            "known_halfwidth": "24078995300293/1000000000",
+            "width": "482002890625001/10000000000"
+          },
+          "one_prime": {
+            "slope": [
+              "-24080.2141720481",
+              "24086.1123660380"
+            ],
+            "sign": "unresolved",
+            "heldout_overlap": true,
+            "mellin_overlap": true,
+            "known_terms_interval": [
+              "-24078.0993038840",
+              "24083.9974978739"
+            ],
+            "unknown_radius_upper": "2.1148351286",
+            "contains_reference": true,
+            "known_halfwidth": "481620968017579/20000000000",
+            "width": "481663265380861/10000000000"
+          }
+        },
+        "series_tail_radius": "0.0000000000051941731484675",
+        "quadrature_radius_upper": "0.0000000000000000000000000000615405269306",
+        "height_tail_radius_upper": "0.0000000000000000000000000000000000000002171009987813"
+      },
+      {
+        "state": 7,
+        "cases": {
+          "no_prime": {
+            "slope": [
+              "-51103.0244566550",
+              "51111.9440492045"
+            ],
+            "sign": "unresolved",
+            "heldout_overlap": true,
+            "mellin_overlap": true,
+            "known_terms_interval": [
+              "-51068.0453306784",
+              "51076.9649232280"
+            ],
+            "unknown_radius_upper": "34.9791022520",
+            "contains_reference": true,
+            "known_halfwidth": "127681262817383/2500000000",
+            "width": "204429937011719/2000000000"
+          },
+          "one_prime": {
+            "slope": [
+              "-51084.5625422286",
+              "51104.5314519121"
+            ],
+            "sign": "unresolved",
+            "heldout_overlap": true,
+            "mellin_overlap": true,
+            "known_terms_interval": [
+              "-51082.0142023848",
+              "51101.9831120684"
+            ],
+            "unknown_radius_upper": "2.5483554634",
+            "contains_reference": true,
+            "known_halfwidth": "255459993286133/5000000000",
+            "width": "1021890939941407/10000000000"
+          }
+        },
+        "series_tail_radius": "0.0000000000111331193413904",
+        "quadrature_radius_upper": "0.0000000000000000000000000004939070305471",
+        "height_tail_radius_upper": "0.0000000000000000000000000000000000000017423918023606"
+      }
+    ],
+    "shift12_analytic": [
+      {
+        "state": 1,
+        "cases": {
+          "no_prime": {
+            "slope": [
+              "-3.9363524259",
+              "9.9989382983"
+            ],
+            "sign": "unresolved",
+            "heldout_overlap": true,
+            "mellin_overlap": true,
+            "known_terms_interval": [
+              "-0.6981522680",
+              "6.7607381404"
+            ],
+            "unknown_radius_upper": "3.2382001329",
+            "contains_reference": true,
+            "known_halfwidth": "18647226021/5000000000",
+            "width": "69676453621/5000000000"
+          },
+          "one_prime": {
+            "slope": [
+              "0.3891414153",
+              "8.1961946685"
+            ],
+            "sign": "positive",
+            "heldout_overlap": true,
+            "mellin_overlap": true,
+            "known_terms_interval": [
+              "0.5546897250",
+              "8.0306463588"
+            ],
+            "unknown_radius_upper": "0.1655483056",
+            "contains_reference": true,
+            "known_halfwidth": "37379783169/10000000000",
+            "width": "19517633133/2500000000"
+          }
+        },
+        "series_tail_radius": "0.0000000000000076674062542",
+        "quadrature_radius_upper": "0.0000000000000000000000000000000000561996",
+        "height_tail_radius_upper": "0.0000000000000000000000000000000000000000000001982591"
+      },
+      {
+        "state": 2,
+        "cases": {
+          "no_prime": {
+            "slope": [
+              "-50.0258866568",
+              "57.0648460370"
+            ],
+            "sign": "unresolved",
+            "heldout_overlap": true,
+            "mellin_overlap": true,
+            "known_terms_interval": [
+              "-44.8955549617",
+              "51.9345143419"
+            ],
+            "unknown_radius_upper": "5.1303316509",
+            "contains_reference": true,
+            "known_halfwidth": "242075173259/5000000000",
+            "width": "535453663469/5000000000"
+          },
+          "one_prime": {
+            "slope": [
+              "-46.2161557528",
+              "51.7169467358"
+            ],
+            "sign": "unresolved",
+            "heldout_overlap": true,
+            "mellin_overlap": true,
+            "known_terms_interval": [
+              "-45.6764556619",
+              "51.1772466449"
+            ],
+            "unknown_radius_upper": "0.5397001326",
+            "contains_reference": true,
+            "known_halfwidth": "242134255767/5000000000",
+            "width": "489665512443/5000000000"
+          }
+        },
+        "series_tail_radius": "0.0000000000000779564345892",
+        "quadrature_radius_upper": "0.0000000000000000000000000000000040125989",
+        "height_tail_radius_upper": "0.0000000000000000000000000000000000000000000141555374"
+      },
+      {
+        "state": 3,
+        "cases": {
+          "no_prime": {
+            "slope": [
+              "-308.6938237104",
+              "316.3933650104"
+            ],
+            "sign": "unresolved",
+            "heldout_overlap": true,
+            "mellin_overlap": true,
+            "known_terms_interval": [
+              "-301.7890066061",
+              "309.4885479060"
+            ],
+            "unknown_radius_upper": "6.9048172176",
+            "contains_reference": true,
+            "known_halfwidth": "6112775545121/20000000000",
+            "width": "781358985901/1250000000"
+          },
+          "one_prime": {
+            "slope": [
+              "-302.9512435067",
+              "310.4241074456"
+            ],
+            "sign": "unresolved",
+            "heldout_overlap": true,
+            "mellin_overlap": true,
+            "known_terms_interval": [
+              "-301.9287811387",
+              "309.4016450775"
+            ],
+            "unknown_radius_upper": "1.0224626917",
+            "contains_reference": true,
+            "known_halfwidth": "3056652131081/10000000000",
+            "width": "6133753509523/10000000000"
+          }
+        },
+        "series_tail_radius": "0.0000000000004172235750468",
+        "quadrature_radius_upper": "0.0000000000000000000000000000001349759646",
+        "height_tail_radius_upper": "0.0000000000000000000000000000000000000000004761645402"
+      },
+      {
+        "state": 4,
+        "cases": {
+          "no_prime": {
+            "slope": [
+              "-1182.3825176367",
+              "1190.5495426051"
+            ],
+            "sign": "unresolved",
+            "heldout_overlap": true,
+            "mellin_overlap": true,
+            "known_terms_interval": [
+              "-1173.6898201116",
+              "1181.8568450801"
+            ],
+            "unknown_radius_upper": "8.6926969429",
+            "contains_reference": true,
+            "known_halfwidth": "23555466651917/20000000000",
+            "width": "11864660301209/5000000000"
+          },
+          "one_prime": {
+            "slope": [
+              "-1177.4528321877",
+              "1181.7302275047"
+            ],
+            "sign": "unresolved",
+            "heldout_overlap": true,
+            "mellin_overlap": true,
+            "known_terms_interval": [
+              "-1175.9559259072",
+              "1180.2333212242"
+            ],
+            "unknown_radius_upper": "1.4969051676",
+            "contains_reference": true,
+            "known_halfwidth": "11780946235657/10000000000",
+            "width": "5897957649231/2500000000"
+          }
+        },
+        "series_tail_radius": "0.0000000000014304525048389",
+        "quadrature_radius_upper": "0.0000000000000000000000000000023423536816",
+        "height_tail_radius_upper": "0.0000000000000000000000000000000000000000082632916734"
+      },
+      {
+        "state": 5,
+        "cases": {
+          "no_prime": {
+            "slope": [
+              "-1696.8196641792",
+              "1705.1102674615"
+            ],
+            "sign": "unresolved",
+            "heldout_overlap": true,
+            "mellin_overlap": true,
+            "known_terms_interval": [
+              "-1687.4881364693",
+              "1695.7787397515"
+            ],
+            "unknown_radius_upper": "9.3315266485",
+            "contains_reference": true,
+            "known_halfwidth": "1057270898819/625000000",
+            "width": "34019299316407/10000000000"
+          },
+          "one_prime": {
+            "slope": [
+              "-1685.7239367228",
+              "1702.0273373862"
+            ],
+            "sign": "unresolved",
+            "heldout_overlap": true,
+            "mellin_overlap": true,
+            "known_terms_interval": [
+              "-1684.0809981089",
+              "1700.3843987723"
+            ],
+            "unknown_radius_upper": "1.6429384980",
+            "contains_reference": true,
+            "known_halfwidth": "8461163492203/5000000000",
+            "width": "3387751274109/1000000000"
+          }
+        },
+        "series_tail_radius": "0.0000000000019920799760511",
+        "quadrature_radius_upper": "0.0000000000000000000000000000052684063278",
+        "height_tail_radius_upper": "0.0000000000000000000000000000000000000000185857406947"
+      },
+      {
+        "state": 6,
+        "cases": {
+          "no_prime": {
+            "slope": [
+              "-4825.6908847135",
+              "4834.3348110874"
+            ],
+            "sign": "unresolved",
+            "heldout_overlap": true,
+            "mellin_overlap": true,
+            "known_terms_interval": [
+              "-4813.6717959683",
+              "4822.3157223423"
+            ],
+            "unknown_radius_upper": "12.0190839935",
+            "contains_reference": true,
+            "known_halfwidth": "48179937591553/10000000000",
+            "width": "96600256958009/10000000000"
+          },
+          "one_prime": {
+            "slope": [
+              "-4817.5766447131",
+              "4823.4743959364"
+            ],
+            "sign": "unresolved",
+            "heldout_overlap": true,
+            "mellin_overlap": true,
+            "known_terms_interval": [
+              "-4815.4619291370",
+              "4821.3596803602"
+            ],
+            "unknown_radius_upper": "2.1147132244",
+            "contains_reference": true,
+            "known_halfwidth": "24092054023743/5000000000",
+            "width": "19282102081299/2000000000"
+          }
+        },
+        "series_tail_radius": "0.0000000000051941729262912",
+        "quadrature_radius_upper": "0.0000000000000000000000000000615405269306",
+        "height_tail_radius_upper": "0.0000000000000000000000000000000000000002171009987813"
+      },
+      {
+        "state": 7,
+        "cases": {
+          "no_prime": {
+            "slope": [
+              "-11078.8835285583",
+              "11087.8045512758"
+            ],
+            "sign": "unresolved",
+            "heldout_overlap": true,
+            "mellin_overlap": true,
+            "known_terms_interval": [
+              "-11062.8873432556",
+              "11071.8083659731"
+            ],
+            "unknown_radius_upper": "15.9961892938",
+            "contains_reference": true,
+            "known_halfwidth": "221346957092287/20000000000",
+            "width": "221666880798341/10000000000"
+          },
+          "one_prime": {
+            "slope": [
+              "-11064.1028122644",
+              "11084.0731520911"
+            ],
+            "sign": "unresolved",
+            "heldout_overlap": true,
+            "mellin_overlap": true,
+            "known_terms_interval": [
+              "-11061.5547165613",
+              "11081.5250563880"
+            ],
+            "unknown_radius_upper": "2.5481017601",
+            "contains_reference": true,
+            "known_halfwidth": "221430797729493/20000000000",
+            "width": "44296351928711/2000000000"
+          }
+        },
+        "series_tail_radius": "0.0000000000111331188805759",
+        "quadrature_radius_upper": "0.0000000000000000000000000004939070305471",
+        "height_tail_radius_upper": "0.0000000000000000000000000000000000000017423918023606"
+      }
+    ],
+    "shift4_direct": [
+      {
+        "state": 1,
+        "cases": {
+          "no_prime": {
+            "slope": [
+              "-0.2068746478",
+              "6.2694605202"
+            ],
+            "sign": "unresolved",
+            "heldout_overlap": true,
+            "mellin_overlap": true,
+            "known_terms_interval": [
+              "3.0312847166",
+              "3.0313011558"
+            ],
+            "unknown_radius_upper": "3.2364617235",
+            "contains_reference": true,
+            "known_halfwidth": "20549/2500000000",
+            "width": "101192737/15625000"
+          },
+          "one_prime": {
+            "slope": [
+              "4.1177575067",
+              "4.4675785770"
+            ],
+            "sign": "positive",
+            "heldout_overlap": true,
+            "mellin_overlap": true,
+            "known_terms_interval": [
+              "4.2850034386",
+              "4.3003326451"
+            ],
+            "unknown_radius_upper": "0.1655483105",
+            "contains_reference": true,
+            "known_halfwidth": "30658413/4000000000",
+            "width": "3498210703/10000000000"
+          }
+        },
+        "series_tail_radius": "0.0016976203875291690106309",
+        "quadrature_radius_upper": "0.0000000000000000000000000000000000000002",
+        "height_tail_radius_upper": "0.0000000000000000000000000000000000000000000000000013"
+      },
+      {
+        "state": 2,
+        "cases": {
+          "no_prime": {
+            "slope": [
+              "-1.5928829183",
+              "8.6318422984"
+            ],
+            "sign": "unresolved",
+            "heldout_overlap": true,
+            "mellin_overlap": true,
+            "known_terms_interval": [
+              "3.5194629758",
+              "3.5194964044"
+            ],
+            "unknown_radius_upper": "5.1077522628",
+            "contains_reference": true,
+            "known_halfwidth": "167143/10000000000",
+            "width": "102247252167/10000000000"
+          },
+          "one_prime": {
+            "slope": [
+              "2.1973568310",
+              "3.3034341520"
+            ],
+            "sign": "positive",
+            "heldout_overlap": true,
+            "mellin_overlap": true,
+            "known_terms_interval": [
+              "2.7416503149",
+              "2.7591406680"
+            ],
+            "unknown_radius_upper": "0.5396998832",
+            "contains_reference": true,
+            "known_halfwidth": "174903531/20000000000",
+            "width": "1106077321/1000000000"
+          }
+        },
+        "series_tail_radius": "0.0045935963631895975476541",
+        "quadrature_radius_upper": "0.0000000000000000000000000000000000000076",
+        "height_tail_radius_upper": "0.0000000000000000000000000000000000000000000000000877"
+      },
+      {
+        "state": 3,
+        "cases": {
+          "no_prime": {
+            "slope": [
+              "-2.9215115908",
+              "10.6210528908"
+            ],
+            "sign": "unresolved",
+            "heldout_overlap": true,
+            "mellin_overlap": true,
+            "known_terms_interval": [
+              "3.8497422219",
+              "3.8497990780"
+            ],
+            "unknown_radius_upper": "6.7622670328",
+            "contains_reference": true,
+            "known_halfwidth": "568561/20000000000",
+            "width": "8464102801/625000000"
+          },
+          "one_prime": {
+            "slope": [
+              "2.6946583950",
+              "4.7782055439"
+            ],
+            "sign": "positive",
+            "heldout_overlap": true,
+            "mellin_overlap": true,
+            "known_terms_interval": [
+              "3.7261059786",
+              "3.7467579602"
+            ],
+            "unknown_radius_upper": "1.0224608468",
+            "contains_reference": true,
+            "known_halfwidth": "25814977/2500000000",
+            "width": "20835471489/10000000000"
+          }
+        },
+        "series_tail_radius": "0.0089867298670886262186768",
+        "quadrature_radius_upper": "0.0000000000000000000000000000000000002542",
+        "height_tail_radius_upper": "0.0000000000000000000000000000000000000000000000029485"
+      },
+      {
+        "state": 4,
+        "cases": {
+          "no_prime": {
+            "slope": [
+              "-4.0743347117",
+              "12.2413596802"
+            ],
+            "sign": "unresolved",
+            "heldout_overlap": true,
+            "mellin_overlap": true,
+            "known_terms_interval": [
+              "4.0834708726",
+              "4.0835540959"
+            ],
+            "unknown_radius_upper": "8.1433736510",
+            "contains_reference": true,
+            "known_halfwidth": "832233/20000000000",
+            "width": "163156943919/10000000000"
+          },
+          "one_prime": {
+            "slope": [
+              "0.6089520629",
+              "3.6684432541"
+            ],
+            "sign": "positive",
+            "heldout_overlap": true,
+            "mellin_overlap": true,
+            "known_terms_interval": [
+              "2.1202817891",
+              "2.1571135278"
+            ],
+            "unknown_radius_upper": "1.4968978170",
+            "contains_reference": true,
+            "known_halfwidth": "368317387/20000000000",
+            "width": "3824363989/1250000000"
+          }
+        },
+        "series_tail_radius": "0.0144319012544802720976249",
+        "quadrature_radius_upper": "0.0000000000000000000000000000000000044099",
+        "height_tail_radius_upper": "0.0000000000000000000000000000000000000000000000511670"
+      },
+      {
+        "state": 5,
+        "cases": {
+          "no_prime": {
+            "slope": [
+              "-4.4136250307",
+              "12.7042283129"
+            ],
+            "sign": "unresolved",
+            "heldout_overlap": true,
+            "mellin_overlap": true,
+            "known_terms_interval": [
+              "4.1452558088",
+              "4.1453474734"
+            ],
+            "unknown_radius_upper": "8.5425265398",
+            "contains_reference": true,
+            "known_halfwidth": "458323/10000000000",
+            "width": "42794633359/2500000000"
+          },
+          "one_prime": {
+            "slope": [
+              "6.4695578374",
+              "9.8338428260"
+            ],
+            "sign": "positive",
+            "heldout_overlap": true,
+            "mellin_overlap": true,
+            "known_terms_interval": [
+              "8.1288399678",
+              "8.1745606956"
+            ],
+            "unknown_radius_upper": "1.6429278913",
+            "contains_reference": true,
+            "known_halfwidth": "228603639/10000000000",
+            "width": "16821424943/5000000000"
+          }
+        },
+        "series_tail_radius": "0.0163542324829749957289123",
+        "quadrature_radius_upper": "0.0000000000000000000000000000000000099186",
+        "height_tail_radius_upper": "0.0000000000000000000000000000000000000000000001150844"
+      },
+      {
+        "state": 6,
+        "cases": {
+          "no_prime": {
+            "slope": [
+              "-5.4733697813",
+              "14.1172961553"
+            ],
+            "sign": "unresolved",
+            "heldout_overlap": true,
+            "mellin_overlap": true,
+            "known_terms_interval": [
+              "4.3219037654",
+              "4.3220226086"
+            ],
+            "unknown_radius_upper": "9.7718986405",
+            "contains_reference": true,
+            "known_halfwidth": "74277/1250000000",
+            "width": "97953329683/5000000000"
+          },
+          "one_prime": {
+            "slope": [
+              "0.7963582705",
+              "5.1013929528"
+            ],
+            "sign": "positive",
+            "heldout_overlap": true,
+            "mellin_overlap": true,
+            "known_terms_interval": [
+              "2.9344159009",
+              "2.9633353223"
+            ],
+            "unknown_radius_upper": "2.1146827621",
+            "contains_reference": true,
+            "known_halfwidth": "144597107/10000000000",
+            "width": "43050346823/10000000000"
+          }
+        },
+        "series_tail_radius": "0.0233748575012201253271486",
+        "quadrature_radius_upper": "0.0000000000000000000000000000000001158586",
+        "height_tail_radius_upper": "0.0000000000000000000000000000000000000000000013443062"
+      },
+      {
+        "state": 7,
+        "cases": {
+          "no_prime": {
+            "slope": [
+              "-6.4046889671",
+              "15.3257116847"
+            ],
+            "sign": "unresolved",
+            "heldout_overlap": true,
+            "mellin_overlap": true,
+            "known_terms_interval": [
+              "4.4604373127",
+              "4.4605854048"
+            ],
+            "unknown_radius_upper": "10.8342056732",
+            "contains_reference": true,
+            "known_halfwidth": "1480921/20000000000",
+            "width": "108652003259/5000000000"
+          },
+          "one_prime": {
+            "slope": [
+              "7.3748790954",
+              "12.5954607313"
+            ],
+            "sign": "positive",
+            "heldout_overlap": true,
+            "mellin_overlap": true,
+            "known_terms_interval": [
+              "9.9538312341",
+              "10.0165085926"
+            ],
+            "unknown_radius_upper": "2.5480315639",
+            "contains_reference": true,
+            "known_halfwidth": "125354717/4000000000",
+            "width": "52205816359/10000000000"
+          }
+        },
+        "series_tail_radius": "0.0309205592615558137650066",
+        "quadrature_radius_upper": "0.0000000000000000000000000000000009298483",
+        "height_tail_radius_upper": "0.0000000000000000000000000000000000000000000107890245"
+      }
+    ],
+    "shift4_analytic": [
+      {
+        "state": 1,
+        "cases": {
+          "no_prime": {
+            "slope": [
+              "-0.2068670408",
+              "6.2694529131"
+            ],
+            "sign": "unresolved",
+            "heldout_overlap": true,
+            "mellin_overlap": true,
+            "known_terms_interval": [
+              "3.0312914490",
+              "3.0312944233"
+            ],
+            "unknown_radius_upper": "3.2364608465",
+            "contains_reference": true,
+            "known_halfwidth": "29743/20000000000",
+            "width": "64763199539/10000000000"
+          },
+          "one_prime": {
+            "slope": [
+              "4.1177646649",
+              "4.4675714189"
+            ],
+            "sign": "positive",
+            "heldout_overlap": true,
+            "mellin_overlap": true,
+            "known_terms_interval": [
+              "4.2850105728",
+              "4.3003255110"
+            ],
+            "unknown_radius_upper": "0.1655482866",
+            "contains_reference": true,
+            "known_halfwidth": "76574691/10000000000",
+            "width": "174903377/500000000"
+          }
+        },
+        "series_tail_radius": "0.0016976202193078423786813",
+        "quadrature_radius_upper": "0.0000000000000000000000000000000000000002",
+        "height_tail_radius_upper": "0.0000000000000000000000000000000000000000000000000013"
+      },
+      {
+        "state": 2,
+        "cases": {
+          "no_prime": {
+            "slope": [
+              "-1.5928693955",
+              "8.6318287756"
+            ],
+            "sign": "unresolved",
+            "heldout_overlap": true,
+            "mellin_overlap": true,
+            "known_terms_interval": [
+              "3.5194749157",
+              "3.5194844644"
+            ],
+            "unknown_radius_upper": "5.1077506853",
+            "contains_reference": true,
+            "known_halfwidth": "95487/20000000000",
+            "width": "102246981711/10000000000"
+          },
+          "one_prime": {
+            "slope": [
+              "2.1973690369",
+              "3.3034219461"
+            ],
+            "sign": "positive",
+            "heldout_overlap": true,
+            "mellin_overlap": true,
+            "known_terms_interval": [
+              "2.7416624776",
+              "2.7591285054"
+            ],
+            "unknown_radius_upper": "0.5396998407",
+            "contains_reference": true,
+            "known_halfwidth": "87330139/10000000000",
+            "width": "2765132273/2500000000"
+          }
+        },
+        "series_tail_radius": "0.0045935960671784940135677",
+        "quadrature_radius_upper": "0.0000000000000000000000000000000000000076",
+        "height_tail_radius_upper": "0.0000000000000000000000000000000000000000000000000877"
+      },
+      {
+        "state": 3,
+        "cases": {
+          "no_prime": {
+            "slope": [
+              "-2.9214915786",
+              "10.6210328785"
+            ],
+            "sign": "unresolved",
+            "heldout_overlap": true,
+            "mellin_overlap": true,
+            "known_terms_interval": [
+              "3.8497598679",
+              "3.8497814321"
+            ],
+            "unknown_radius_upper": "6.7622646848",
+            "contains_reference": true,
+            "known_halfwidth": "107821/10000000000",
+            "width": "135425244571/10000000000"
+          },
+          "one_prime": {
+            "slope": [
+              "2.6946763862",
+              "4.7781875526"
+            ],
+            "sign": "positive",
+            "heldout_overlap": true,
+            "mellin_overlap": true,
+            "known_terms_interval": [
+              "3.7261239070",
+              "3.7467400319"
+            ],
+            "unknown_radius_upper": "1.0224607838",
+            "contains_reference": true,
+            "known_halfwidth": "206161249/20000000000",
+            "width": "1302194479/625000000"
+          }
+        },
+        "series_tail_radius": "0.0089867294259312303483938",
+        "quadrature_radius_upper": "0.0000000000000000000000000000000000002542",
+        "height_tail_radius_upper": "0.0000000000000000000000000000000000000000000000029485"
+      },
+      {
+        "state": 4,
+        "cases": {
+          "no_prime": {
+            "slope": [
+              "-4.0743094542",
+              "12.2413344227"
+            ],
+            "sign": "unresolved",
+            "heldout_overlap": true,
+            "mellin_overlap": true,
+            "known_terms_interval": [
+              "4.0834931850",
+              "4.0835317835"
+            ],
+            "unknown_radius_upper": "8.1433706853",
+            "contains_reference": true,
+            "known_halfwidth": "77197/4000000000",
+            "width": "163156438769/10000000000"
+          },
+          "one_prime": {
+            "slope": [
+              "0.6089759569",
+              "3.6684193601"
+            ],
+            "sign": "positive",
+            "heldout_overlap": true,
+            "mellin_overlap": true,
+            "known_terms_interval": [
+              "2.1203056014",
+              "2.1570897156"
+            ],
+            "unknown_radius_upper": "1.4968977379",
+            "contains_reference": true,
+            "known_halfwidth": "183920571/10000000000",
+            "width": "1912152127/625000000"
+          }
+        },
+        "series_tail_radius": "0.0144319006983785571893065",
+        "quadrature_radius_upper": "0.0000000000000000000000000000000000044099",
+        "height_tail_radius_upper": "0.0000000000000000000000000000000000000000000000511670"
+      },
+      {
+        "state": 5,
+        "cases": {
+          "no_prime": {
+            "slope": [
+              "-4.4135985960",
+              "12.7042018782"
+            ],
+            "sign": "unresolved",
+            "heldout_overlap": true,
+            "mellin_overlap": true,
+            "known_terms_interval": [
+              "4.1452791213",
+              "4.1453241609"
+            ],
+            "unknown_radius_upper": "8.5425234302",
+            "contains_reference": true,
+            "known_halfwidth": "112599/5000000000",
+            "width": "85589002371/5000000000"
+          },
+          "one_prime": {
+            "slope": [
+              "6.4695833705",
+              "9.8338172928"
+            ],
+            "sign": "positive",
+            "heldout_overlap": true,
+            "mellin_overlap": true,
+            "known_terms_interval": [
+              "8.1288654161",
+              "8.1745352472"
+            ],
+            "unknown_radius_upper": "1.6429278084",
+            "contains_reference": true,
+            "known_halfwidth": "456698311/20000000000",
+            "width": "33642339223/10000000000"
+          }
+        },
+        "series_tail_radius": "0.0163542319071799384127024",
+        "quadrature_radius_upper": "0.0000000000000000000000000000000000099186",
+        "height_tail_radius_upper": "0.0000000000000000000000000000000000000000000001150844"
+      },
+      {
+        "state": 6,
+        "cases": {
+          "no_prime": {
+            "slope": [
+              "-5.4733422440",
+              "14.1172686179"
+            ],
+            "sign": "unresolved",
+            "heldout_overlap": true,
+            "mellin_overlap": true,
+            "known_terms_interval": [
+              "4.3219280808",
+              "4.3219982931"
+            ],
+            "unknown_radius_upper": "9.7718954116",
+            "contains_reference": true,
+            "known_halfwidth": "702123/20000000000",
+            "width": "195906108619/10000000000"
+          },
+          "one_prime": {
+            "slope": [
+              "0.7963832448",
+              "5.1013679784"
+            ],
+            "sign": "positive",
+            "heldout_overlap": true,
+            "mellin_overlap": true,
+            "known_terms_interval": [
+              "2.9344407930",
+              "2.9633104303"
+            ],
+            "unknown_radius_upper": "2.1146826765",
+            "contains_reference": true,
+            "known_halfwidth": "288696373/20000000000",
+            "width": "5381230917/1250000000"
+          }
+        },
+        "series_tail_radius": "0.0233748569038839727176730",
+        "quadrature_radius_upper": "0.0000000000000000000000000000000001158586",
+        "height_tail_radius_upper": "0.0000000000000000000000000000000000000000000013443062"
+      },
+      {
+        "state": 7,
+        "cases": {
+          "no_prime": {
+            "slope": [
+              "-6.4046613404",
+              "15.3256840579"
+            ],
+            "sign": "unresolved",
+            "heldout_overlap": true,
+            "mellin_overlap": true,
+            "known_terms_interval": [
+              "4.4604617222",
+              "4.4605609953"
+            ],
+            "unknown_radius_upper": "10.8342024527",
+            "contains_reference": true,
+            "known_halfwidth": "992731/20000000000",
+            "width": "217303453983/10000000000"
+          },
+          "one_prime": {
+            "slope": [
+              "7.3749060590",
+              "12.5954337677"
+            ],
+            "sign": "positive",
+            "heldout_overlap": true,
+            "mellin_overlap": true,
+            "known_terms_interval": [
+              "9.9538581110",
+              "10.0164817157"
+            ],
+            "unknown_radius_upper": "2.5480314793",
+            "contains_reference": true,
+            "known_halfwidth": "626236047/20000000000",
+            "width": "52205277087/10000000000"
+          }
+        },
+        "series_tail_radius": "0.0309205586731369641993242",
+        "quadrature_radius_upper": "0.0000000000000000000000000000000009298483",
+        "height_tail_radius_upper": "0.0000000000000000000000000000000000000000000107890245"
+      }
+    ]
+  }
+}

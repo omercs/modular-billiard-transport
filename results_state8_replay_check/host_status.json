@@ -1,0 +1,15 @@
+{
+  "date_pacific": "2026-12-05",
+  "authorized_destination": "isaac-gcp",
+  "external_replay_status": "pending_reachable_host",
+  "observations": [
+    "An SSH connection using the configured alias, strict host-key verification and batch authentication timed out before the remote command ran.",
+    "A read-only Compute Engine instance lookup could not refresh the configured login (invalid_grant). The VM lifecycle state could not be verified.",
+    "The owner reported that the VM may have been removed."
+  ],
+  "files_transferred": false,
+  "remote_machine_metadata": null,
+  "remote_certificates": null,
+  "remote_timings": null,
+  "local_control": "local_replay"
+}

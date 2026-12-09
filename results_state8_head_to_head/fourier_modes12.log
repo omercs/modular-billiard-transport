@@ -1,0 +1,60 @@
+{'depth': 0, 'iteration': 0, 'lambda_width': 0.4370701271109283, 'a5_width': 0.10701024357695132}
+{'depth': 0, 'iteration': 1, 'lambda_width': 0.0034831882003345527, 'a5_width': 0.0002528373156565067}
+{'depth': 0, 'iteration': 2, 'lambda_width': 1.0223995372538042e-07, 'a5_width': 7.1507650148405766e-09}
+{'depth': 0, 'iteration': 3, 'lambda_width': 2.4896917463136444e-16, 'a5_width': 2.6419909451666325e-14}
+{'depth': 0, 'iteration': 4, 'lambda_width': 2.0499763693441514e-16, 'a5_width': 2.641683493382603e-14}
+{'depth': 0, 'iteration': 5, 'lambda_width': 2.0499763693441514e-16, 'a5_width': 2.641683493382603e-14}
+{'depth': 1, 'iteration': 0, 'lambda_width': 1.0249881846720757e-16, 'a5_width': 2.641683493382603e-14}
+{'depth': 1, 'iteration': 1, 'lambda_width': 1.0249881888079788e-16, 'a5_width': 2.641683493382603e-14}
+{'depth': 1, 'iteration': 2, 'lambda_width': 1.0249881929438818e-16, 'a5_width': 2.641683493382603e-14}
+{'depth': 2, 'iteration': 0, 'lambda_width': 5.1249409543796515e-17, 'a5_width': 2.641683493382603e-14}
+{'depth': 2, 'iteration': 1, 'lambda_width': 5.124940964719409e-17, 'a5_width': 2.641683493382603e-14}
+{'depth': 2, 'iteration': 2, 'lambda_width': 5.124940995738682e-17, 'a5_width': 2.641683493382603e-14}
+{'depth': 3, 'iteration': 0, 'lambda_width': 2.562470497869341e-17, 'a5_width': 2.641683493382603e-14}
+{'depth': 3, 'iteration': 1, 'lambda_width': 2.562470497869341e-17, 'a5_width': 2.641683493382603e-14}
+{'depth': 3, 'iteration': 2, 'lambda_width': 2.56247050303922e-17, 'a5_width': 2.641683493382603e-14}
+{'depth': 4, 'iteration': 0, 'lambda_width': 1.28123525151961e-17, 'a5_width': 2.641683493382603e-14}
+{'depth': 4, 'iteration': 1, 'lambda_width': 1.2812352541045493e-17, 'a5_width': 2.641683493382603e-14}
+{'depth': 4, 'iteration': 2, 'lambda_width': 1.2812352618593676e-17, 'a5_width': 2.641683493382603e-14}
+{'depth': 5, 'iteration': 0, 'lambda_width': 6.406176270522747e-18, 'a5_width': 2.641683493382603e-14}
+{'depth': 5, 'iteration': 1, 'lambda_width': 6.406176283447444e-18, 'a5_width': 2.641683493382603e-14}
+{'depth': 5, 'iteration': 2, 'lambda_width': 6.406176322221535e-18, 'a5_width': 2.641683493382603e-14}
+{'depth': 6, 'iteration': 0, 'lambda_width': 3.2030881740354646e-18, 'a5_width': 2.641683493382603e-14}
+{'depth': 6, 'iteration': 1, 'lambda_width': 3.2030881869601617e-18, 'a5_width': 2.641683493382603e-14}
+{'depth': 6, 'iteration': 2, 'lambda_width': 3.2030881998848587e-18, 'a5_width': 2.641683493382603e-14}
+{'depth': 7, 'iteration': 0, 'lambda_width': 1.6015441096359522e-18, 'a5_width': 2.641683493382603e-14}
+{'depth': 7, 'iteration': 1, 'lambda_width': 1.6015441128671264e-18, 'a5_width': 2.641683493382603e-14}
+{'depth': 7, 'iteration': 2, 'lambda_width': 1.601544119329475e-18, 'a5_width': 2.641683493382603e-14}
+{'depth': 8, 'iteration': 0, 'lambda_width': 8.007720111971235e-19, 'a5_width': 2.641683493382603e-14}
+{'depth': 8, 'iteration': 1, 'lambda_width': 8.007720160438849e-19, 'a5_width': 2.641683493382603e-14}
+{'depth': 8, 'iteration': 2, 'lambda_width': 8.00772017659472e-19, 'a5_width': 2.641683493382603e-14}
+{'depth': 9, 'iteration': 0, 'lambda_width': 4.003860112531167e-19, 'a5_width': 2.641683493382603e-14}
+{'depth': 9, 'iteration': 1, 'lambda_width': 4.0038601286870384e-19, 'a5_width': 2.641683493382603e-14}
+{'depth': 9, 'iteration': 2, 'lambda_width': 4.003860136764974e-19, 'a5_width': 2.641683493382603e-14}
+{'depth': 10, 'iteration': 0, 'lambda_width': 2.0019300804993905e-19, 'a5_width': 2.641683493382603e-14}
+{'depth': 10, 'iteration': 1, 'lambda_width': 2.0019300885773262e-19, 'a5_width': 2.641683493382603e-14}
+{'depth': 10, 'iteration': 2, 'lambda_width': 2.0019300966552619e-19, 'a5_width': 2.641683493382603e-14}
+{'depth': 11, 'iteration': 0, 'lambda_width': 1.0009650523665988e-19, 'a5_width': 2.641683493382603e-14}
+{'depth': 11, 'iteration': 1, 'lambda_width': 1.0009650584250505e-19, 'a5_width': 2.641683493382603e-14}
+{'depth': 11, 'iteration': 2, 'lambda_width': 1.0009650604445344e-19, 'a5_width': 2.641683493382603e-14}
+{'depth': 12, 'iteration': 0, 'lambda_width': 5.0048253224175113e-20, 'a5_width': 2.641683493382603e-14}
+{'depth': 12, 'iteration': 1, 'lambda_width': 5.00482535270977e-20, 'a5_width': 2.641683493382603e-14}
+{'depth': 12, 'iteration': 2, 'lambda_width': 5.0048253628071897e-20, 'a5_width': 2.641683493382603e-14}
+{'depth': 13, 'iteration': 0, 'lambda_width': 2.5024126965497242e-20, 'a5_width': 2.641683493382603e-14}
+{'depth': 13, 'iteration': 1, 'lambda_width': 2.5024127066471438e-20, 'a5_width': 2.641683493382603e-14}
+{'depth': 13, 'iteration': 2, 'lambda_width': 2.5024127167445634e-20, 'a5_width': 2.641683493382603e-14}
+{'depth': 14, 'iteration': 0, 'lambda_width': 1.2512063634209915e-20, 'a5_width': 2.641683493382603e-14}
+{'depth': 14, 'iteration': 1, 'lambda_width': 1.2512063709940562e-20, 'a5_width': 2.641683493382603e-14}
+{'depth': 14, 'iteration': 2, 'lambda_width': 1.2512063735184111e-20, 'a5_width': 2.641683493382603e-14}
+{'depth': 15, 'iteration': 0, 'lambda_width': 6.256031892835604e-21, 'a5_width': 2.641683493382603e-14}
+{'depth': 15, 'iteration': 1, 'lambda_width': 6.256031930700928e-21, 'a5_width': 2.641683493382603e-14}
+{'depth': 15, 'iteration': 2, 'lambda_width': 6.256031943322702e-21, 'a5_width': 2.641683493382603e-14}
+{'depth': 16, 'iteration': 0, 'lambda_width': 3.128015990594013e-21, 'a5_width': 2.641683493382603e-14}
+{'depth': 16, 'iteration': 1, 'lambda_width': 3.1280160032157874e-21, 'a5_width': 2.641683493382603e-14}
+{'depth': 16, 'iteration': 2, 'lambda_width': 3.1280160095266746e-21, 'a5_width': 2.641683493382603e-14}
+Traceback (most recent call last):
+  File "/private/var/folders/7w/yst88vg52gbfjm573m_hv9sh0000gn/T/state8-fourier-jvilys9r/state8_fourier_interval.py", line 209, in <module>
+    result=run(args.modes,args.nodes,args.bits,args.trace)
+  File "/private/var/folders/7w/yst88vg52gbfjm573m_hv9sh0000gn/T/state8-fourier-jvilys9r/state8_fourier_interval.py", line 178, in run
+    raise ArithmeticError(f'Contraction stalled: {history[-1]}')
+ArithmeticError: Contraction stalled: {'depth': 16, 'iteration': 2, 'lambda_width': 3.1280160095266746e-21, 'a5_width': 2.641683493382603e-14}

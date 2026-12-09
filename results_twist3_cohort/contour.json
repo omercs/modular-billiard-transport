@@ -1,0 +1,490 @@
+{
+  "protocol_sha256": "9e8844aa1a18bd21f5d601ecf9ba5655ac28ad17cb0266374b6e32094ed3b391",
+  "forecast_sha256": "2c99e58a927edf7e1b4256e2b63d31b52c164b9991aa65a672d217806f0eb36d",
+  "reference_sha256": "c9fc75bdd586b940afe6b45556e8384a03f9bb5a6194c34bc54e33045170e78e",
+  "rows": [
+    {
+      "state": 1,
+      "label": "1.0.1.1.1",
+      "cases": {
+        "no_prime": {
+          "method": "Gaussian vertical contour and absolutely convergent Dirichlet series",
+          "c": 12,
+          "alpha": "1/32",
+          "stop": 64,
+          "step": "1/2",
+          "order": 40,
+          "nmax": 160,
+          "bits": 320,
+          "slope": [
+            "-308860.6459531423272563329032656780110646413960",
+            "308866.7085390451727436670967343219889353586041"
+          ],
+          "dirichlet_radius_in_slope": "308822.7456398255034762341637009468208421076473",
+          "contour_tail_in_slope": "0.0000000000000000000000000000000000000001",
+          "quadrature_radius_in_slope": "0.0000000000000000000000000000000000561996"
+        },
+        "one_prime": {
+          "method": "Gaussian vertical contour and absolutely convergent Dirichlet series",
+          "c": 12,
+          "alpha": "1/32",
+          "stop": 64,
+          "step": "1/2",
+          "order": 40,
+          "nmax": 160,
+          "bits": 320,
+          "slope": [
+            "-631.4532378191705191261229535432015578501516",
+            "640.0385739331488168113770464567984421498485"
+          ],
+          "dirichlet_radius_in_slope": "4.2151978576970539044565398620095556267023",
+          "contour_tail_in_slope": "0.0000000000000000000000000000000000000001",
+          "quadrature_radius_in_slope": "0.0000000000000000000000000000000000561996"
+        },
+        "published": {
+          "method": "Gaussian vertical contour and absolutely convergent Dirichlet series",
+          "c": 12,
+          "alpha": "1/32",
+          "stop": 64,
+          "step": "1/2",
+          "order": 40,
+          "nmax": 160,
+          "bits": 320,
+          "slope": [
+            "4.3096359351365521808155865503105415002276",
+            "4.3096359426819002771428177968156487651934"
+          ],
+          "dirichlet_radius_in_slope": "0.0000000037726740169736396357502450606012",
+          "contour_tail_in_slope": "0.0000000000000000000000000000000000000001",
+          "quadrature_radius_in_slope": "0.0000000000000000000000000000000000561996"
+        }
+      },
+      "overlaps": {
+        "no_prime": {
+          "mellin_and_matched_contour": true,
+          "mellin_and_published": true,
+          "contour_and_published": true
+        },
+        "one_prime": {
+          "mellin_and_matched_contour": true,
+          "mellin_and_published": true,
+          "contour_and_published": true
+        }
+      }
+    },
+    {
+      "state": 2,
+      "label": "1.0.1.2.1",
+      "cases": {
+        "no_prime": {
+          "method": "Gaussian vertical contour and absolutely convergent Dirichlet series",
+          "c": 12,
+          "alpha": "1/32",
+          "stop": 64,
+          "step": "1/2",
+          "order": 40,
+          "nmax": 160,
+          "bits": 320,
+          "slope": [
+            "-3140275.5703596255332106045429841708323559482531",
+            "3140282.6093278744667893954570158291676440517470"
+          ],
+          "dirichlet_radius_in_slope": "3139877.9820788717865409978542970973553824062218",
+          "contour_tail_in_slope": "0.0000000000000000000000000000000000000001",
+          "quadrature_radius_in_slope": "0.0000000000000000000000000000000040125989"
+        },
+        "one_prime": {
+          "method": "Gaussian vertical contour and absolutely convergent Dirichlet series",
+          "c": 12,
+          "alpha": "1/32",
+          "stop": 64,
+          "step": "1/2",
+          "order": 40,
+          "nmax": 160,
+          "bits": 320,
+          "slope": [
+            "-6441.3451353523287988249297339461355983389456",
+            "6446.8459352043118261750702660538644016610545"
+          ],
+          "dirichlet_radius_in_slope": "42.8569693468268832977045240398854216709035",
+          "contour_tail_in_slope": "0.0000000000000000000000000000000000000001",
+          "quadrature_radius_in_slope": "0.0000000000000000000000000000000040125989"
+        },
+        "published": {
+          "method": "Gaussian vertical contour and absolutely convergent Dirichlet series",
+          "c": 12,
+          "alpha": "1/32",
+          "stop": 64,
+          "step": "1/2",
+          "order": 40,
+          "nmax": 160,
+          "bits": 320,
+          "slope": [
+            "2.7507398791069474237186096005935560093396",
+            "2.7507399558223863140365647567997093425268"
+          ],
+          "dirichlet_radius_in_slope": "0.0000000383577191854012500155906903538141",
+          "contour_tail_in_slope": "0.0000000000000000000000000000000000000001",
+          "quadrature_radius_in_slope": "0.0000000000000000000000000000000040125987"
+        }
+      },
+      "overlaps": {
+        "no_prime": {
+          "mellin_and_matched_contour": true,
+          "mellin_and_published": true,
+          "contour_and_published": true
+        },
+        "one_prime": {
+          "mellin_and_matched_contour": true,
+          "mellin_and_published": true,
+          "contour_and_published": true
+        }
+      }
+    },
+    {
+      "state": 3,
+      "label": "1.0.1.4.1",
+      "cases": {
+        "no_prime": {
+          "method": "Gaussian vertical contour and absolutely convergent Dirichlet series",
+          "c": 12,
+          "alpha": "1/32",
+          "stop": 64,
+          "step": "1/2",
+          "order": 40,
+          "nmax": 160,
+          "bits": 320,
+          "slope": [
+            "-16806724.4001862068362585842031442071284298177075",
+            "16806732.0998137931637414157968557928715701822926"
+          ],
+          "dirichlet_radius_in_slope": "16804656.5917186965462005428378370415339652072334",
+          "contour_tail_in_slope": "0.0000000000000000000000000000000000000001",
+          "quadrature_radius_in_slope": "0.0000000000000000000000000000001349759646"
+        },
+        "one_prime": {
+          "method": "Gaussian vertical contour and absolutely convergent Dirichlet series",
+          "c": 12,
+          "alpha": "1/32",
+          "stop": 64,
+          "step": "1/2",
+          "order": 40,
+          "nmax": 160,
+          "bits": 320,
+          "slope": [
+            "-34414.0680903155595468249765427375840056887004",
+            "34421.5410405438154531750234572624159943112997"
+          ],
+          "dirichlet_radius_in_slope": "229.3709043936880685671463339953674144886222",
+          "contour_tail_in_slope": "0.0000000000000000000000000000000000000001",
+          "quadrature_radius_in_slope": "0.0000000000000000000000000000001349759646"
+        },
+        "published": {
+          "method": "Gaussian vertical contour and absolutely convergent Dirichlet series",
+          "c": 12,
+          "alpha": "1/32",
+          "stop": 64,
+          "step": "1/2",
+          "order": 40,
+          "nmax": 160,
+          "bits": 320,
+          "slope": [
+            "4.0732310444288364651585982345975654084279",
+            "4.0732314550105930587451314340112449485853"
+          ],
+          "dirichlet_radius_in_slope": "0.0000002052908769857603954544464896411302",
+          "contour_tail_in_slope": "0.0000000000000000000000000000000000000001",
+          "quadrature_radius_in_slope": "0.0000000000000000000000000000001349759590"
+        }
+      },
+      "overlaps": {
+        "no_prime": {
+          "mellin_and_matched_contour": true,
+          "mellin_and_published": true,
+          "contour_and_published": true
+        },
+        "one_prime": {
+          "mellin_and_matched_contour": true,
+          "mellin_and_published": true,
+          "contour_and_published": true
+        }
+      }
+    },
+    {
+      "state": 4,
+      "label": "1.0.1.5.1",
+      "cases": {
+        "no_prime": {
+          "method": "Gaussian vertical contour and absolutely convergent Dirichlet series",
+          "c": 12,
+          "alpha": "1/32",
+          "stop": 64,
+          "step": "1/2",
+          "order": 40,
+          "nmax": 160,
+          "bits": 320,
+          "slope": [
+            "-57621687.5414228786583565730846435523292891497770",
+            "57621695.7085771213416434269153564476707108502231"
+          ],
+          "dirichlet_radius_in_slope": "57614824.4846436818924389368680226987730040604860",
+          "contour_tail_in_slope": "0.0000000000000000000000000000000000000001",
+          "quadrature_radius_in_slope": "0.0000000000000000000000000000023423536816"
+        },
+        "one_prime": {
+          "method": "Gaussian vertical contour and absolutely convergent Dirichlet series",
+          "c": 12,
+          "alpha": "1/32",
+          "stop": 64,
+          "step": "1/2",
+          "order": 40,
+          "nmax": 160,
+          "bits": 320,
+          "slope": [
+            "-117781.9327709134103066887095786601272812236914",
+            "117786.2102954928396933112904213398727187763087"
+          ],
+          "dirichlet_radius_in_slope": "786.3989559321520829347863092516198655445669",
+          "contour_tail_in_slope": "0.0000000000000000000000000000000000000001",
+          "quadrature_radius_in_slope": "0.0000000000000000000000000000023423536816"
+        },
+        "published": {
+          "method": "Gaussian vertical contour and absolutely convergent Dirichlet series",
+          "c": 12,
+          "alpha": "1/32",
+          "stop": 64,
+          "step": "1/2",
+          "order": 40,
+          "nmax": 160,
+          "bits": 320,
+          "slope": [
+            "2.3842544323583012508968093739844317996390",
+            "2.3842558400393112303524756995051558577904"
+          ],
+          "dirichlet_radius_in_slope": "0.0000007038404998503420551965146224076668",
+          "contour_tail_in_slope": "0.0000000000000000000000000000000000000001",
+          "quadrature_radius_in_slope": "0.0000000000000000000000000000023423535765"
+        }
+      },
+      "overlaps": {
+        "no_prime": {
+          "mellin_and_matched_contour": true,
+          "mellin_and_published": true,
+          "contour_and_published": true
+        },
+        "one_prime": {
+          "mellin_and_matched_contour": true,
+          "mellin_and_published": true,
+          "contour_and_published": true
+        }
+      }
+    },
+    {
+      "state": 5,
+      "label": "1.0.1.6.1",
+      "cases": {
+        "no_prime": {
+          "method": "Gaussian vertical contour and absolutely convergent Dirichlet series",
+          "c": 12,
+          "alpha": "1/32",
+          "stop": 64,
+          "step": "1/2",
+          "order": 40,
+          "nmax": 160,
+          "bits": 320,
+          "slope": [
+            "-80245245.6046023470016443704562766839854861875097",
+            "80245253.8953976529983556295437233160145138124904"
+          ],
+          "dirichlet_radius_in_slope": "80235686.0727131480938081565882374113754132282569",
+          "contour_tail_in_slope": "0.0000000000000000000000000000000000000001",
+          "quadrature_radius_in_slope": "0.0000000000000000000000000000052684063278"
+        },
+        "one_prime": {
+          "method": "Gaussian vertical contour and absolutely convergent Dirichlet series",
+          "c": 12,
+          "alpha": "1/32",
+          "stop": 64,
+          "step": "1/2",
+          "order": 40,
+          "nmax": 160,
+          "bits": 320,
+          "slope": [
+            "-164031.1965923162021358215687381379434657332641",
+            "164047.5001850275478641784312618620565342667360"
+          ],
+          "dirichlet_radius_in_slope": "1095.1566774780417861408671147762430338860937",
+          "contour_tail_in_slope": "0.0000000000000000000000000000000000000001",
+          "quadrature_radius_in_slope": "0.0000000000000000000000000000052684063278"
+        },
+        "published": {
+          "method": "Gaussian vertical contour and absolutely convergent Dirichlet series",
+          "c": 12,
+          "alpha": "1/32",
+          "stop": 64,
+          "step": "1/2",
+          "order": 40,
+          "nmax": 160,
+          "bits": 320,
+          "slope": [
+            "8.0888816844994475853351233660455515989544",
+            "8.0888836448673404912138850328724554189924"
+          ],
+          "dirichlet_radius_in_slope": "0.0000009801839384506068489659576640764305",
+          "contour_tail_in_slope": "0.0000000000000000000000000000000000000001",
+          "quadrature_radius_in_slope": "0.0000000000000000000000000000052684061093"
+        }
+      },
+      "overlaps": {
+        "no_prime": {
+          "mellin_and_matched_contour": true,
+          "mellin_and_published": true,
+          "contour_and_published": true
+        },
+        "one_prime": {
+          "mellin_and_matched_contour": true,
+          "mellin_and_published": true,
+          "contour_and_published": true
+        }
+      }
+    },
+    {
+      "state": 6,
+      "label": "1.0.1.8.1",
+      "cases": {
+        "no_prime": {
+          "method": "Gaussian vertical contour and absolutely convergent Dirichlet series",
+          "c": 12,
+          "alpha": "1/32",
+          "stop": 64,
+          "step": "1/2",
+          "order": 40,
+          "nmax": 160,
+          "bits": 320,
+          "slope": [
+            "-209231553.6778154354924334284655056090299308535483",
+            "209231562.3221845645075665715344943909700691464518"
+          ],
+          "dirichlet_radius_in_slope": "209207477.6916653946014489503163797795146957466464",
+          "contour_tail_in_slope": "0.0000000000000000000000000000000000000003",
+          "quadrature_radius_in_slope": "0.0000000000000000000000000000615405269306"
+        },
+        "one_prime": {
+          "method": "Gaussian vertical contour and absolutely convergent Dirichlet series",
+          "c": 12,
+          "alpha": "1/32",
+          "stop": 64,
+          "step": "1/2",
+          "order": 40,
+          "nmax": 160,
+          "bits": 320,
+          "slope": [
+            "-426655.3253170675627496804503957030088627341687",
+            "426661.2235110574372503195496042969911372658314"
+          ],
+          "dirichlet_radius_in_slope": "2855.5244852611547012759675521804118434130540",
+          "contour_tail_in_slope": "0.0000000000000000000000000000000000000003",
+          "quadrature_radius_in_slope": "0.0000000000000000000000000000615405269306"
+        },
+        "published": {
+          "method": "Gaussian vertical contour and absolutely convergent Dirichlet series",
+          "c": 12,
+          "alpha": "1/32",
+          "stop": 64,
+          "step": "1/2",
+          "order": 40,
+          "nmax": 160,
+          "bits": 320,
+          "slope": [
+            "2.3724867673733566940503237676674665593848",
+            "2.3724918788597872586327298452014269017922"
+          ],
+          "dirichlet_radius_in_slope": "0.0000025557431984335855607227581971930379",
+          "contour_tail_in_slope": "0.0000000000000000000000000000000000000003",
+          "quadrature_radius_in_slope": "0.0000000000000000000000000000615405242693"
+        }
+      },
+      "overlaps": {
+        "no_prime": {
+          "mellin_and_matched_contour": true,
+          "mellin_and_published": true,
+          "contour_and_published": true
+        },
+        "one_prime": {
+          "mellin_and_matched_contour": true,
+          "mellin_and_published": true,
+          "contour_and_published": true
+        }
+      }
+    },
+    {
+      "state": 7,
+      "label": "1.0.1.10.1",
+      "cases": {
+        "no_prime": {
+          "method": "Gaussian vertical contour and absolutely convergent Dirichlet series",
+          "c": 12,
+          "alpha": "1/32",
+          "stop": 64,
+          "step": "1/2",
+          "order": 40,
+          "nmax": 160,
+          "bits": 320,
+          "slope": [
+            "-448463503.5402037252150496146308881470379899551510",
+            "448463512.4597962747849503853691118529620100448491"
+          ],
+          "dirichlet_radius_in_slope": "448412432.4851986014075929569414726922059130859174",
+          "contour_tail_in_slope": "0.0000000000000000000000000000000000000018",
+          "quadrature_radius_in_slope": "0.0000000000000000000000000004939070305471"
+        },
+        "one_prime": {
+          "method": "Gaussian vertical contour and absolutely convergent Dirichlet series",
+          "c": 12,
+          "alpha": "1/32",
+          "stop": 64,
+          "step": "1/2",
+          "order": 40,
+          "nmax": 160,
+          "bits": 320,
+          "slope": [
+            "-914314.4618342207310349160002582459494353275069",
+            "914334.4307439042689650839997417540505646724932"
+          ],
+          "dirichlet_radius_in_slope": "6120.4919374039674499264872123563389209390746",
+          "contour_tail_in_slope": "0.0000000000000000000000000000000000000018",
+          "quadrature_radius_in_slope": "0.0000000000000000000000000004939070305471"
+        },
+        "published": {
+          "method": "Gaussian vertical contour and absolutely convergent Dirichlet series",
+          "c": 12,
+          "alpha": "1/32",
+          "stop": 64,
+          "step": "1/2",
+          "order": 40,
+          "nmax": 160,
+          "bits": 320,
+          "slope": [
+            "9.4451649360824791946051958025771404795461",
+            "9.4451758919724131336388493896800304941946"
+          ],
+          "dirichlet_radius_in_slope": "0.0000054779449281699164223470582140059862",
+          "contour_tail_in_slope": "0.0000000000000000000000000000000000000018",
+          "quadrature_radius_in_slope": "0.0000000000000000000000000004939070162855"
+        }
+      },
+      "overlaps": {
+        "no_prime": {
+          "mellin_and_matched_contour": true,
+          "mellin_and_published": true,
+          "contour_and_published": true
+        },
+        "one_prime": {
+          "mellin_and_matched_contour": true,
+          "mellin_and_published": true,
+          "contour_and_published": true
+        }
+      }
+    }
+  ]
+}

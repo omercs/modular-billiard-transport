@@ -1,0 +1,44 @@
+{
+  "state": "isolated lowest odd level-one Dirichlet state",
+  "results": [
+    {
+      "prime": 2,
+      "coefficient_interval": [
+        "-1.068374128264",
+        "-1.068292973824"
+      ],
+      "captured_mass_fraction_ball": "[0.1060583571923392736224590662269697956466 +/- 2.36e-41]",
+      "interval_width_improvement": 8.371426135156621,
+      "status": "improved certificate"
+    },
+    {
+      "prime": 3,
+      "coefficient_interval": [
+        "-0.456265643375",
+        "-0.456129065730"
+      ],
+      "captured_mass_fraction_ball": "[0.04438093363729075039494617542511772506844 +/- 9.14e-44]",
+      "interval_width_improvement": 1343.5308905567965,
+      "status": "improved certificate"
+    },
+    {
+      "prime": 5,
+      "coefficient_interval": [
+        "-0.290875792859",
+        "-0.290469317832"
+      ],
+      "captured_mass_fraction_ball": "[0.006764281946323523153305521111706364260389 +/- 3.79e-43]",
+      "interval_width_improvement": null,
+      "status": "first certificate"
+    }
+  ],
+  "validation_status": "all checks passed",
+  "next": "Fully covered p=2 Hecke expectation with quadratic spectral error bound",
+  "limitations": [
+    "Computer-assisted; no independent proof/code audit.",
+    "Five other intervals remain existence-only.",
+    "No full-domain Hecke expectation computed.",
+    "Other primes remain numerical.",
+    "No physical quantum-gravity claim established."
+  ]
+}

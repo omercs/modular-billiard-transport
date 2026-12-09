@@ -1,0 +1,52 @@
+{
+  "stage": "contour",
+  "total_seconds": 4.522471124771982,
+  "rows": [
+    {
+      "state": 1,
+      "no_prime_seconds": 0.061154874972999096,
+      "one_prime_seconds": 0.10041608335450292,
+      "published_seconds": 0.4842806672677398
+    },
+    {
+      "state": 2,
+      "no_prime_seconds": 0.060621125157922506,
+      "one_prime_seconds": 0.10042025009170175,
+      "published_seconds": 0.4829228329472244
+    },
+    {
+      "state": 3,
+      "no_prime_seconds": 0.06026812503114343,
+      "one_prime_seconds": 0.10073916707187891,
+      "published_seconds": 0.4843302499502897
+    },
+    {
+      "state": 4,
+      "no_prime_seconds": 0.060659625101834536,
+      "one_prime_seconds": 0.10086220921948552,
+      "published_seconds": 0.4838694999925792
+    },
+    {
+      "state": 5,
+      "no_prime_seconds": 0.06098841596394777,
+      "one_prime_seconds": 0.10030491603538394,
+      "published_seconds": 0.4834415828809142
+    },
+    {
+      "state": 6,
+      "no_prime_seconds": 0.06111033400520682,
+      "one_prime_seconds": 0.10114258294925094,
+      "published_seconds": 0.4848023750819266
+    },
+    {
+      "state": 7,
+      "no_prime_seconds": 0.06115429103374481,
+      "one_prime_seconds": 0.10039237514138222,
+      "published_seconds": 0.48508054204285145
+    }
+  ],
+  "machine": "arm64",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "python": "3.10.16",
+  "python_flint": "0.9.0"
+}

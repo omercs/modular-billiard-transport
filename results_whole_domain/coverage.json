@@ -1,0 +1,218 @@
+{
+  "status": "exact coverage, branch inequalities and identities passed",
+  "patch_count": 9,
+  "partition": {
+    "branch_inequalities": [
+      {
+        "name": "up_left",
+        "x": [
+          "0",
+          "1/4"
+        ],
+        "minimum_bounds": {
+          "positive_lower_radicand": "15/16",
+          "nonnegative_height": "21/4",
+          "above_physical_arc": "0",
+          "below_source_cutoff": "75/4",
+          "below_upward_cutoff": "0",
+          "left_half": "0"
+        }
+      },
+      {
+        "name": "up_right",
+        "x": [
+          "1/4",
+          "1/2"
+        ],
+        "minimum_bounds": {
+          "positive_lower_radicand": "3/4",
+          "nonnegative_height": "85/16",
+          "above_physical_arc": "0",
+          "below_source_cutoff": "75/4",
+          "below_upward_cutoff": "0",
+          "right_half": "0"
+        }
+      },
+      {
+        "name": "down0_invert_left",
+        "x": [
+          "0",
+          "1/4"
+        ],
+        "minimum_bounds": {
+          "positive_lower_radicand": "15/16",
+          "nonnegative_height": "3",
+          "above_physical_arc": "0",
+          "below_source_cutoff": "21",
+          "untranslated_strip": "0",
+          "inside_circle": "0"
+        }
+      },
+      {
+        "name": "down0_invert_translate",
+        "x": [
+          "1/4",
+          "1/2"
+        ],
+        "minimum_bounds": {
+          "positive_lower_radicand": "3/4",
+          "nonnegative_height": "0",
+          "above_physical_arc": "0",
+          "below_source_cutoff": "93/4",
+          "translated_strip": "0"
+        }
+      },
+      {
+        "name": "down0_invert_right",
+        "x": [
+          "1/4",
+          "1/2"
+        ],
+        "minimum_bounds": {
+          "positive_lower_radicand": "15/16",
+          "nonnegative_height": "2",
+          "above_physical_arc": "0",
+          "below_source_cutoff": "337/16",
+          "untranslated_strip": "0",
+          "inside_circle": "0"
+        }
+      },
+      {
+        "name": "down0_direct",
+        "x": [
+          "0",
+          "1/2"
+        ],
+        "minimum_bounds": {
+          "positive_lower_radicand": "15/4",
+          "nonnegative_height": "21",
+          "above_physical_arc": "3",
+          "below_source_cutoff": "0",
+          "outside_circle": "0"
+        }
+      },
+      {
+        "name": "down1_invert_translate",
+        "x": [
+          "0",
+          "1/2"
+        ],
+        "minimum_bounds": {
+          "positive_lower_radicand": "3/4",
+          "nonnegative_height": "1",
+          "above_physical_arc": "0",
+          "below_source_cutoff": "22",
+          "translated_strip": "0"
+        }
+      },
+      {
+        "name": "down1_invert",
+        "x": [
+          "0",
+          "1/2"
+        ],
+        "minimum_bounds": {
+          "positive_lower_radicand": "7/4",
+          "nonnegative_height": "0",
+          "above_physical_arc": "1",
+          "below_source_cutoff": "85/4",
+          "untranslated_strip": "0",
+          "inside_circle": "0"
+        }
+      },
+      {
+        "name": "down1_direct",
+        "x": [
+          "0",
+          "1/2"
+        ],
+        "minimum_bounds": {
+          "positive_lower_radicand": "3",
+          "nonnegative_height": "85/4",
+          "above_physical_arc": "2",
+          "below_source_cutoff": "0",
+          "outside_circle": "0"
+        }
+      }
+    ],
+    "vertical_coverage_chains": [
+      {
+        "term": "(z+1)/2",
+        "x": [
+          "0",
+          "1/2"
+        ],
+        "patches": [
+          "down1_invert_translate",
+          "down1_invert",
+          "down1_direct"
+        ]
+      },
+      {
+        "term": "2z",
+        "x": [
+          "0",
+          "1/4"
+        ],
+        "patches": [
+          "up_left"
+        ]
+      },
+      {
+        "term": "2z",
+        "x": [
+          "1/4",
+          "1/2"
+        ],
+        "patches": [
+          "up_right"
+        ]
+      },
+      {
+        "term": "z/2",
+        "x": [
+          "0",
+          "1/4"
+        ],
+        "patches": [
+          "down0_invert_left",
+          "down0_direct"
+        ]
+      },
+      {
+        "term": "z/2",
+        "x": [
+          "1/4",
+          "1/2"
+        ],
+        "patches": [
+          "down0_invert_translate",
+          "down0_invert_right",
+          "down0_direct"
+        ]
+      }
+    ],
+    "scope": "Exact almost-everywhere coverage; all boundary curves are explicitly described in the proof."
+  },
+  "circle_numerators": {
+    "(2, 0, 0, 1)": "4*x^2 + 4*y^2 - 1",
+    "(2, -1, 0, 1)": "4*x^2 - 4*x + 4*y^2",
+    "(0, -2, 1, 0)": "-x^4 - 2*x^2*y^2 + 4*x^2 - y^4 + 4*y^2",
+    "(1, -2, 1, 0)": "-4*x^3 + 4*x^2 - 4*x*y^2 + 4*y^2",
+    "(1, 0, 0, 2)": "4*x^2 + 4*y^2 - 16",
+    "(-1, -1, 1, -1)": "4*x^3 - 8*x^2 + 4*x*y^2 + 4*x",
+    "(0, -2, 1, -1)": "-x^4 + 4*x^3 - 2*x^2*y^2 - 2*x^2 + 4*x*y^2 - 4*x - y^4 + 2*y^2 + 3",
+    "(1, -1, 0, 2)": "4*x^2 - 8*x + 4*y^2 - 12"
+  },
+  "radicand_differences": {
+    "a^2-g^2": "4*x - 1",
+    "b^2-a^2": "-4*x + 4",
+    "b^2-g^2": "3",
+    "c^2-g^2": "-2*x + 2",
+    "d^2-c^2": "4*x"
+  },
+  "source_cutoff": "y>5 gives zero",
+  "upward_cutoff": "y>5/2 gives zero",
+  "downward_height_bound_squared": "16/3 < 25",
+  "analytic_counting_argument": "whole_domain_proof.txt; identities do not replace its inequalities"
+}

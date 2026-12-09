@@ -1,0 +1,38 @@
+{
+  "stage": "termwise",
+  "total_seconds": 3.9845588747411966,
+  "rows": [
+    {
+      "state": 1,
+      "paired_seconds": 0.5750751667656004
+    },
+    {
+      "state": 2,
+      "paired_seconds": 0.5706660002470016
+    },
+    {
+      "state": 3,
+      "paired_seconds": 0.5626670839264989
+    },
+    {
+      "state": 4,
+      "paired_seconds": 0.5572847090661526
+    },
+    {
+      "state": 5,
+      "paired_seconds": 0.5779266250319779
+    },
+    {
+      "state": 6,
+      "paired_seconds": 0.5713592497631907
+    },
+    {
+      "state": 7,
+      "paired_seconds": 0.5672676251269877
+    }
+  ],
+  "machine": "arm64",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "python": "3.10.16",
+  "python_flint": "0.9.0"
+}

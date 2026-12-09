@@ -1,0 +1,11 @@
+{
+  "status": "refused branch certificate",
+  "box": [
+    "1/5",
+    "6/25",
+    "6/5",
+    "31/25"
+  ],
+  "reason": "The upward p=5 image touches x=0 at the left boundary after translation; strict positive-parity validation fails.",
+  "action": "Move the lower x endpoint to 41/200; a geometric change, no coefficient fitting."
+}

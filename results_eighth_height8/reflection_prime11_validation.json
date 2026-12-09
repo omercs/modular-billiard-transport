@@ -1,0 +1,36 @@
+{
+  "forecast_sha256": "74adf7d0748b802483b2962f106f5a4007ad30e78cfb53fcbde8354391077674",
+  "extended_sha256": "31b72def1e5b6c0d93781fde91f82a4f6b5ef9c1b65b20cf3b0be3324569699d",
+  "reference_sha256": "1f07f6a3fb8d76811938e3bf4a1096b632a469eeb2e2de4e6ddcf09858b7a615",
+  "label": "1.0.1.11.1",
+  "held_out": [
+    "-0.38735587467245087983",
+    "-0.38735587467245087982"
+  ],
+  "all_rows_contain_reference": true,
+  "row_checks": {
+    "primary:36:single_3/2": true,
+    "primary:36:single_7/4": true,
+    "primary:36:single_2": true,
+    "primary:36:pair": true,
+    "primary:36:four": true,
+    "primary:36:six": true,
+    "primary:48:single_3/2": true,
+    "primary:48:single_7/4": true,
+    "primary:48:single_2": true,
+    "primary:48:pair": true,
+    "primary:48:four": true,
+    "primary:48:six": true,
+    "secondary:36:four_from_2": true,
+    "secondary:36:six_from_2": true,
+    "secondary:36:four_from_5/2": true,
+    "secondary:36:six_from_5/2": true,
+    "secondary:48:four_from_2": true,
+    "secondary:48:six_from_2": true,
+    "secondary:48:four_from_5/2": true,
+    "secondary:48:six_from_5/2": true
+  },
+  "intersection_contains_reference": true,
+  "extended_intersection_contains_reference": true,
+  "degree_only_control_contains_reference": true
+}
