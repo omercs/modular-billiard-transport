@@ -1069,18 +1069,14 @@
     <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;">
       <div>
         <h2 style="font-size:0.96rem;color:#0f172a;">Reproducibility &amp; Deterministic Replay (python-flint 0.9.0)</h2>
-        <p style="font-size:0.82rem;color:var(--ink-muted);">Run all five verification scripts from the repository root with assertions enabled to reproduce every certified interval.</p>
+        <p style="font-size:0.82rem;color:var(--ink-muted);">From the repository root, install the dependencies in requirements.txt and run the five paper checks.</p>
       </div>
       <div>
         <button class="btn" id="copyReplayBtn">Copy Replay Commands</button>
         <span class="copy-msg" id="copyMsg"></span>
       </div>
     </div>
-    <pre class="replay-block" id="replayCommands">python3 packet_scattering.py --check
-python3 packet_three_prime.py --check
-python3 two_detector_balance.py --check
-python3 wall_transport_bounds.py --check
-python3 packet_binary_readout.py --check</pre>
+    <pre class="replay-block" id="replayCommands">python3 replay.py</pre>
   </div>
 </footer>
 

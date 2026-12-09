@@ -9,7 +9,7 @@ from matplotlib import pyplot as plt
 from matplotlib.ticker import MultipleLocator
 
 HERE = Path(__file__).resolve().parent
-ARCHIVE = HERE.parents[0] / "results_packet_scattering" / "comparison.json"
+ARCHIVE = HERE.parent / "research" / "wavepackets" / "results_packet_scattering" / "comparison.json"
 
 
 def main():
