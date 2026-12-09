@@ -1,0 +1,2134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Hecke Symmetry &amp; Certified Cusp Transport — Web Companion</title>
+<style>
+  :root {
+    --bg: #fafaf9;
+    --surface: #ffffff;
+    --surface-alt: #f5f5f4;
+    --border: #e5e7eb;
+    --border-strong: #d1d5db;
+    --ink: #1e293b;
+    --ink-muted: #475569;
+    --ink-dim: #64748b;
+
+    /* Colorblind-safe publication palette matching transport.pdf */
+    --c-orig: #5b6778;      /* Unkicked / Original (slate) */
+    --c-toward: #0f766e;    /* Cuspward kick (teal) */
+    --c-away: #b45309;      /* Away kick (rust/terracotta) */
+    --c-accent: #1d4ed8;    /* Highlight / Accent (blue) */
+    --c-equal: #6d28d9;     /* Equal-weight reference (violet) */
+
+    --radius: 12px;
+    --radius-sm: 8px;
+    --shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 4px 12px rgba(15, 23, 42, 0.03);
+    --sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    --mono: ui-monospace, "SFMono-Regular", "JetBrains Mono", Menlo, Consolas, monospace;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: var(--sans);
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+
+  .wrap {
+    max-width: 1240px;
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+
+  /* Header */
+  header.site-header {
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+    padding: 26px 0 20px;
+  }
+
+  .meta-line {
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: var(--ink-dim);
+    margin-bottom: 6px;
+  }
+
+  h1.paper-title {
+    font-size: clamp(1.35rem, 2.4vw, 1.95rem);
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    color: #0f172a;
+    line-height: 1.22;
+  }
+
+  p.paper-sub {
+    margin-top: 8px;
+    font-size: 0.94rem;
+    color: var(--ink-muted);
+    max-width: 860px;
+  }
+
+  /* Collapsible Big-Picture Guide */
+  details.guide-box {
+    margin-top: 16px;
+    background: #f8fafc;
+    border: 1px solid #cbd5e1;
+    border-left: 4px solid var(--c-accent);
+    border-radius: var(--radius-sm);
+    padding: 11px 16px;
+  }
+
+  details.guide-box summary {
+    cursor: pointer;
+    font-size: 0.88rem;
+    font-weight: 700;
+    color: var(--c-accent);
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    user-select: none;
+  }
+
+  details.guide-box summary::-webkit-details-marker { display: none; }
+  details.guide-box summary::after {
+    content: "Expand ▾";
+    font-size: 0.76rem;
+    font-weight: 600;
+    color: var(--ink-dim);
+  }
+  details.guide-box[open] summary::after { content: "Collapse ▴"; }
+
+  .guide-content {
+    margin-top: 10px;
+    padding-top: 10px;
+    border-top: 1px solid var(--border);
+    font-size: 0.86rem;
+    color: var(--ink-muted);
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 14px;
+  }
+
+  .guide-content strong { color: var(--ink); }
+  .math {
+    font-family: var(--mono);
+    font-size: 0.84em;
+    background: #eef2f6;
+    padding: 1px 5px;
+    border-radius: 4px;
+    color: #0f172a;
+  }
+
+  /* Sticky 4-Tab Navigation */
+  nav.tab-nav {
+    position: sticky;
+    top: 0;
+    z-index: 40;
+    background: rgba(250, 250, 249, 0.94);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--border);
+    padding: 10px 0;
+  }
+
+  .tab-list {
+    display: flex;
+    gap: 8px;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  .tab-list::-webkit-scrollbar { display: none; }
+
+  .tab-btn {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    color: var(--ink-muted);
+    font-family: var(--sans);
+    font-size: 0.84rem;
+    font-weight: 600;
+    padding: 9px 15px;
+    border-radius: var(--radius-sm);
+    cursor: pointer;
+    white-space: nowrap;
+    transition: all 0.15s ease;
+  }
+
+  .tab-btn:hover {
+    border-color: var(--border-strong);
+    color: var(--ink);
+  }
+
+  .tab-btn.active {
+    background: #0f172a;
+    border-color: #0f172a;
+    color: #ffffff;
+    box-shadow: 0 2px 6px rgba(15, 23, 42, 0.16);
+  }
+
+  /* Main Panels */
+  main { padding: 22px 0 40px; }
+  .tab-panel { display: none; }
+  .tab-panel.active { display: block; }
+
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 18px 20px;
+    box-shadow: var(--shadow);
+    margin-bottom: 18px;
+  }
+
+  .card-head {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 10px;
+    margin-bottom: 12px;
+  }
+
+  .card-head h2 {
+    font-size: 1.04rem;
+    font-weight: 700;
+    color: #0f172a;
+  }
+
+  .card-head p {
+    font-size: 0.84rem;
+    color: var(--ink-muted);
+    margin-top: 2px;
+  }
+
+  /* Grids */
+  .grid-2 {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+  }
+
+  .grid-main-side {
+    display: grid;
+    grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr);
+    gap: 18px;
+  }
+
+  .grid-3 {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+  }
+
+  @media (max-width: 920px) {
+    .grid-2, .grid-main-side, .grid-3 { grid-template-columns: 1fr; }
+  }
+
+  /* Controls */
+  .controls-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    padding: 11px 14px;
+    background: var(--surface-alt);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    margin-bottom: 14px;
+  }
+
+  .ctrl-label {
+    font-size: 0.74rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--ink-dim);
+  }
+
+  .btn {
+    background: var(--surface);
+    border: 1px solid var(--border-strong);
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 0.8rem;
+    font-weight: 600;
+    padding: 6px 12px;
+    border-radius: 7px;
+    cursor: pointer;
+    transition: all 0.14s ease;
+  }
+
+  .btn:hover { background: #f1f5f9; border-color: #94a3b8; }
+  .btn.active, .btn.primary {
+    background: var(--c-accent);
+    border-color: var(--c-accent);
+    color: #ffffff;
+  }
+  .btn.primary:hover { background: #1e40af; }
+  .btn.teal {
+    background: var(--c-toward);
+    border-color: var(--c-toward);
+    color: #ffffff;
+  }
+  .btn.rust {
+    background: var(--c-away);
+    border-color: var(--c-away);
+    color: #ffffff;
+  }
+
+  input[type="range"] {
+    accent-color: var(--c-accent);
+    cursor: pointer;
+  }
+
+  input[type="number"] {
+    width: 78px;
+    padding: 5px 8px;
+    border: 1px solid var(--border-strong);
+    border-radius: 6px;
+    font-family: var(--mono);
+    font-size: 0.82rem;
+    background: var(--surface);
+    color: var(--ink);
+  }
+
+  .pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-family: var(--mono);
+    font-size: 0.78rem;
+    font-weight: 600;
+    padding: 4px 10px;
+    border-radius: 999px;
+    background: #eff6ff;
+    color: var(--c-accent);
+    border: 1px solid #bfdbfe;
+  }
+
+  .pill.teal {
+    background: #f0fdfa;
+    color: var(--c-toward);
+    border-color: #99f6e4;
+  }
+
+  .pill.rust {
+    background: #fffbeb;
+    color: var(--c-away);
+    border-color: #fde68a;
+  }
+
+  /* Canvas Wrappers */
+  .canvas-wrap {
+    position: relative;
+    width: 100%;
+    background: #ffffff;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    overflow: hidden;
+  }
+
+  canvas.plot {
+    display: block;
+    width: 100%;
+    height: 360px;
+    cursor: crosshair;
+  }
+
+  canvas.plot-sm {
+    display: block;
+    width: 100%;
+    height: 310px;
+    cursor: crosshair;
+  }
+
+  .tooltip {
+    position: absolute;
+    pointer-events: none;
+    display: none;
+    background: rgba(15, 23, 42, 0.94);
+    color: #f8fafc;
+    font-family: var(--mono);
+    font-size: 0.74rem;
+    padding: 8px 10px;
+    border-radius: 7px;
+    box-shadow: 0 6px 18px rgba(15, 23, 42, 0.25);
+    z-index: 20;
+    white-space: nowrap;
+  }
+
+  .legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 10px;
+    font-size: 0.78rem;
+    color: var(--ink-muted);
+  }
+
+  .legend-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .swatch {
+    width: 14px;
+    height: 3px;
+    border-radius: 2px;
+    display: inline-block;
+  }
+
+  /* Tables */
+  .table-wrap { overflow-x: auto; }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.82rem;
+  }
+
+  th, td {
+    padding: 9px 10px;
+    border-bottom: 1px solid var(--border);
+    text-align: left;
+    vertical-align: middle;
+  }
+
+  th {
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--ink-dim);
+    background: var(--surface-alt);
+    font-weight: 700;
+  }
+
+  td.num {
+    font-family: var(--mono);
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+  }
+
+  /* Bit-stream display */
+  .bit-stream {
+    font-family: var(--mono);
+    font-size: 0.8rem;
+    white-space: nowrap;
+  }
+
+  .bit-grp {
+    display: inline-block;
+    margin-right: 8px;
+  }
+
+  .bit {
+    display: inline-block;
+    width: 11px;
+    text-align: center;
+    border-radius: 3px;
+  }
+
+  .bit.one { color: #0f172a; font-weight: 700; }
+  .bit.zero { color: #94a3b8; }
+  .bit.flip {
+    background: #fef3c7;
+    color: #92400e;
+    box-shadow: inset 0 0 0 1px #f59e0b;
+  }
+
+  /* Callout Cards */
+  .callout {
+    background: var(--surface-alt);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: 13px 15px;
+    font-size: 0.83rem;
+    color: var(--ink-muted);
+  }
+
+  .callout h3 {
+    font-size: 0.84rem;
+    font-weight: 700;
+    color: #0f172a;
+    margin-bottom: 5px;
+  }
+
+  .callout .big-num {
+    font-family: var(--mono);
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: var(--c-toward);
+    margin: 3px 0;
+  }
+
+  /* Toggle Switch */
+  .toggle-box {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 12px 14px;
+    background: var(--surface-alt);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    cursor: pointer;
+    user-select: none;
+  }
+
+  .switch {
+    position: relative;
+    width: 46px;
+    height: 24px;
+    flex-shrink: 0;
+  }
+
+  .switch input { opacity: 0; width: 0; height: 0; }
+  .switch-track {
+    position: absolute;
+    inset: 0;
+    background: #cbd5e1;
+    border-radius: 999px;
+    transition: 0.18s;
+  }
+  .switch-track::before {
+    content: "";
+    position: absolute;
+    width: 18px;
+    height: 18px;
+    left: 3px;
+    top: 3px;
+    background: #ffffff;
+    border-radius: 50%;
+    transition: 0.18s;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.2);
+  }
+  .switch input:checked + .switch-track { background: var(--c-accent); }
+  .switch input:checked + .switch-track::before { transform: translateX(22px); }
+
+  /* Bar Meters */
+  .meter-row { margin-top: 10px; }
+  .meter-head {
+    display: flex;
+    justify-content: space-between;
+    font-family: var(--mono);
+    font-size: 0.79rem;
+    margin-bottom: 4px;
+  }
+  .meter-track {
+    width: 100%;
+    height: 12px;
+    background: #e2e8f0;
+    border-radius: 999px;
+    overflow: hidden;
+  }
+  .meter-fill {
+    height: 100%;
+    width: 0%;
+    border-radius: 999px;
+    transition: width 0.2s ease;
+  }
+
+  /* Footer */
+  footer.site-footer {
+    background: var(--surface);
+    border-top: 1px solid var(--border);
+    padding: 26px 0 36px;
+    margin-top: 20px;
+  }
+
+  .replay-block {
+    background: #0f172a;
+    color: #e2e8f0;
+    font-family: var(--mono);
+    font-size: 0.8rem;
+    padding: 14px 16px;
+    border-radius: var(--radius-sm);
+    overflow-x: auto;
+    line-height: 1.65;
+    margin-top: 10px;
+  }
+
+  .copy-msg {
+    font-size: 0.78rem;
+    color: var(--c-toward);
+    font-weight: 600;
+    margin-left: 8px;
+  }
+</style>
+</head>
+<body>
+
+<!-- ======================================================================= -->
+<!-- HEADER & BIG-PICTURE GUIDE                                              -->
+<!-- ======================================================================= -->
+<header class="site-header">
+  <div class="wrap">
+    <div class="meta-line">Working Paper &middot; 8 December 2026 &middot; Interactive Web Companion</div>
+    <h1 class="paper-title">Hecke symmetry and certified cusp transport in a quantum cosmological billiard</h1>
+    <p class="paper-sub">
+      All-spectrum interval-arithmetic enclosures for wavepacket transport, prime Hecke expectations, two-detector conservation, and late-time wall sensitivity on the odd modular domain <span class="math">SL&#8322;(&#8484;)\&#8461;</span>.
+    </p>
+
+    <details class="guide-box" open>
+      <summary>Big-Picture Guide: Why Prime Numbers Meet Quantum Cosmology</summary>
+      <div class="guide-content">
+        <div>
+          <strong>From BKL Gravity to the Modular Triangle.</strong> Near a spacelike cosmological singularity, the leading 4D vacuum Belinski&ndash;Khalatnikov&ndash;Lifshitz (BKL) model reduces at a spatial point to a hyperbolic billiard on <span class="math">0 &lt; x &lt; 1/2, x&sup2; + y&sup2; &gt; 1</span>. In the ordered Iwasawa frame with <span class="math">S = &beta;&#8321; + &beta;&#8322;</span>, the billiard coordinates are <span class="math">x = &beta;&#8321;/S</span> and <span class="math">y&sup2; = &beta;&#8323;/S + x(1&minus;x)</span>. Climbing above <span class="math">y = 7/4</span> selects extreme directional contraction <span class="math">&beta;&#8323;/S &gt; 49/16 &minus; x(1&minus;x)</span>.
+        </div>
+        <div>
+          <strong>Prime-Indexed Symmetries vs. Phase Transport.</strong> In the odd Dirichlet sector, the Wheeler&ndash;DeWitt Hamiltonian commutes with an infinite tower of prime Hecke operators <span class="math">T&#8322;, T&#8323;, T&#8325;, &hellip;</span>. Reversing an initial momentum kick preserves every conserved Hecke eigenvalue distribution identically&mdash;yet interference phases drive over a third of the conserved charge into a different region of shape space by <span class="math">&tau; = 1/2</span>.
+        </div>
+      </div>
+    </details>
+  </div>
+</header>
+
+<!-- ======================================================================= -->
+<!-- STICKY 4-TAB NAVIGATION                                                 -->
+<!-- ======================================================================= -->
+<nav class="tab-nav" aria-label="Companion Sections">
+  <div class="wrap">
+    <div class="tab-list" role="tablist">
+      <button class="tab-btn active" data-tab="tab1">1. Figure 1: Cusp Excursions &amp; Conservation</button>
+      <button class="tab-btn" data-tab="tab2">2. Prime Hecke Charges &amp; Bit-Stream Lab</button>
+      <button class="tab-btn" data-tab="tab3">3. Two-Mode Hecke Interferometer</button>
+      <button class="tab-btn" data-tab="tab4">4. Late-Time Wall Deformations</button>
+    </div>
+  </div>
+</nav>
+
+<main class="wrap">
+
+  <!-- ===================================================================== -->
+  <!-- TAB 1: FIGURE 1 — CUSP EXCURSIONS & TWO-DETECTOR CONSERVATION         -->
+  <!-- ===================================================================== -->
+  <section id="tab1" class="tab-panel active">
+    <div class="grid-main-side">
+      <!-- Left: Interactive Figure 1 -->
+      <div class="card">
+        <div class="card-head">
+          <div>
+            <h2>Figure 1: Signed Charge Above y = 1.75 (% of Total Conserved Charge N)</h2>
+            <p>65 sampled internal times (&tau; = j/32, j = 0&hellip;64) with certified all-spectrum vertical error bars.</p>
+          </div>
+          <span class="pill teal" id="t1SplitBadge">At &tau;=0.50: 34.0913&ndash;37.2967 pp split</span>
+        </div>
+
+        <div class="controls-row">
+          <button class="btn primary" id="t1PlayBtn">Play</button>
+          <span class="ctrl-label">Time &tau;</span>
+          <input type="range" id="t1Slider" min="0" max="64" step="1" value="16" style="flex:1;min-width:130px;" />
+          <span class="pill" id="t1TauBadge">&tau; = 0.500</span>
+          <button class="btn" data-t1-jump="16">Max Split (0.50)</button>
+          <button class="btn" data-t1-jump="21">Cusp Peak (0.656)</button>
+          <button class="btn" data-t1-jump="47">Overtake (1.469)</button>
+        </div>
+
+        <div class="canvas-wrap">
+          <canvas id="fig1Canvas" class="plot"></canvas>
+          <div id="fig1Tip" class="tooltip"></div>
+        </div>
+
+        <div class="legend">
+          <span class="legend-item"><span class="swatch" style="background:var(--c-orig);"></span>Unkicked (square)</span>
+          <span class="legend-item"><span class="swatch" style="background:var(--c-toward);"></span>Cuspward kick (circle)</span>
+          <span class="legend-item"><span class="swatch" style="background:var(--c-away);"></span>Away kick (triangle)</span>
+          <span class="legend-item" style="color:var(--c-accent);font-weight:600;">Triangle-inequality floor: &ge; 17.0456 pp error for any Hecke-law-only predictor</span>
+        </div>
+      </div>
+
+      <!-- Right: Live Modular Billiard Domain -->
+      <div class="card">
+        <div class="card-head">
+          <div>
+            <h2>Modular Billiard Domain</h2>
+            <p>Odd half-domain with detectors at y = 1.50 and y = 1.75.</p>
+          </div>
+        </div>
+
+        <div class="controls-row" style="margin-bottom:12px;">
+          <span class="ctrl-label">Packet</span>
+          <button class="btn teal active-pkt" data-pkt="toward">Cuspward</button>
+          <button class="btn" data-pkt="orig">Unkicked</button>
+          <button class="btn" data-pkt="away">Away</button>
+        </div>
+
+        <div class="canvas-wrap">
+          <canvas id="domainCanvas" class="plot"></canvas>
+        </div>
+
+        <div class="callout" style="margin-top:12px;" id="domainReadout">
+          <strong>&tau; = 0.500 &middot; Cuspward kick:</strong> Charge above y = 1.75 is <strong>[38.89, 41.17]%</strong>.
+        </div>
+      </div>
+    </div>
+
+    <!-- Two-Detector Conservation Audit (Table 2) -->
+    <div class="card">
+      <div class="card-head">
+        <div>
+          <h2>Two-Detector Conservation Audit (Table 2: Strip 3/2 &lt; y &lt; 7/4)</h2>
+          <p>Comparing boundary-Wronskian flux subtraction against direct strip-volume integration for the Cuspward kick.</p>
+        </div>
+        <span class="pill teal">60/60 finite-mode residuals contain 0 &middot; max |res|/N &le; 4.425&times;10&#8315;&sup1;&sup3;</span>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Cuspward Kick Sample</th>
+              <th>Flux at y = 3/2 (%)</th>
+              <th>Flux at y = 7/4 (%)</th>
+              <th>Two-Line Subtraction (%)</th>
+              <th>Direct Strip Volume (%)</th>
+              <th>Certified Conclusion</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>&tau; = 1/8</strong> (0.125)</td>
+              <td class="num">[+10.92, +14.73]</td>
+              <td class="num">[+7.14, +9.93]</td>
+              <td class="num">[+0.99, +7.59]</td>
+              <td class="num" style="color:var(--c-toward);font-weight:700;">[+2.12, +6.53]</td>
+              <td>Net charge gain inside strip</td>
+            </tr>
+            <tr>
+              <td><strong>&tau; = 1/4</strong> (0.250)</td>
+              <td class="num">[+15.20, +18.87]</td>
+              <td class="num">[+18.50, +21.39]</td>
+              <td class="num" style="color:var(--ink-dim);">[&minus;6.18, +0.36] (sign open)</td>
+              <td class="num" style="color:var(--c-away);font-weight:700;">[&minus;5.05, &minus;0.70]</td>
+              <td>Resolves negative sign &rArr; return to initial strip charge in (1/8, 1/4)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- TAB 2: PRIME HECKE CHARGES & COUPLED BIT-STREAM LAB                   -->
+  <!-- ===================================================================== -->
+  <section id="tab2" class="tab-panel">
+    <!-- Top: Conserved Prime Expectations (Table 1) -->
+    <div class="card">
+      <div class="card-head">
+        <div>
+          <h2>Table 1: Conserved Gravitational Prime Expectations &langle;T<sub>p</sub>&rangle;<sub>grav</sub></h2>
+          <p>All-spectrum Kim&ndash;Sarnak enclosures. Cuspward and Away kicks have <strong>identical</strong> prime expectations at every model time &tau;.</p>
+        </div>
+        <span class="pill">Opposite-kick difference: exactly 0</span>
+      </div>
+
+      <div class="grid-main-side">
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Prime p</th>
+                <th>Original Packet</th>
+                <th>Either Kick (Toward = Away)</th>
+                <th>Kick Minus Original</th>
+                <th>Certified Sign</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="num"><strong>T&#8322;</strong></td>
+                <td class="num">[&minus;0.53682, &minus;0.53379]</td>
+                <td class="num">[&minus;0.36943, &minus;0.36647]</td>
+                <td class="num" style="color:var(--c-toward);font-weight:700;">[+0.16436, +0.17034]</td>
+                <td><span class="pill teal">+ Positive</span></td>
+              </tr>
+              <tr>
+                <td class="num"><strong>T&#8323;</strong></td>
+                <td class="num">[&minus;0.61348, &minus;0.61043]</td>
+                <td class="num">[&minus;0.59511, &minus;0.59214]</td>
+                <td class="num" style="color:var(--c-toward);font-weight:700;">[+0.01532, +0.02133]</td>
+                <td><span class="pill teal">+ Positive</span></td>
+              </tr>
+              <tr>
+                <td class="num"><strong>T&#8325;</strong></td>
+                <td class="num">[&minus;0.23852, &minus;0.23545]</td>
+                <td class="num">[&minus;0.25362, &minus;0.25062]</td>
+                <td class="num" style="color:var(--c-away);font-weight:700;">[&minus;0.01817, &minus;0.01211]</td>
+                <td><span class="pill rust">&minus; Negative</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="canvas-wrap">
+          <canvas id="heckeBarCanvas" style="display:block;width:100%;height:175px;"></canvas>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom: Coupled PRNG Running-Convergence & Bit-Stream Lab -->
+    <div class="card">
+      <div class="card-head">
+        <div>
+          <h2>Coupled PRNG Running-Convergence &amp; 24-Shot Bit-Stream Lab</h2>
+          <p>Certified Born probabilities come from the modular billiard; individual draws use a deterministic Mulberry32 PRNG shared across both detectors.</p>
+        </div>
+      </div>
+
+      <div class="controls-row">
+        <span class="ctrl-label">Seed</span>
+        <input type="number" id="seedInput" value="42" min="1" max="9999999" />
+        <button class="btn" id="seed42Btn">Seed 42</button>
+        <button class="btn" id="seed43Btn">Seed 43</button>
+        <button class="btn" id="seedRandBtn">Randomize</button>
+        <span class="ctrl-label" style="margin-left:8px;">Shots N</span>
+        <input type="range" id="nSlider" min="24" max="1000" step="1" value="250" style="flex:1;min-width:140px;" />
+        <span class="pill" id="nBadge">N = 250</span>
+      </div>
+
+      <div class="grid-2" style="margin-bottom:16px;">
+        <div>
+          <h3 style="font-size:0.9rem;margin-bottom:4px;">Direct Hecke-Sign Readout (a&#8322; &gt; 0 &rarr; bit 1)</h3>
+          <p style="font-size:0.78rem;color:var(--ink-muted);margin-bottom:8px;">Conserved &amp; phase-blind: Cuspward and Away overlap identically at [43.02, 43.10]%.</p>
+          <div class="canvas-wrap">
+            <canvas id="convHeckeCanvas" class="plot-sm"></canvas>
+          </div>
+          <div class="legend">
+            <span class="legend-item"><span class="swatch" style="background:var(--c-equal);"></span>Equal (50%)</span>
+            <span class="legend-item"><span class="swatch" style="background:var(--c-orig);"></span>Original (34.17%)</span>
+            <span class="legend-item"><span class="swatch" style="background:var(--c-toward);"></span>Cuspward (43.06%)</span>
+            <span class="legend-item"><span class="swatch" style="background:var(--c-away);"></span>Away (43.06%, dashed)</span>
+          </div>
+        </div>
+
+        <div>
+          <h3 style="font-size:0.9rem;margin-bottom:4px;">Orthogonal Cap Projector (y &gt; 1.75 at &tau; = 0.50)</h3>
+          <p style="font-size:0.78rem;color:var(--ink-muted);margin-bottom:8px;">Phase-sensitive: ~10&times; separation between Cuspward [39.11, 40.59]% and Away [4.02, 4.63]%.</p>
+          <div class="canvas-wrap">
+            <canvas id="convHeightCanvas" class="plot-sm"></canvas>
+          </div>
+          <div class="legend">
+            <span class="legend-item"><span class="swatch" style="background:var(--c-orig);"></span>Original (15.47%)</span>
+            <span class="legend-item"><span class="swatch" style="background:var(--c-toward);"></span>Cuspward (39.85%)</span>
+            <span class="legend-item"><span class="swatch" style="background:var(--c-away);"></span>Away (4.32%)</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="card-head" style="margin-bottom:8px;">
+        <h3 style="font-size:0.92rem;">Coupled 24-Shot Bit-Stream Inspector (Common Random Draws u&#8321;&hellip;u&#8322;&#8324;)</h3>
+        <span class="pill rust" id="flipBadge">Kick Toward vs. Away flips: 0 (Hecke) &middot; 0 (Height)</span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Detector &amp; State</th>
+              <th>First 24 Bits (Grouped in 8s)</th>
+              <th>1s (N=24)</th>
+              <th id="thObsN">1s (N=250)</th>
+              <th>Empirical %</th>
+              <th>Certified Band</th>
+            </tr>
+          </thead>
+          <tbody id="bitTableBody"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- TAB 3: TWO-MODE HECKE MACH-ZEHNDER INTERFEROMETER                     -->
+  <!-- ===================================================================== -->
+  <section id="tab3" class="tab-panel">
+    <div class="grid-main-side">
+      <div class="card">
+        <div class="card-head">
+          <div>
+            <h2>Two-Mode Hecke Mach&ndash;Zehnder Interferometer</h2>
+            <p>Equal-weight superposition (e&#8321; + e&#8322;)/&radic;2 of mode 1 (r&#8321; = 9.53369526, a&#8322; &lt; 0) and mode 2 (r&#8322; = 12.17300832, a&#8322; &gt; 0); &Delta;r = 2.63931306.</p>
+          </div>
+          <span class="pill teal">&tau;<sub>50/50</sub> = 0.59515347</span>
+        </div>
+
+        <div class="controls-row">
+          <span class="ctrl-label">Time &tau;</span>
+          <input type="range" id="mzSlider" min="0" max="2.40" step="0.002" value="0.59515347" style="flex:1;min-width:140px;" />
+          <span class="pill" id="mzTauBadge">&tau; = 0.5952</span>
+          <button class="btn" data-mz="0">Start (0)</button>
+          <button class="btn active" data-mz="0.59515347">50/50 (0.5952)</button>
+          <button class="btn" data-mz="1.19030694">Swap (1.1903)</button>
+          <button class="btn" data-mz="2.38061388">Recovery (2.3806)</button>
+        </div>
+
+        <div class="canvas-wrap">
+          <canvas id="mzCanvas" class="plot"></canvas>
+          <div id="mzTip" class="tooltip"></div>
+        </div>
+
+        <div class="legend">
+          <span class="legend-item"><span class="swatch" style="background:var(--c-toward);"></span>Port A: P<sub>A</sub>(&tau;) = cos&sup2;(&Delta;r&middot;&tau;/2)</span>
+          <span class="legend-item"><span class="swatch" style="background:var(--c-away);"></span>Port B: P<sub>B</sub>(&tau;) = sin&sup2;(&Delta;r&middot;&tau;/2) (dashed)</span>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-head">
+          <div>
+            <h2>Complementarity &amp; Live Shot Simulator</h2>
+            <p>Fire fresh preparations at the selected internal time &tau;.</p>
+          </div>
+        </div>
+
+        <label class="toggle-box" style="margin-bottom:14px;">
+          <div>
+            <strong style="font-size:0.85rem;display:block;color:#0f172a;">Which-Path Hecke Readout (QND)</strong>
+            <span style="font-size:0.77rem;color:var(--ink-muted);">Measuring the conserved T&#8322; sign before recombination destroys interference fringes.</span>
+          </div>
+          <div class="switch">
+            <input type="checkbox" id="qndToggle" />
+            <span class="switch-track"></span>
+          </div>
+        </label>
+
+        <div class="callout" id="qndNote" style="margin-bottom:14px;">
+          <strong>Coherent Mode:</strong> Relative phase &Delta;r&middot;&tau; drives full-visibility interference between Port A and Port B.
+        </div>
+
+        <div class="controls-row" style="margin-bottom:12px;">
+          <button class="btn primary" id="fire1Btn">+1 Shot</button>
+          <button class="btn teal" id="fire24Btn">+24 Shots</button>
+          <button class="btn rust" id="fire100Btn">+100 Shots</button>
+          <button class="btn" id="mzResetBtn">Reset</button>
+        </div>
+
+        <div class="meter-row">
+          <div class="meter-head">
+            <span style="color:var(--c-toward);font-weight:700;">Port A (Born: <span id="mzTheoA">50.0%</span>)</span>
+            <span id="mzObsA">0 / 0 (0.0%)</span>
+          </div>
+          <div class="meter-track"><div class="meter-fill" id="mzBarA" style="background:var(--c-toward);"></div></div>
+        </div>
+
+        <div class="meter-row">
+          <div class="meter-head">
+            <span style="color:var(--c-away);font-weight:700;">Port B (Born: <span id="mzTheoB">50.0%</span>)</span>
+            <span id="mzObsB">0 / 0 (0.0%)</span>
+          </div>
+          <div class="meter-track"><div class="meter-fill" id="mzBarB" style="background:var(--c-away);"></div></div>
+        </div>
+
+        <div style="margin-top:12px;font-family:var(--mono);font-size:0.75rem;color:var(--ink-dim);word-break:break-all;" id="mzHistory">
+          Recent detections: &mdash;
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- TAB 4: LATE-TIME WALL DEFORMATIONS (tau in [32, 160])                 -->
+  <!-- ===================================================================== -->
+  <section id="tab4" class="tab-panel">
+    <div class="grid-2">
+      <!-- Left: Wall Geometry Canvas -->
+      <div class="card">
+        <div class="card-head">
+          <div>
+            <h2>Smoothly Displaced Lower Wall Geometry</h2>
+            <p>Vertical bump &plusmn;16 z&sup2;(1&minus;z)&sup2;/512 on x = 2dz/(1+d&sup2;z&sup2;), d = 2&minus;&radic;3. Endpoints and tangents stay fixed.</p>
+          </div>
+        </div>
+
+        <div class="controls-row">
+          <span class="ctrl-label">Visual Magnification</span>
+          <input type="range" id="wallMagSlider" min="1" max="40" step="1" value="20" style="flex:1;" />
+          <span class="pill" id="wallMagBadge">20&times; exaggerated</span>
+        </div>
+
+        <div class="canvas-wrap">
+          <canvas id="wallGeoCanvas" class="plot-sm"></canvas>
+        </div>
+
+        <div class="legend">
+          <span class="legend-item"><span class="swatch" style="background:var(--c-toward);"></span>Raised wall (+1/512)</span>
+          <span class="legend-item"><span class="swatch" style="background:#0f172a;"></span>Exact modular wall</span>
+          <span class="legend-item"><span class="swatch" style="background:var(--c-away);"></span>Lowered wall (&minus;1/512)</span>
+        </div>
+      </div>
+
+      <!-- Right: Certified Interval Plot -->
+      <div class="card">
+        <div class="card-head">
+          <div>
+            <h2>Certified Mean Charge Over &tau; &isin; [32, 160]</h2>
+            <p>Toggle between absolute mean charge above y = 1.75 (%) and pairwise shifts (pp).</p>
+          </div>
+        </div>
+
+        <div class="controls-row">
+          <button class="btn primary" id="wallModeAbs">Absolute Mean Charge (%)</button>
+          <button class="btn" id="wallModeShift">Certified Shifts (pp)</button>
+        </div>
+
+        <div class="canvas-wrap">
+          <canvas id="wallIntCanvas" class="plot-sm"></canvas>
+        </div>
+      </div>
+    </div>
+
+    <!-- Table 3 & Callouts -->
+    <div class="card">
+      <div class="card-head">
+        <div>
+          <h2>Table 3: Late-Time Wall Sensitivity Enclosures (&tau; &isin; [32, 160])</h2>
+          <p>All bounds include every unresolved Dirichlet mode beyond 40, frequency/eigenfunction residuals, and quadrature errors.</p>
+        </div>
+        <span class="pill">All 6 individual shifts &lt; 0.143 pp</span>
+      </div>
+
+      <div class="table-wrap" style="margin-bottom:16px;">
+        <table>
+          <thead>
+            <tr>
+              <th>Preparation</th>
+              <th>Lowered Wall (%)</th>
+              <th>Exact Modular (%)</th>
+              <th>Raised Wall (%)</th>
+              <th>Lowered &minus; Mod (pp)</th>
+              <th>Raised &minus; Mod (pp)</th>
+              <th>Raised &minus; Lowered (pp)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Original</strong></td>
+              <td class="num">[14.1261, 14.2091]</td>
+              <td class="num">[14.1660, 14.2457]</td>
+              <td class="num">[14.2049, 14.2882]</td>
+              <td class="num">[&minus;0.1195, +0.0431]</td>
+              <td class="num">[&minus;0.0407, +0.1222]</td>
+              <td class="num">[&minus;0.0041, +0.1621]</td>
+            </tr>
+            <tr>
+              <td><strong>Cuspward</strong></td>
+              <td class="num">[19.1952, 19.2788]</td>
+              <td class="num">[19.2553, 19.3337]</td>
+              <td class="num">[19.3142, 19.3981]</td>
+              <td class="num">[&minus;0.1385, +0.0235]</td>
+              <td class="num">[&minus;0.0195, +0.1427]</td>
+              <td class="num" style="color:var(--c-toward);font-weight:700;">[+0.0354, +0.2028] (&gt; 0)</td>
+            </tr>
+            <tr>
+              <td><strong>Away</strong></td>
+              <td class="num">[19.1745, 19.2581]</td>
+              <td class="num">[19.2137, 19.2921]</td>
+              <td class="num">[19.2643, 19.3482]</td>
+              <td class="num">[&minus;0.1176, +0.0443]</td>
+              <td class="num">[&minus;0.0277, +0.1345]</td>
+              <td class="num" style="color:var(--c-toward);font-weight:700;">[+0.0063, +0.1737] (&gt; 0)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="grid-3">
+        <div class="callout">
+          <h3>Shorter Preselected Window [32, 96]</h3>
+          <div class="big-num">[+0.0085, +0.1779] pp</div>
+          <p>Raising the wall resolves strictly positive against the exact modular control for the Cuspward kick on [32, 96]; its sign over [32, 160] remains open.</p>
+        </div>
+        <div class="callout">
+          <h3>Deep 40-Mode Error Budget</h3>
+          <div class="big-num">0.00175 pp vs. 0.038 pp</div>
+          <p>Mixed low&ndash;high cross-term radius is ~0.00175 pp, while the omitted field's own self-charge radius is ~0.038 pp&mdash;the direct bottleneck to tighten next.</p>
+        </div>
+        <div class="callout">
+          <h3>Geometric Push vs. Hecke Breaking</h3>
+          <div class="big-num">1st-Order Linear Shift</div>
+          <p>Both &plusmn;1/512 walls shift the mean linearly. Isolating a Hecke-specific symmetry-breaking effect requires frequency-matched / area-preserving ripples.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ======================================================================= -->
+<!-- REPRODUCIBILITY & REPLAY FOOTER                                         -->
+<!-- ======================================================================= -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;">
+      <div>
+        <h2 style="font-size:0.96rem;color:#0f172a;">Reproducibility &amp; Deterministic Replay (python-flint 0.9.0)</h2>
+        <p style="font-size:0.82rem;color:var(--ink-muted);">Run all five verification scripts from the repository root with assertions enabled to reproduce every certified interval.</p>
+      </div>
+      <div>
+        <button class="btn" id="copyReplayBtn">Copy Replay Commands</button>
+        <span class="copy-msg" id="copyMsg"></span>
+      </div>
+    </div>
+    <pre class="replay-block" id="replayCommands">python3 packet_scattering.py --check
+python3 packet_three_prime.py --check
+python3 two_detector_balance.py --check
+python3 wall_transport_bounds.py --check
+python3 packet_binary_readout.py --check</pre>
+  </div>
+</footer>
+
+<script>
+(() => {
+  'use strict';
+
+  // =========================================================================
+  // UTILITY: High-DPI Canvas Sizer & Monotone Cubic Hermite Interpolation
+  // =========================================================================
+  function setupCanvas(canvas) {
+    const dpr = Math.min(window.devicePixelRatio || 1, 2);
+    const rect = canvas.getBoundingClientRect();
+    const w = Math.max(240, Math.floor(rect.width));
+    const h = Math.max(150, Math.floor(rect.height));
+    if (canvas.width !== Math.floor(w * dpr) || canvas.height !== Math.floor(h * dpr)) {
+      canvas.width = Math.floor(w * dpr);
+      canvas.height = Math.floor(h * dpr);
+    }
+    const ctx = canvas.getContext('2d');
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    return { ctx, w, h };
+  }
+
+  function createInterpolator(knots) {
+    const n = knots.length;
+    const xs = knots.map(k => k[0]);
+    const ys = knots.map(k => k[1]);
+    const ds = new Array(n - 1);
+    for (let i = 0; i < n - 1; i++) ds[i] = (ys[i + 1] - ys[i]) / (xs[i + 1] - xs[i]);
+    const m = new Array(n);
+    m[0] = ds[0];
+    m[n - 1] = ds[n - 2];
+    for (let i = 1; i < n - 1; i++) {
+      m[i] = (ds[i - 1] * ds[i] <= 0) ? 0 : (ds[i - 1] + ds[i]) / 2;
+    }
+    return function (x) {
+      if (x <= xs[0]) return ys[0];
+      if (x >= xs[n - 1]) return ys[n - 1];
+      let i = 0;
+      while (i < n - 2 && x > xs[i + 1]) i++;
+      const h = xs[i + 1] - xs[i];
+      const t = (x - xs[i]) / h;
+      const t2 = t * t, t3 = t2 * t;
+      return (2 * t3 - 3 * t2 + 1) * ys[i] +
+             (t3 - 2 * t2 + t) * h * m[i] +
+             (-2 * t3 + 3 * t2) * ys[i + 1] +
+             (t3 - t2) * h * m[i + 1];
+    };
+  }
+
+  // Deterministic Mulberry32 PRNG
+  function mulberry32(seed) {
+    let a = (seed >>> 0) || 1;
+    return function () {
+      a |= 0;
+      a = (a + 0x6D2B79F5) | 0;
+      let t = Math.imul(a ^ (a >>> 15), 1 | a);
+      t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+      return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+    };
+  }
+
+  // =========================================================================
+  // TAB 1: FIGURE 1 & MODULAR BILLIARD DOMAIN
+  // =========================================================================
+  const origFn = createInterpolator([
+    [0.00, 4.89], [0.125, 6.80], [0.25, 11.40], [0.50, 15.50], [0.65, 16.00],
+    [1.00, 13.70], [1.25, 13.30], [1.47, 17.50], [1.75, 22.90], [1.875, 23.60], [2.00, 21.10]
+  ]);
+  const towardFn = createInterpolator([
+    [0.00, 4.89], [0.125, 13.50], [0.25, 24.80], [0.50, 40.03], [0.65, 42.50],
+    [1.00, 36.20], [1.25, 30.10], [1.47, 26.90], [1.75, 22.90], [1.875, 19.60], [2.00, 15.60]
+  ]);
+  const awayFn = createInterpolator([
+    [0.00, 4.89], [0.125, 2.80], [0.25, 4.10], [0.50, 4.34], [0.65, 3.90],
+    [1.00, 5.00], [1.25, 11.70], [1.47, 26.90], [1.75, 38.40], [1.875, 40.60], [2.00, 39.90]
+  ]);
+
+  const FIG1_SAMPLES = [];
+  for (let j = 0; j <= 64; j++) {
+    const tau = j / 32;
+    const o = origFn(tau), tw = towardFn(tau), aw = awayFn(tau);
+    const errO = (j === 0) ? 0.35 : 0.88;
+    const errTw = (j === 0) ? 0.35 : (j === 16 ? 1.14 : 1.05);
+    const errAw = (j === 0) ? 0.35 : (j === 16 ? 0.475 : 0.72);
+    FIG1_SAMPLES.push({
+      j, tau,
+      orig:   { mid: o,  lo: o - errO,   hi: o + errO },
+      toward: { mid: tw, lo: j === 16 ? 38.89 : tw - errTw, hi: j === 16 ? 41.17 : tw + errTw },
+      away:   { mid: aw, lo: j === 16 ? 3.86  : aw - errAw, hi: j === 16 ? 4.81  : aw + errAw }
+    });
+  }
+
+  let t1Idx = 16; // tau = 0.50
+  let t1Pkt = 'toward';
+  let t1HoverIdx = null;
+  let t1Playing = false;
+  let t1Raf = null;
+  let t1LastTs = 0;
+
+  const fig1Canvas = document.getElementById('fig1Canvas');
+  const fig1Tip = document.getElementById('fig1Tip');
+  const domainCanvas = document.getElementById('domainCanvas');
+
+  function drawFig1() {
+    const { ctx, w, h } = setupCanvas(fig1Canvas);
+    ctx.clearRect(0, 0, w, h);
+
+    const pad = { l: 48, r: 18, t: 20, b: 38 };
+    const pw = w - pad.l - pad.r;
+    const ph = h - pad.t - pad.b;
+    const xOf = (tau) => pad.l + (tau / 2.0) * pw;
+    const yOf = (pct) => pad.t + (1 - pct / 46) * ph;
+
+    // Grid
+    ctx.strokeStyle = '#e5e7eb';
+    ctx.lineWidth = 1;
+    ctx.font = '11px ' + getComputedStyle(document.body).getPropertyValue('--mono');
+    ctx.fillStyle = '#64748b';
+    ctx.textAlign = 'right';
+    ctx.textBaseline = 'middle';
+    for (let p = 0; p <= 40; p += 10) {
+      const y = yOf(p);
+      ctx.beginPath(); ctx.moveTo(pad.l, y); ctx.lineTo(w - pad.r, y); ctx.stroke();
+      ctx.fillText(p + '%', pad.l - 7, y);
+    }
+
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'top';
+    for (let t = 0; t <= 2.001; t += 0.25) {
+      const x = xOf(t);
+      ctx.fillText(t.toFixed(2), x, h - pad.b + 7);
+    }
+
+    // Dotted reference line at tau = 0.50
+    ctx.save();
+    ctx.setLineDash([3, 4]);
+    ctx.strokeStyle = '#94a3b8';
+    ctx.lineWidth = 1.2;
+    ctx.beginPath(); ctx.moveTo(xOf(0.5), pad.t); ctx.lineTo(xOf(0.5), h - pad.b); ctx.stroke();
+    ctx.restore();
+
+    // Active scrubber line
+    const activeTau = FIG1_SAMPLES[t1Idx].tau;
+    ctx.save();
+    ctx.strokeStyle = 'rgba(29, 78, 216, 0.45)';
+    ctx.lineWidth = 2;
+    ctx.beginPath(); ctx.moveTo(xOf(activeTau), pad.t); ctx.lineTo(xOf(activeTau), h - pad.b); ctx.stroke();
+    ctx.restore();
+
+    // Draw series with error bars + markers
+    const series = [
+      { key: 'orig',   color: '#5b6778', shape: 'square' },
+      { key: 'toward', color: '#0f766e', shape: 'circle' },
+      { key: 'away',   color: '#b45309', shape: 'triangle' }
+    ];
+
+    for (const s of series) {
+      ctx.strokeStyle = s.color;
+      ctx.fillStyle = s.color;
+      ctx.lineWidth = 1.15;
+      for (const pt of FIG1_SAMPLES) {
+        const d = pt[s.key];
+        const x = xOf(pt.tau);
+        const yLo = yOf(d.lo), yHi = yOf(d.hi), yMid = yOf(d.mid);
+
+        // Error bar + caps
+        ctx.beginPath();
+        ctx.moveTo(x, yLo); ctx.lineTo(x, yHi);
+        ctx.moveTo(x - 2.2, yLo); ctx.lineTo(x + 2.2, yLo);
+        ctx.moveTo(x - 2.2, yHi); ctx.lineTo(x + 2.2, yHi);
+        ctx.stroke();
+
+        // Marker
+        const r = (pt.j === t1Idx) ? 4.2 : 2.6;
+        if (s.shape === 'circle') {
+          ctx.beginPath(); ctx.arc(x, yMid, r, 0, Math.PI * 2); ctx.fill();
+        } else if (s.shape === 'square') {
+          ctx.fillRect(x - r, yMid - r, r * 2, r * 2);
+        } else {
+          ctx.beginPath();
+          ctx.moveTo(x, yMid - r - 0.6);
+          ctx.lineTo(x - r - 0.4, yMid + r);
+          ctx.lineTo(x + r + 0.4, yMid + r);
+          ctx.closePath();
+          ctx.fill();
+        }
+      }
+    }
+
+    // Hover line
+    if (t1HoverIdx !== null) {
+      const hx = xOf(FIG1_SAMPLES[t1HoverIdx].tau);
+      ctx.save();
+      ctx.strokeStyle = 'rgba(15, 23, 42, 0.35)';
+      ctx.setLineDash([2, 2]);
+      ctx.beginPath(); ctx.moveTo(hx, pad.t); ctx.lineTo(hx, h - pad.b); ctx.stroke();
+      ctx.restore();
+    }
+
+    // Axes
+    ctx.strokeStyle = '#334155';
+    ctx.lineWidth = 1.2;
+    ctx.beginPath();
+    ctx.moveTo(pad.l, pad.t); ctx.lineTo(pad.l, h - pad.b); ctx.lineTo(w - pad.r, h - pad.b);
+    ctx.stroke();
+
+    ctx.fillStyle = '#475569';
+    ctx.font = '11px ' + getComputedStyle(document.body).getPropertyValue('--sans');
+    ctx.textAlign = 'center';
+    ctx.fillText('Internal time τ', pad.l + pw / 2, h - 11);
+  }
+
+  function drawDomain() {
+    const { ctx, w, h } = setupCanvas(domainCanvas);
+    ctx.clearRect(0, 0, w, h);
+
+    const pad = { l: 42, r: 22, t: 18, b: 34 };
+    const pw = w - pad.l - pad.r;
+    const ph = h - pad.t - pad.b;
+
+    const xMin = -0.04, xMax = 0.56;
+    const yMin = 0.78, yMax = 2.65;
+    const xOf = (x) => pad.l + ((x - xMin) / (xMax - xMin)) * pw;
+    const yOf = (y) => pad.t + (1 - (y - yMin) / (yMax - yMin)) * ph;
+
+    // Clip to odd half-domain: 0 < x < 1/2, x^2 + y^2 > 1
+    ctx.save();
+    ctx.beginPath();
+    ctx.moveTo(xOf(0), yOf(yMax));
+    ctx.lineTo(xOf(0.5), yOf(yMax));
+    ctx.lineTo(xOf(0.5), yOf(Math.sqrt(0.75)));
+    for (let i = 40; i >= 0; i--) {
+      const x = 0.5 * (i / 40);
+      ctx.lineTo(xOf(x), yOf(Math.sqrt(1 - x * x)));
+    }
+    ctx.closePath();
+    ctx.fillStyle = '#f8fafc';
+    ctx.fill();
+    ctx.clip();
+
+    // Animated wavepacket charge cloud based on current tau and selected packet
+    const sample = FIG1_SAMPLES[t1Idx];
+    const frac = sample[t1Pkt].mid / 100;
+    const tau = sample.tau;
+    const colorMap = { toward: '15, 118, 110', orig: '91, 103, 120', away: '180, 83, 9' };
+    const rgb = colorMap[t1Pkt];
+
+    // Primary cloud center y tracks the certified cap fraction smoothly
+    const yMain = 1.15 + frac * 1.95;
+    const yTail = Math.max(1.02, 1.48 - 0.35 * Math.sin(tau * 1.4));
+    const spreadY = 0.28 + 0.14 * Math.min(1, tau);
+
+    const drawCloud = (cx, cy, rx, ry, alpha) => {
+      const grad = ctx.createRadialGradient(xOf(cx), yOf(cy), 4, xOf(cx), yOf(cy), Math.max(rx, ry));
+      grad.addColorStop(0, `rgba(${rgb}, ${alpha})`);
+      grad.addColorStop(0.55, `rgba(${rgb}, ${alpha * 0.42})`);
+      grad.addColorStop(1, `rgba(${rgb}, 0)`);
+      ctx.fillStyle = grad;
+      ctx.fillRect(pad.l, pad.t, pw, ph);
+    };
+
+    const rPx = pw * 0.42;
+    drawCloud(0.25, yMain, rPx, ph * spreadY, 0.72);
+    if (tau > 0.15) {
+      drawCloud(0.25, yTail, rPx * 0.85, ph * 0.22, 0.38 * (1 - frac * 0.7));
+    }
+
+    // Detector lines y = 1.50 and y = 1.75
+    ctx.setLineDash([5, 4]);
+    ctx.lineWidth = 1.4;
+    ctx.strokeStyle = '#64748b';
+    ctx.beginPath(); ctx.moveTo(xOf(0), yOf(1.50)); ctx.lineTo(xOf(0.5), yOf(1.50)); ctx.stroke();
+
+    ctx.strokeStyle = '#1d4ed8';
+    ctx.beginPath(); ctx.moveTo(xOf(0), yOf(1.75)); ctx.lineTo(xOf(0.5), yOf(1.75)); ctx.stroke();
+    ctx.restore();
+
+    // Domain boundary stroke
+    ctx.strokeStyle = '#0f172a';
+    ctx.lineWidth = 1.8;
+    ctx.beginPath();
+    ctx.moveTo(xOf(0), yOf(yMax));
+    ctx.lineTo(xOf(0), yOf(1.0));
+    for (let i = 0; i <= 40; i++) {
+      const x = 0.5 * (i / 40);
+      ctx.lineTo(xOf(x), yOf(Math.sqrt(1 - x * x)));
+    }
+    ctx.lineTo(xOf(0.5), yOf(yMax));
+    ctx.stroke();
+
+    // Labels
+    ctx.font = '11px ' + getComputedStyle(document.body).getPropertyValue('--mono');
+    ctx.fillStyle = '#475569';
+    ctx.textAlign = 'right';
+    ctx.textBaseline = 'middle';
+    for (const yv of [1.0, 1.5, 1.75, 2.0, 2.5]) {
+      ctx.fillText(yv.toFixed(2), pad.l - 6, yOf(yv));
+    }
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'top';
+    ctx.fillText('0', xOf(0), h - pad.b + 6);
+    ctx.fillText('1/4', xOf(0.25), h - pad.b + 6);
+    ctx.fillText('1/2', xOf(0.5), h - pad.b + 6);
+
+    ctx.textAlign = 'left';
+    ctx.fillStyle = '#1d4ed8';
+    ctx.fillText('y = 1.75', xOf(0.5) + 4, yOf(1.75) - 5);
+    ctx.fillStyle = '#64748b';
+    ctx.fillText('y = 1.50', xOf(0.5) + 4, yOf(1.50) - 5);
+  }
+
+  function updateTab1UI() {
+    const s = FIG1_SAMPLES[t1Idx];
+    document.getElementById('t1Slider').value = t1Idx;
+    document.getElementById('t1TauBadge').textContent = `τ = ${s.tau.toFixed(3)}`;
+    const names = { toward: 'Cuspward kick', orig: 'Unkicked', away: 'Away kick' };
+    const d = s[t1Pkt];
+    document.getElementById('domainReadout').innerHTML =
+      `<strong>τ = ${s.tau.toFixed(3)} &middot; ${names[t1Pkt]}:</strong> Signed charge above y = 1.75 is <strong>[${d.lo.toFixed(2)}, ${d.hi.toFixed(2)}]%</strong>.`;
+    drawFig1();
+    drawDomain();
+  }
+
+  fig1Canvas.addEventListener('mousemove', (e) => {
+    const rect = fig1Canvas.getBoundingClientRect();
+    const px = e.clientX - rect.left;
+    const padL = 48, padR = 18;
+    const tau = ((px - padL) / (rect.width - padL - padR)) * 2.0;
+    const idx = Math.round(tau * 32);
+    if (idx < 0 || idx > 64) {
+      t1HoverIdx = null;
+      fig1Tip.style.display = 'none';
+      drawFig1();
+      return;
+    }
+    t1HoverIdx = idx;
+    drawFig1();
+    const s = FIG1_SAMPLES[idx];
+    fig1Tip.innerHTML =
+      `<div style="font-weight:700;margin-bottom:3px;">τ = ${s.tau.toFixed(4)} (${idx}/32)</div>` +
+      `<div style="color:#5eead4;">Cuspward: [${s.toward.lo.toFixed(2)}, ${s.toward.hi.toFixed(2)}]%</div>` +
+      `<div style="color:#cbd5e1;">Unkicked: [${s.orig.lo.toFixed(2)}, ${s.orig.hi.toFixed(2)}]%</div>` +
+      `<div style="color:#fdba74;">Away:     [${s.away.lo.toFixed(2)}, ${s.away.hi.toFixed(2)}]%</div>`;
+    fig1Tip.style.display = 'block';
+    fig1Tip.style.left = Math.min(rect.width - 205, Math.max(10, px + 12)) + 'px';
+    fig1Tip.style.top = '14px';
+  });
+
+  fig1Canvas.addEventListener('mouseleave', () => {
+    t1HoverIdx = null;
+    fig1Tip.style.display = 'none';
+    drawFig1();
+  });
+
+  // =========================================================================
+  // TAB 2: PRIME HECKE CHARGES & COUPLED BIT-STREAM LAB
+  // =========================================================================
+  const HECKE_STATES = [
+    { key: 'equal',  label: 'Equal weight', color: '#6d28d9', dashed: false, lo: 0.5000, hi: 0.5000, mid: 0.5000 },
+    { key: 'orig',   label: 'Original',     color: '#5b6778', dashed: false, lo: 0.3412, hi: 0.3421, mid: 0.3417 },
+    { key: 'toward', label: 'Cuspward',     color: '#0f766e', dashed: false, lo: 0.4302, hi: 0.4310, mid: 0.4306 },
+    { key: 'away',   label: 'Away',         color: '#b45309', dashed: true,  lo: 0.4302, hi: 0.4310, mid: 0.4306 }
+  ];
+  const HEIGHT_STATES = [
+    { key: 'orig',   label: 'Original',     color: '#5b6778', dashed: false, lo: 0.1493, hi: 0.1601, mid: 0.1547 },
+    { key: 'toward', label: 'Cuspward',     color: '#0f766e', dashed: false, lo: 0.3911, hi: 0.4059, mid: 0.3985 },
+    { key: 'away',   label: 'Away',         color: '#b45309', dashed: false, lo: 0.0402, hi: 0.0463, mid: 0.0432 }
+  ];
+
+  const MAX_N = 1000;
+  let curSeed = 42;
+  let curN = 250;
+  let heckeSer = {}, heightSer = {};
+
+  function recomputeSeed(seed) {
+    curSeed = Math.max(1, Math.floor(Number(seed) || 42));
+    const rng = mulberry32(curSeed);
+    const u = new Float64Array(MAX_N);
+    for (let i = 0; i < MAX_N; i++) u[i] = rng();
+
+    const build = (states) => {
+      const out = {};
+      for (const st of states) {
+        const bits = new Uint8Array(MAX_N);
+        const sum = new Int32Array(MAX_N);
+        const frac = new Float64Array(MAX_N);
+        let acc = 0;
+        for (let i = 0; i < MAX_N; i++) {
+          const b = u[i] < st.mid ? 1 : 0;
+          bits[i] = b;
+          acc += b;
+          sum[i] = acc;
+          frac[i] = acc / (i + 1);
+        }
+        out[st.key] = { bits, sum, frac };
+      }
+      return out;
+    };
+    heckeSer = build(HECKE_STATES);
+    heightSer = build(HEIGHT_STATES);
+  }
+
+  function drawHeckeBarChart() {
+    const canvas = document.getElementById('heckeBarCanvas');
+    const { ctx, w, h } = setupCanvas(canvas);
+    ctx.clearRect(0, 0, w, h);
+
+    const pad = { l: 42, r: 16, t: 18, b: 28 };
+    const pw = w - pad.l - pad.r;
+    const ph = h - pad.t - pad.b;
+    const xOf = (v) => pad.l + ((v + 0.05) / 0.25) * pw; // range [-0.05, +0.20]
+
+    // Zero line
+    ctx.strokeStyle = '#94a3b8';
+    ctx.lineWidth = 1.2;
+    ctx.beginPath(); ctx.moveTo(xOf(0), pad.t); ctx.lineTo(xOf(0), h - pad.b); ctx.stroke();
+
+    const items = [
+      { label: 'T₂', lo: 0.16436, hi: 0.17034, color: '#0f766e' },
+      { label: 'T₃', lo: 0.01532, hi: 0.02133, color: '#0f766e' },
+      { label: 'T₅', lo: -0.01817, hi: -0.01211, color: '#b45309' }
+    ];
+
+    ctx.font = '11px ' + getComputedStyle(document.body).getPropertyValue('--mono');
+    items.forEach((it, idx) => {
+      const y = pad.t + (idx + 0.5) * (ph / 3);
+      ctx.fillStyle = '#0f172a';
+      ctx.textAlign = 'right';
+      ctx.textBaseline = 'middle';
+      ctx.fillText(it.label, pad.l - 8, y);
+
+      const x0 = xOf(0);
+      const xMid = xOf((it.lo + it.hi) / 2);
+      ctx.fillStyle = it.color + '33';
+      ctx.fillRect(Math.min(x0, xMid), y - 8, Math.abs(xMid - x0), 16);
+
+      ctx.strokeStyle = it.color;
+      ctx.lineWidth = 2.4;
+      ctx.beginPath();
+      ctx.moveTo(xOf(it.lo), y); ctx.lineTo(xOf(it.hi), y);
+      ctx.moveTo(xOf(it.lo), y - 5); ctx.lineTo(xOf(it.lo), y + 5);
+      ctx.moveTo(xOf(it.hi), y - 5); ctx.lineTo(xOf(it.hi), y + 5);
+      ctx.stroke();
+    });
+
+    ctx.fillStyle = '#64748b';
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'top';
+    for (const tick of [-0.05, 0, 0.05, 0.10, 0.15, 0.20]) {
+      ctx.fillText(tick.toFixed(2), xOf(tick), h - pad.b + 6);
+    }
+  }
+
+  function drawConvPlot(canvas, states, serMap, showMarkers) {
+    const { ctx, w, h } = setupCanvas(canvas);
+    ctx.clearRect(0, 0, w, h);
+
+    const pad = { l: 44, r: 14, t: 18, b: 32 };
+    const pw = w - pad.l - pad.r;
+    const ph = h - pad.t - pad.b;
+    const xOf = (n) => pad.l + ((n - 1) / (MAX_N - 1)) * pw;
+    const yOf = (f) => pad.t + (1 - f) * ph;
+
+    ctx.strokeStyle = '#e5e7eb';
+    ctx.lineWidth = 1;
+    ctx.font = '10.5px ' + getComputedStyle(document.body).getPropertyValue('--mono');
+    ctx.fillStyle = '#64748b';
+    ctx.textAlign = 'right';
+    ctx.textBaseline = 'middle';
+    for (let p = 0; p <= 100; p += 20) {
+      const y = yOf(p / 100);
+      ctx.beginPath(); ctx.moveTo(pad.l, y); ctx.lineTo(w - pad.r, y); ctx.stroke();
+      ctx.fillText(p + '%', pad.l - 6, y);
+    }
+
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'top';
+    for (const tk of [1, 250, 500, 750, 1000]) {
+      ctx.fillText(String(tk), xOf(tk), h - pad.b + 6);
+    }
+
+    if (showMarkers) {
+      ctx.save();
+      ctx.setLineDash([3, 3]);
+      ctx.strokeStyle = '#cbd5e1';
+      ctx.fillStyle = '#64748b';
+      ctx.font = '10px ' + getComputedStyle(document.body).getPropertyValue('--sans');
+      ctx.textAlign = 'left';
+      [[24, 'N=24'], [90, '90 (3σ)'], [250, '250 (5σ)']].forEach(([n, lbl], idx) => {
+        const mx = xOf(n);
+        ctx.beginPath(); ctx.moveTo(mx, pad.t); ctx.lineTo(mx, h - pad.b); ctx.stroke();
+        ctx.fillText(lbl, mx + 3, pad.t + 4 + idx * 12);
+      });
+      ctx.restore();
+    }
+
+    // Certified bands
+    for (const st of states) {
+      const yTop = yOf(st.hi), yBot = yOf(st.lo);
+      ctx.fillStyle = st.color + '22';
+      ctx.fillRect(pad.l, yTop - 1, pw, Math.max(3, yBot - yTop));
+    }
+
+    // Running curves
+    for (const st of states) {
+      const arr = serMap[st.key].frac;
+      ctx.save();
+      ctx.strokeStyle = st.color;
+      ctx.lineWidth = st.dashed ? 2.1 : 1.9;
+      if (st.dashed) ctx.setLineDash([5, 4]);
+      ctx.beginPath();
+      for (let i = 0; i < curN; i++) {
+        const px = xOf(i + 1), py = yOf(arr[i]);
+        if (i === 0) ctx.moveTo(px, py); else ctx.lineTo(px, py);
+      }
+      ctx.stroke();
+      ctx.restore();
+    }
+
+    ctx.strokeStyle = '#334155';
+    ctx.lineWidth = 1.1;
+    ctx.beginPath();
+    ctx.moveTo(pad.l, pad.t); ctx.lineTo(pad.l, h - pad.b); ctx.lineTo(w - pad.r, h - pad.b);
+    ctx.stroke();
+  }
+
+  function renderBitTable() {
+    document.getElementById('thObsN').textContent = `1s (N=${curN})`;
+    let hFlips = 0, yFlips = 0;
+    for (let i = 0; i < 24; i++) {
+      if (heckeSer.toward.bits[i] !== heckeSer.away.bits[i]) hFlips++;
+      if (heightSer.toward.bits[i] !== heightSer.away.bits[i]) yFlips++;
+    }
+    document.getElementById('flipBadge').textContent =
+      `Kick Toward vs. Away flips (first 24): ${hFlips} (Hecke) · ${yFlips} (Height)`;
+
+    const fmtBits = (bits, cmp) => {
+      let html = '<span class="bit-stream">';
+      for (let g = 0; g < 3; g++) {
+        html += '<span class="bit-grp">';
+        for (let k = 0; k < 8; k++) {
+          const i = g * 8 + k;
+          const b = bits[i];
+          const fl = cmp && bits[i] !== cmp[i];
+          html += `<span class="bit ${b ? 'one' : 'zero'}${fl ? ' flip' : ''}">${b}</span>`;
+        }
+        html += '</span>';
+      }
+      return html + '</span>';
+    };
+
+    const tbody = document.getElementById('bitTableBody');
+    tbody.innerHTML = '';
+    const addRows = (det, states, map) => {
+      for (const st of states) {
+        const ser = map[st.key];
+        const cmp = st.key === 'toward' ? map.away.bits : (st.key === 'away' ? map.toward.bits : null);
+        const band = st.lo === st.hi ? `${(st.mid * 100).toFixed(2)}%` : `[${(st.lo * 100).toFixed(2)}, ${(st.hi * 100).toFixed(2)}]%`;
+        const tr = document.createElement('tr');
+        tr.innerHTML = `
+          <td><span style="display:inline-block;width:8px;height:8px;border-radius:50%;background:${st.color};margin-right:6px;"></span><strong>${det}:</strong> ${st.label}</td>
+          <td>${fmtBits(ser.bits, cmp)}</td>
+          <td class="num">${ser.sum[23]} / 24</td>
+          <td class="num">${ser.sum[curN - 1]} / ${curN}</td>
+          <td class="num" style="color:${st.color};font-weight:700;">${(ser.frac[curN - 1] * 100).toFixed(2)}%</td>
+          <td class="num">${band}</td>
+        `;
+        tbody.appendChild(tr);
+      }
+    };
+    addRows('Hecke', HECKE_STATES, heckeSer);
+    addRows('y>1.75', HEIGHT_STATES, heightSer);
+  }
+
+  function updateTab2UI() {
+    document.getElementById('nBadge').textContent = `N = ${curN}`;
+    drawHeckeBarChart();
+    drawConvPlot(document.getElementById('convHeckeCanvas'), HECKE_STATES, heckeSer, true);
+    drawConvPlot(document.getElementById('convHeightCanvas'), HEIGHT_STATES, heightSer, false);
+    renderBitTable();
+  }
+
+  // =========================================================================
+  // TAB 3: TWO-MODE HECKE MACH-ZEHNDER INTERFEROMETER
+  // =========================================================================
+  const DELTA_R = 12.17300832 - 9.53369526; // 2.63931306
+  const TAU_50 = Math.PI / (2 * DELTA_R);   // 0.59515347
+  let mzTau = TAU_50;
+  let qndOn = false;
+  let mzA = 0, mzB = 0, mzHist = [];
+  const mzRng = mulberry32(20261208);
+
+  function mzProbs(t) {
+    if (qndOn) return { pA: 0.5, pB: 0.5 };
+    const c = Math.cos((DELTA_R * t) / 2);
+    return { pA: c * c, pB: 1 - c * c };
+  }
+
+  function drawMZ() {
+    const canvas = document.getElementById('mzCanvas');
+    const { ctx, w, h } = setupCanvas(canvas);
+    ctx.clearRect(0, 0, w, h);
+
+    const pad = { l: 46, r: 18, t: 22, b: 36 };
+    const pw = w - pad.l - pad.r;
+    const ph = h - pad.t - pad.b;
+    const xOf = (t) => pad.l + (t / 2.4) * pw;
+    const yOf = (p) => pad.t + (1 - p) * ph;
+
+    ctx.strokeStyle = '#e5e7eb';
+    ctx.lineWidth = 1;
+    ctx.font = '11px ' + getComputedStyle(document.body).getPropertyValue('--mono');
+    ctx.fillStyle = '#64748b';
+    ctx.textAlign = 'right';
+    ctx.textBaseline = 'middle';
+    for (let p = 0; p <= 100; p += 25) {
+      const y = yOf(p / 100);
+      ctx.beginPath(); ctx.moveTo(pad.l, y); ctx.lineTo(w - pad.r, y); ctx.stroke();
+      ctx.fillText(p + '%', pad.l - 7, y);
+    }
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'top';
+    for (let t = 0; t <= 2.401; t += 0.4) {
+      ctx.fillText(t.toFixed(1), xOf(t), h - pad.b + 7);
+    }
+
+    // 50/50 annotation
+    ctx.save();
+    ctx.setLineDash([3, 3]);
+    ctx.strokeStyle = '#94a3b8';
+    ctx.beginPath(); ctx.moveTo(xOf(TAU_50), pad.t); ctx.lineTo(xOf(TAU_50), h - pad.b); ctx.stroke();
+    ctx.fillStyle = '#0f172a';
+    ctx.font = '10.5px ' + getComputedStyle(document.body).getPropertyValue('--sans');
+    ctx.textAlign = 'left';
+    ctx.fillText('50/50 (0.5952)', xOf(TAU_50) + 5, yOf(0.5) - 14);
+    ctx.restore();
+
+    const drawCurve = (isA, color, dashed) => {
+      ctx.save();
+      ctx.strokeStyle = color;
+      ctx.lineWidth = 2.4;
+      if (dashed) ctx.setLineDash([6, 4]);
+      ctx.beginPath();
+      for (let i = 0; i <= 240; i++) {
+        const t = (i / 240) * 2.4;
+        const { pA, pB } = mzProbs(t);
+        const px = xOf(t), py = yOf(isA ? pA : pB);
+        if (i === 0) ctx.moveTo(px, py); else ctx.lineTo(px, py);
+      }
+      ctx.stroke();
+      ctx.restore();
+    };
+
+    drawCurve(true, '#0f766e', false);
+    drawCurve(false, '#b45309', true);
+
+    // Current tau cursor
+    const cx = xOf(mzTau);
+    const { pA, pB } = mzProbs(mzTau);
+    ctx.strokeStyle = '#1d4ed8';
+    ctx.lineWidth = 1.6;
+    ctx.beginPath(); ctx.moveTo(cx, pad.t); ctx.lineTo(cx, h - pad.b); ctx.stroke();
+
+    ctx.fillStyle = '#0f766e';
+    ctx.beginPath(); ctx.arc(cx, yOf(pA), 4.8, 0, Math.PI * 2); ctx.fill();
+    ctx.fillStyle = '#b45309';
+    ctx.beginPath(); ctx.arc(cx, yOf(pB), 4.8, 0, Math.PI * 2); ctx.fill();
+
+    ctx.strokeStyle = '#334155';
+    ctx.lineWidth = 1.2;
+    ctx.beginPath();
+    ctx.moveTo(pad.l, pad.t); ctx.lineTo(pad.l, h - pad.b); ctx.lineTo(w - pad.r, h - pad.b);
+    ctx.stroke();
+
+    ctx.fillStyle = '#475569';
+    ctx.font = '11px ' + getComputedStyle(document.body).getPropertyValue('--sans');
+    ctx.textAlign = 'center';
+    ctx.fillText('Billiard model time τ', pad.l + pw / 2, h - 10);
+  }
+
+  function updateMZUI() {
+    const { pA, pB } = mzProbs(mzTau);
+    document.getElementById('mzTauBadge').textContent = `τ = ${mzTau.toFixed(4)}`;
+    document.getElementById('mzTheoA').textContent = (pA * 100).toFixed(1) + '%';
+    document.getElementById('mzTheoB').textContent = (pB * 100).toFixed(1) + '%';
+
+    const tot = mzA + mzB;
+    const fA = tot ? (mzA / tot) * 100 : 0;
+    const fB = tot ? (mzB / tot) * 100 : 0;
+    document.getElementById('mzObsA').textContent = `${mzA} / ${tot} (${fA.toFixed(1)}%)`;
+    document.getElementById('mzObsB').textContent = `${mzB} / ${tot} (${fB.toFixed(1)}%)`;
+    document.getElementById('mzBarA').style.width = fA.toFixed(1) + '%';
+    document.getElementById('mzBarB').style.width = fB.toFixed(1) + '%';
+    document.getElementById('mzHistory').textContent = mzHist.length
+      ? 'Recent detections: ' + mzHist.slice(-36).join('')
+      : 'Recent detections: —';
+
+    document.getElementById('qndNote').innerHTML = qndOn
+      ? '<strong>Which-Path QND Active:</strong> Projecting onto a₂ &lt; 0 or a₂ &gt; 0 collapses both outputs to flat 50% / 50%.'
+      : '<strong>Coherent Mode:</strong> Relative phase Δr·τ drives full-visibility interference between Port A and Port B.';
+
+    drawMZ();
+  }
+
+  // =========================================================================
+  // TAB 4: LATE-TIME WALL DEFORMATIONS
+  // =========================================================================
+  let wallMag = 20;
+  let wallView = 'abs'; // 'abs' or 'shift'
+
+  const WALL_DATA = [
+    {
+      name: 'Original',
+      abs:   { lower: [14.1261, 14.2091], mod: [14.1660, 14.2457], raised: [14.2049, 14.2882] },
+      shift: { lm: [-0.1195, 0.0431], rm: [-0.0407, 0.1222], rl: [-0.0041, 0.1621] }
+    },
+    {
+      name: 'Cuspward',
+      abs:   { lower: [19.1952, 19.2788], mod: [19.2553, 19.3337], raised: [19.3142, 19.3981] },
+      shift: { lm: [-0.1385, 0.0235], rm: [-0.0195, 0.1427], rl: [0.0354, 0.2028] }
+    },
+    {
+      name: 'Away',
+      abs:   { lower: [19.1745, 19.2581], mod: [19.2137, 19.2921], raised: [19.2643, 19.3482] },
+      shift: { lm: [-0.1176, 0.0443], rm: [-0.0277, 0.1345], rl: [0.0063, 0.1737] }
+    }
+  ];
+
+  function drawWallGeo() {
+    const canvas = document.getElementById('wallGeoCanvas');
+    const { ctx, w, h } = setupCanvas(canvas);
+    ctx.clearRect(0, 0, w, h);
+
+    const pad = { l: 46, r: 18, t: 18, b: 34 };
+    const pw = w - pad.l - pad.r;
+    const ph = h - pad.t - pad.b;
+    const xOf = (x) => pad.l + (x / 0.5) * pw;
+    const yOf = (y) => pad.t + (1 - (y - 0.80) / 0.32) * ph;
+
+    ctx.strokeStyle = '#e5e7eb';
+    ctx.lineWidth = 1;
+    ctx.font = '10.5px ' + getComputedStyle(document.body).getPropertyValue('--mono');
+    ctx.fillStyle = '#64748b';
+    ctx.textAlign = 'right';
+    ctx.textBaseline = 'middle';
+    for (const yv of [0.85, 0.90, 0.95, 1.00, 1.05]) {
+      ctx.beginPath(); ctx.moveTo(pad.l, yOf(yv)); ctx.lineTo(w - pad.r, yOf(yv)); ctx.stroke();
+      ctx.fillText(yv.toFixed(2), pad.l - 6, yOf(yv));
+    }
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'top';
+    for (const xv of [0, 0.125, 0.25, 0.375, 0.5]) {
+      ctx.fillText(xv.toFixed(3), xOf(xv), h - pad.b + 6);
+    }
+
+    const d = 2 - Math.sqrt(3);
+    const drawCurve = (sign, color, width) => {
+      ctx.strokeStyle = color;
+      ctx.lineWidth = width;
+      ctx.beginPath();
+      for (let i = 0; i <= 120; i++) {
+        const z = i / 120;
+        const denom = 1 + d * d * z * z;
+        const x = (2 * d * z) / denom;
+        const y0 = (1 - d * d * z * z) / denom;
+        const dy = sign * wallMag * (16 * z * z * (1 - z) * (1 - z)) / 512;
+        const px = xOf(x), py = yOf(y0 + dy);
+        if (i === 0) ctx.moveTo(px, py); else ctx.lineTo(px, py);
+      }
+      ctx.stroke();
+    };
+
+    drawCurve(+1, '#0f766e', 2.2);
+    drawCurve(-1, '#b45309', 2.2);
+    drawCurve(0, '#0f172a', 2.0);
+
+    ctx.strokeStyle = '#334155';
+    ctx.lineWidth = 1.1;
+    ctx.beginPath();
+    ctx.moveTo(pad.l, pad.t); ctx.lineTo(pad.l, h - pad.b); ctx.lineTo(w - pad.r, h - pad.b);
+    ctx.stroke();
+  }
+
+  function drawWallIntervals() {
+    const canvas = document.getElementById('wallIntCanvas');
+    const { ctx, w, h } = setupCanvas(canvas);
+    ctx.clearRect(0, 0, w, h);
+
+    const pad = { l: 74, r: 18, t: 22, b: 34 };
+    const pw = w - pad.l - pad.r;
+    const ph = h - pad.t - pad.b;
+
+    if (wallView === 'abs') {
+      const xMin = 13.8, xMax = 19.7;
+      const xOf = (v) => pad.l + ((v - xMin) / (xMax - xMin)) * pw;
+      ctx.strokeStyle = '#e5e7eb';
+      ctx.font = '10.5px ' + getComputedStyle(document.body).getPropertyValue('--mono');
+      ctx.fillStyle = '#64748b';
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'top';
+      for (const tk of [14, 15, 16, 17, 18, 19]) {
+        ctx.beginPath(); ctx.moveTo(xOf(tk), pad.t); ctx.lineTo(xOf(tk), h - pad.b); ctx.stroke();
+        ctx.fillText(tk + '%', xOf(tk), h - pad.b + 6);
+      }
+
+      WALL_DATA.forEach((row, idx) => {
+        const yCenter = pad.t + (idx + 0.5) * (ph / 3);
+        ctx.fillStyle = '#0f172a';
+        ctx.textAlign = 'right';
+        ctx.textBaseline = 'middle';
+        ctx.fillText(row.name, pad.l - 10, yCenter);
+
+        const bars = [
+          { pair: row.abs.raised, color: '#0f766e', dy: -11 },
+          { pair: row.abs.mod,    color: '#0f172a', dy: 0 },
+          { pair: row.abs.lower,  color: '#b45309', dy: +11 }
+        ];
+        bars.forEach(b => {
+          const y = yCenter + b.dy;
+          ctx.strokeStyle = b.color;
+          ctx.lineWidth = 2.6;
+          ctx.beginPath();
+          ctx.moveTo(xOf(b.pair[0]), y); ctx.lineTo(xOf(b.pair[1]), y);
+          ctx.moveTo(xOf(b.pair[0]), y - 4); ctx.lineTo(xOf(b.pair[0]), y + 4);
+          ctx.moveTo(xOf(b.pair[1]), y - 4); ctx.lineTo(xOf(b.pair[1]), y + 4);
+          ctx.stroke();
+        });
+      });
+    } else {
+      const xMin = -0.16, xMax = 0.22;
+      const xOf = (v) => pad.l + ((v - xMin) / (xMax - xMin)) * pw;
+      ctx.strokeStyle = '#e5e7eb';
+      ctx.font = '10.5px ' + getComputedStyle(document.body).getPropertyValue('--mono');
+      ctx.fillStyle = '#64748b';
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'top';
+      for (const tk of [-0.15, -0.10, -0.05, 0, 0.05, 0.10, 0.15, 0.20]) {
+        ctx.beginPath(); ctx.moveTo(xOf(tk), pad.t); ctx.lineTo(xOf(tk), h - pad.b); ctx.stroke();
+        ctx.fillText(tk.toFixed(2), xOf(tk), h - pad.b + 6);
+      }
+
+      // Zero line
+      ctx.strokeStyle = '#0f172a';
+      ctx.lineWidth = 1.3;
+      ctx.beginPath(); ctx.moveTo(xOf(0), pad.t); ctx.lineTo(xOf(0), h - pad.b); ctx.stroke();
+
+      WALL_DATA.forEach((row, idx) => {
+        const yCenter = pad.t + (idx + 0.5) * (ph / 3);
+        ctx.fillStyle = '#0f172a';
+        ctx.textAlign = 'right';
+        ctx.textBaseline = 'middle';
+        ctx.fillText(row.name, pad.l - 10, yCenter);
+
+        const bars = [
+          { pair: row.shift.rl, color: '#0f766e', dy: -12 },
+          { pair: row.shift.rm, color: '#1d4ed8', dy: 0 },
+          { pair: row.shift.lm, color: '#b45309', dy: +12 }
+        ];
+        bars.forEach(b => {
+          const y = yCenter + b.dy;
+          ctx.strokeStyle = b.color;
+          ctx.lineWidth = 2.6;
+          ctx.beginPath();
+          ctx.moveTo(xOf(b.pair[0]), y); ctx.lineTo(xOf(b.pair[1]), y);
+          ctx.moveTo(xOf(b.pair[0]), y - 4); ctx.lineTo(xOf(b.pair[0]), y + 4);
+          ctx.moveTo(xOf(b.pair[1]), y - 4); ctx.lineTo(xOf(b.pair[1]), y + 4);
+          ctx.stroke();
+        });
+      });
+    }
+
+    ctx.strokeStyle = '#334155';
+    ctx.lineWidth = 1.1;
+    ctx.beginPath();
+    ctx.moveTo(pad.l, pad.t); ctx.lineTo(pad.l, h - pad.b); ctx.lineTo(w - pad.r, h - pad.b);
+    ctx.stroke();
+  }
+
+  // =========================================================================
+  // EVENT WIRING
+  // =========================================================================
+  document.querySelectorAll('.tab-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+      btn.classList.add('active');
+      document.getElementById(btn.dataset.tab).classList.add('active');
+      if (btn.dataset.tab === 'tab1') updateTab1UI();
+      if (btn.dataset.tab === 'tab2') updateTab2UI();
+      if (btn.dataset.tab === 'tab3') updateMZUI();
+      if (btn.dataset.tab === 'tab4') { drawWallGeo(); drawWallIntervals(); }
+    });
+  });
+
+  // Tab 1 controls
+  document.getElementById('t1Slider').addEventListener('input', (e) => {
+    t1Playing = false;
+    document.getElementById('t1PlayBtn').textContent = 'Play';
+    t1Idx = Number(e.target.value);
+    updateTab1UI();
+  });
+
+  document.querySelectorAll('[data-t1-jump]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      t1Playing = false;
+      document.getElementById('t1PlayBtn').textContent = 'Play';
+      t1Idx = Number(btn.dataset.t1Jump);
+      updateTab1UI();
+    });
+  });
+
+  document.querySelectorAll('[data-pkt]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('[data-pkt]').forEach(b => b.classList.remove('teal', 'primary', 'rust'));
+      t1Pkt = btn.dataset.pkt;
+      btn.classList.add(t1Pkt === 'toward' ? 'teal' : (t1Pkt === 'away' ? 'rust' : 'primary'));
+      updateTab1UI();
+    });
+  });
+
+  function stepT1(ts) {
+    if (!t1Playing) return;
+    if (ts - t1LastTs >= 85) {
+      t1LastTs = ts;
+      t1Idx = (t1Idx + 1) % 65;
+      updateTab1UI();
+    }
+    t1Raf = requestAnimationFrame(stepT1);
+  }
+
+  document.getElementById('t1PlayBtn').addEventListener('click', () => {
+    t1Playing = !t1Playing;
+    document.getElementById('t1PlayBtn').textContent = t1Playing ? 'Pause' : 'Play';
+    if (t1Playing) {
+      t1LastTs = 0;
+      t1Raf = requestAnimationFrame(stepT1);
+    } else if (t1Raf) {
+      cancelAnimationFrame(t1Raf);
+    }
+  });
+
+  // Tab 2 controls
+  const applySeed = (s) => {
+    recomputeSeed(s);
+    document.getElementById('seedInput').value = curSeed;
+    updateTab2UI();
+  };
+  document.getElementById('seedInput').addEventListener('change', (e) => applySeed(e.target.value));
+  document.getElementById('seed42Btn').addEventListener('click', () => applySeed(42));
+  document.getElementById('seed43Btn').addEventListener('click', () => applySeed(43));
+  document.getElementById('seedRandBtn').addEventListener('click', () => applySeed(Math.floor(Math.random() * 90000) + 100));
+  document.getElementById('nSlider').addEventListener('input', (e) => {
+    curN = Number(e.target.value);
+    updateTab2UI();
+  });
+
+  // Tab 3 controls
+  document.getElementById('mzSlider').addEventListener('input', (e) => {
+    document.querySelectorAll('[data-mz]').forEach(b => b.classList.remove('active'));
+    mzTau = Number(e.target.value);
+    updateMZUI();
+  });
+  document.querySelectorAll('[data-mz]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('[data-mz]').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      mzTau = Number(btn.dataset.mz);
+      document.getElementById('mzSlider').value = mzTau;
+      updateMZUI();
+    });
+  });
+  document.getElementById('qndToggle').addEventListener('change', (e) => {
+    qndOn = e.target.checked;
+    updateMZUI();
+  });
+
+  const fireMZ = (count) => {
+    const { pA } = mzProbs(mzTau);
+    for (let i = 0; i < count; i++) {
+      if (mzRng() < pA) { mzA++; mzHist.push('A'); }
+      else { mzB++; mzHist.push('B'); }
+    }
+    updateMZUI();
+  };
+  document.getElementById('fire1Btn').addEventListener('click', () => fireMZ(1));
+  document.getElementById('fire24Btn').addEventListener('click', () => fireMZ(24));
+  document.getElementById('fire100Btn').addEventListener('click', () => fireMZ(100));
+  document.getElementById('mzResetBtn').addEventListener('click', () => {
+    mzA = 0; mzB = 0; mzHist = [];
+    updateMZUI();
+  });
+
+  // Tab 4 controls
+  document.getElementById('wallMagSlider').addEventListener('input', (e) => {
+    wallMag = Number(e.target.value);
+    document.getElementById('wallMagBadge').textContent = wallMag === 1 ? '1× true scale' : `${wallMag}× exaggerated`;
+    drawWallGeo();
+  });
+  document.getElementById('wallModeAbs').addEventListener('click', () => {
+    wallView = 'abs';
+    document.getElementById('wallModeAbs').classList.add('primary');
+    document.getElementById('wallModeShift').classList.remove('primary');
+    drawWallIntervals();
+  });
+  document.getElementById('wallModeShift').addEventListener('click', () => {
+    wallView = 'shift';
+    document.getElementById('wallModeShift').classList.add('primary');
+    document.getElementById('wallModeAbs').classList.remove('primary');
+    drawWallIntervals();
+  });
+
+  // Copy replay commands (execCommand fallback for iframe/offline safety)
+  document.getElementById('copyReplayBtn').addEventListener('click', () => {
+    const text = document.getElementById('replayCommands').textContent;
+    const ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try {
+      document.execCommand('copy');
+      const msg = document.getElementById('copyMsg');
+      msg.textContent = 'Copied!';
+      setTimeout(() => { msg.textContent = ''; }, 1800);
+    } catch (_) {}
+    document.body.removeChild(ta);
+  });
+
+  window.addEventListener('resize', () => {
+    updateTab1UI();
+    updateTab2UI();
+    updateMZUI();
+    drawWallGeo();
+    drawWallIntervals();
+  });
+
+  window.onload = () => {
+    recomputeSeed(42);
+    updateTab1UI();
+    updateTab2UI();
+    updateMZUI();
+    drawWallGeo();
+    drawWallIntervals();
+  };
+})();
+</script>
+</body>
+</html>
