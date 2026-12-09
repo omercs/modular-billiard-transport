@@ -3,7 +3,15 @@
 Reproducible verification scripts, interval-arithmetic certificates, and interactive web companion for the working paper:
 
 > **Hecke symmetry and certified cusp transport in a quantum cosmological billiard**  
-> Preprint: `paper/transport.tex` · Interactive Companion: `docs/index.html` (GitHub Pages) · Archive DOI: `10.5281/zenodo.XXXXXXX`
+> [Working paper (LaTeX source)](paper/transport.tex) · [Interactive web companion](https://omercs.github.io/modular-billiard-transport/)
+
+## How we got here from prime numbers
+
+We started by exploring the Riemann zeta function, whose Euler product has one factor for each prime. We wanted to know whether we could recover numbers associated with the primes using only the shape of a billiard. We looked for standing waves, called *Maaß forms*, in a hyperbolic triangle known as the modular billiard. For each prime, a symmetry called a *Hecke operator* assigns a number to each standing wave. We reconstructed the first eight odd modes from the billiard and checked their numbers at 2, 3, and 5.
+
+The same triangle appears in a model of gravity near a spacelike singularity. There, a point in the triangle describes how space stretches or shrinks along three directions. We combined standing waves into two packets with the same initial shape and opposite kicks. Every prime measurement gives the same probabilities for both packets. Their waves reinforce one another in different places because the kicks change their relative phases. By internal time $\tau=1/2$, the fractions of total signed charge above the detector at $y=1.75$ differ by **about 35 percentage points**.
+
+To see the effect, open **Cusp Excursions & Conservation** in the web companion and compare the two kicks at $\tau=0.50$. The animation interpolates between selected values and uses illustrative error bars. For the certified lower and upper bounds at each of the 65 sampled times, use the [transport data](results_packet_scattering/comparison.json).
 
 ## Key Certified Results (All-Spectrum Enclosures)
 
@@ -23,3 +31,4 @@ Python 3.10+ and `python-flint 0.9.0` (Arb ball arithmetic) are required:
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
+```
