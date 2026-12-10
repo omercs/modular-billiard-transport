@@ -11,7 +11,7 @@ Reproducible verification scripts, interval-arithmetic certificates, and interac
 
 [![Illustration of the modular billiard with orange orbit loops winding around a cusp, red and blue standing-wave lobes, and insets for primes and the spectrum.](docs/figures/arithmetic-chaos.jpeg)](https://omercs.github.io/modular-billiard-transport/#chaos)
 
-[Open the interactive chaos chart](https://omercs.github.io/modular-billiard-transport/#chaos) to follow a bouncing ray, switch between the eight odd standing waves, and inspect the certified prime-2 interval for each one.
+[Open the interactive chaos chart](https://omercs.github.io/modular-billiard-transport/#chaos) to follow a bouncing ray and choose a prime **2, 3 or 5**. Compare the signs across all eight odd standing waves, then select a wave to see its certified Hecke interval.
 
 *Follow an orange loop to picture a classical ray returning to its starting point. The red and blue lobes depict the signed amplitude of a standing wave. The log p label comes from the zeta formula. A modular orbit gets its length from its matrix trace. The GUE inset is a comparison curve. Numerical studies of the odd modular billiard find Poisson-like spacings, and the prime-2 value is measured on each individual wave.*
 
@@ -36,6 +36,8 @@ Imagine tapping a drum shaped like the triangle. A classical ray traces one path
 Each wave answers a second question. At a point $z$, take its values at $2z$, $z/2$ and $(z+1)/2$, add them, and divide by $\sqrt{2}$. This is the normalized **Hecke operator** $T_2$. For a simultaneous eigenstate the result is the original wave multiplied everywhere by a single number, $a_2$. Primes 3, 5 and higher give further checks on the same wave.
 
 We reconstructed the first eight odd modes from the geometry without supplying known levels or prime coefficients to the construction. For **state eight**, the certified intervals give $\lambda_8\approx404.529171057377$ and $a_2\approx+0.85884761923$. The first number locates a rung on the ladder. The second describes the wave on that rung. Measuring the gaps between rungs discards the wave information used to recover $a_2$. [Eight-state certificate](research/spectral-geometry/results_eighth_height8/prime5/eight_state_summary.json)
+
+Keep **mode 8** selected and switch primes. At 3, the Hecke operator returns about **+0.18728** times the wave. At 5, the factor is about **−1.39555**, so the transformed wave reverses sign. The chart keeps the original wave in view as you change the measurement. All 24 intervals exclude zero, so each sign follows directly from its bounds.
 
 ### How can you compare a laboratory spectrum with Riemann zeros?
 

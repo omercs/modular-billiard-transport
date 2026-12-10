@@ -6,6 +6,8 @@
   const ctx = canvas.getContext('2d');
   const walls = ['x = 0', 'x = ½', 'unit circle'];
   const textures = new Map();
+  const coefficients = {2: 'a₂', 3: 'a₃', 5: 'a₅'};
+  let prime = el('primes').querySelector(':checked').value;
   let ray = chaosData.rays[1];
   let time = ray.segments[3].t;
   let mode = chaosData.modes[7];
@@ -131,14 +133,43 @@
     el('next').disabled = count === ray.segments.length;
   }
 
+  function signOf([lo, hi]) {
+    if (Number(lo) > 0) return 'Positive';
+    if (Number(hi) < 0) return 'Negative';
+    return 'Unresolved';
+  }
+
+  function showHeckeValue() {
+    const bounds = mode.hecke[prime];
+    const sign = signOf(bounds);
+    const prefix = sign === 'Positive' ? '+' : '';
+    el('sign').textContent = sign;
+    el('sign').dataset.sign = sign;
+    el('hecke').textContent = coefficients[prime] + ' ≈ ' + prefix + commonRounded(bounds);
+    el('lo').textContent = bounds[0];
+    el('hi').textContent = bounds[1];
+  }
+
+  function selectPrime(p) {
+    prime = p;
+    el('coefficient').textContent = coefficients[prime];
+    const symbols = {Positive: '+', Negative: '−', Unresolved: '?'};
+    for (const m of chaosData.modes) {
+      const sign = signOf(m.hecke[prime]);
+      const input = el('modes').querySelector('input[value="' + m.number + '"]');
+      input.setAttribute('aria-label', 'Mode ' + m.number + ', ' + sign.toLowerCase() + ' for prime ' + prime);
+      const marker = input.parentElement.querySelector('b');
+      marker.textContent = symbols[sign];
+      marker.dataset.sign = sign;
+    }
+    showHeckeValue();
+  }
+
   function selectMode(m) {
     mode = m;
     el('mode-title').textContent = 'Mode ' + m.number;
     el('level').textContent = 'λ ≈ ' + commonRounded(m.level);
-    const rounded = commonRounded(m.a2);
-    el('a2').textContent = 'a₂ ≈ ' + (Number(rounded)>0 ? '+' : '') + rounded;
-    el('lo').textContent = m.a2[0];
-    el('hi').textContent = m.a2[1];
+    showHeckeValue();
     draw();
   }
 
@@ -163,13 +194,13 @@
     const input = document.createElement('input');
     input.type = 'radio'; input.name = 'chaos-mode'; input.value = m.number;
     input.checked = m.number === mode.number;
-    input.setAttribute('aria-label','Mode ' + m.number);
     input.addEventListener('change', () => selectMode(m));
     const number = document.createElement('span');
-    number.textContent = m.number;
+    number.append(String(m.number), document.createElement('b'));
     label.append(input,number);
     el('modes').append(label);
   }
+  el('primes').addEventListener('change', event => selectPrime(event.target.value));
   chaosData.rays.forEach((r,i) => el('launch').add(new Option(r.name,String(i))));
   el('launch').value = String(chaosData.rays.indexOf(ray));
   el('launch').addEventListener('change', () => {
@@ -195,5 +226,6 @@
   document.addEventListener('visibilitychange', () => { if (document.hidden) pause(); });
   new ResizeObserver(draw).observe(canvas);
   pause();
+  selectPrime(prime);
   selectMode(mode);
 })();

@@ -573,7 +573,7 @@
     margin-left: 8px;
   }
 </style>
-<link rel="stylesheet" href="chaos/explorer.css">
+<link rel="stylesheet" href="chaos/explorer.css?v=2">
 </head>
 <body>
 
@@ -655,11 +655,25 @@
         </div>
       </div>
       <aside class="chaos-side">
-        <fieldset><legend>Standing wave</legend><div id="chaos-modes" class="chaos-modes"></div></fieldset>
+        <fieldset>
+          <legend>Prime</legend>
+          <div id="chaos-primes" class="chaos-options">
+            <label><input type="radio" name="chaos-prime" value="2" checked><span>2</span></label>
+            <label><input type="radio" name="chaos-prime" value="3"><span>3</span></label>
+            <label><input type="radio" name="chaos-prime" value="5"><span>5</span></label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Standing wave and sign of <span id="chaos-coefficient"></span></legend>
+          <div id="chaos-modes" class="chaos-options chaos-modes"></div>
+        </fieldset>
         <div aria-live="polite" aria-atomic="true">
           <h3 id="chaos-mode-title">Mode 8</h3>
           <p class="chaos-level">Laplacian level <span id="chaos-level"></span></p>
-          <div class="chaos-value"><span>Prime-2 Hecke value</span><strong id="chaos-a2"></strong></div>
+          <div class="chaos-value">
+            <span>Hecke value <b id="chaos-sign"></b></span>
+            <strong id="chaos-hecke"></strong>
+          </div>
           <h4>Certified interval</h4>
           <dl class="chaos-bounds"><dt>Lower</dt><dd id="chaos-lo"></dd><dt>Upper</dt><dd id="chaos-hi"></dd></dl>
         </div>
@@ -670,7 +684,8 @@
       <summary>How to read this chart</summary>
       <p>Height <i>y</i> increases to the right on a logarithmic scale. The amber dot follows a hyperbolic geodesic and reflects at the two straight walls and the unit circle. The cusp is open. Each launch starts at (0.23, 1.20). Scrubbing advances the ray by hyperbolic distance.</p>
       <p>Blue and coral show opposite signs of a real standing wave. Each mode uses its own peak amplitude for color. Switching modes keeps the classical trajectory fixed. A 24-term Fourier–Bessel sum from published Maaß coefficients supplies the numerical wave image.</p>
-      <p>The prime-2 Hecke operator combines three rescaled copies of the wave. For a standing wave in this chart, that combination reproduces the same pattern multiplied by <i>a</i>₂. A negative value reverses the signs of the lobes. The displayed lower and upper bounds come from the geometry-based certificate. <a href="https://github.com/omercs/modular-billiard-transport/blob/main/docs/chaos/build.py">Rebuild the chart data</a>.</p>
+      <p>Choose a prime to compare its signs across all eight waves. For prime <i>p</i>, the Hecke operator adds the wave at <i>pz</i> and at (<i>z</i> + <i>k</i>)/<i>p</i> for <i>k</i> from 0 to <i>p</i> − 1, then divides by √<i>p</i>. The result is the same wave multiplied by <i>a</i><sub>p</sub>. A negative value reverses the signs of its lobes. The plot always shows the original wave.</p>
+      <p>The sign comes from the full certified interval. Both endpoints round to the Hecke value shown above. Try mode 8 with primes 3 and 5 to see the sign switch. <a href="https://github.com/omercs/modular-billiard-transport/blob/main/docs/chaos/build.py">Rebuild the chart data</a>.</p>
     </details>
   </section>
 
@@ -2212,7 +2227,7 @@
   };
 })();
 </script>
-<script src="chaos/data.js"></script>
-<script src="chaos/explorer.js"></script>
+<script src="chaos/data.js?v=2"></script>
+<script src="chaos/explorer.js?v=2"></script>
 </body>
 </html>
