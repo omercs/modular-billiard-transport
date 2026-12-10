@@ -1,13 +1,31 @@
 cff-version: 1.2.0
 title: "Hecke symmetry and certified cusp transport in a quantum cosmological billiard"
-message: "If you use these verification scripts or certified enclosures, please cite this archive."
+message: >-
+  Cite Omer Cansizoglu and the version of the software and certificates you used.
+  The references below acknowledge AI assistance from OpenAI Codex and ChatGPT.
 type: software
 authors:
-  - family-names: "YOUR_LAST_NAME"
+  - family-names: "Cansizoglu"
     given-names: "Omer"
+    website: "https://github.com/omercs"
 version: "1.0.0"
-date-released: "2026-12-09"
+date-released: "2026-12-10"
+repository-code: "https://github.com/omercs/modular-billiard-transport"
+url: "https://github.com/omercs/modular-billiard-transport/releases/tag/v1.0.0"
 license: "MIT"
+references:
+  - type: software
+    title: "Codex"
+    authors:
+      - name: "OpenAI"
+    url: "https://openai.com/codex/"
+    notes: "AI assistance with implementation, numerical checks, visualization and documentation."
+  - type: software
+    title: "ChatGPT"
+    authors:
+      - name: "OpenAI"
+    url: "https://chatgpt.com/"
+    notes: "AI assistance with exploratory research and explanations."
 keywords:
   - "quantum cosmology"
   - "BKL billiard"

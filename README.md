@@ -5,6 +5,8 @@ Reproducible verification scripts, interval-arithmetic certificates, and interac
 > **Hecke symmetry and certified cusp transport in a quantum cosmological billiard**  
 > [Read the paper (PDF)](paper/transport.pdf) · [LaTeX source](paper/transport.tex) · [Interactive web companion](https://omercs.github.io/modular-billiard-transport/)
 
+[Release v1.0.0](https://github.com/omercs/modular-billiard-transport/releases/tag/v1.0.0) · [How to cite this work](#how-to-cite-this-work)
+
 ## How we got here from prime numbers
 
 **If two waves give exactly the same answer to every prime-number measurement, can they still travel in different directions?** We came to that question by way of the Riemann zeta function, a bouncing ray, and a triangle that also appears in cosmology.
@@ -131,3 +133,9 @@ python packet_scattering.py --check
 ```
 
 The prepared copy stays on disk for further experiments. Choose a new directory each time you prepare a fresh copy.
+
+## How to cite this work
+
+Cansizoglu, O. (2026). *Hecke symmetry and certified cusp transport in a quantum cosmological billiard* (Version 1.0.0) [Research software and numerical certificates]. GitHub. [Versioned release](https://github.com/omercs/modular-billiard-transport/releases/tag/v1.0.0) · [BibTeX](CITATION.bib) · [Citation metadata](CITATION.cff)
+
+[Omer Cansizoglu](https://github.com/omercs) directed the research and selected the experiments. [OpenAI Codex](https://openai.com/codex/) assisted with implementation, numerical checks, visualization and documentation. [ChatGPT](https://chatgpt.com/) assisted with exploratory research and explanations.
