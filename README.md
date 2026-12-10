@@ -45,7 +45,9 @@ The first four positive readings are about **14.135, 21.022, 25.011 and 30.425**
 
 #### Pull the spiral into 3D
 
-![At left the crossings overlap at the origin. At right a teal ribbon winds around a dark rod, with four orange dots marking different heights along it.](docs/figures/riemann-zeta-curve-3d.jpeg)
+[![At left the crossings overlap at the origin. At right a teal ribbon winds around a dark rod, with four orange dots marking different heights along it.](docs/figures/riemann-zeta-curve-3d.jpeg)](https://omercs.github.io/modular-billiard-transport/#zeta)
+
+**Try it yourself.** Drag the curve to rotate it. Switch to **2D** to look down the rod, then move the slice from **0.50** to **0.60**. Pick one of the four heights and watch the gap open in the close-up. [Open the interactive zeta curve](https://omercs.github.io/modular-billiard-transport/#zeta)
 
 Imagine drawing on a stack of transparent sheets, moving up one sheet with each tick of the dial. The pen leaves a **ribbon threaded by a skewer**. The two coordinates on each sheet still show the zeta output. The third coordinate records when the pen got there.
 

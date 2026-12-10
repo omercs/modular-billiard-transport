@@ -122,7 +122,7 @@
   .guide-content strong { color: var(--ink); }
   .guide-figures {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 16px;
     margin-top: 12px;
   }
@@ -138,7 +138,7 @@
     color: #0f172a;
   }
 
-  /* Sticky 4-Tab Navigation */
+  /* Sticky section navigation */
   nav.tab-nav {
     position: sticky;
     top: 0;
@@ -181,6 +181,11 @@
     border-color: #0f172a;
     color: #ffffff;
     box-shadow: 0 2px 6px rgba(15, 23, 42, 0.16);
+  }
+
+  @media (min-width: 1000px) {
+    .tab-btn { flex: 1 1 auto; white-space: normal; padding: 8px 12px; }
+    main .tab-panel, main #zeta, main #chaos { scroll-margin-top: 94px; }
   }
 
   /* Main Panels */
@@ -574,6 +579,7 @@
   }
 </style>
 <link rel="stylesheet" href="chaos/explorer.css?v=2">
+<link rel="stylesheet" href="zeta/curve.css">
 </head>
 <body>
 
@@ -600,8 +606,12 @@
       </div>
     </details>
     <details class="guide-box" id="illustrated-guide">
-      <summary>Explore the chaos and level-spacing illustrations</summary>
+      <summary>Explore the zeta curve, chaos and level-spacing illustrations</summary>
       <div class="guide-figures">
+        <figure>
+          <a href="#zeta"><img src="figures/riemann-zeta-curve-3d.jpeg" width="2720" height="1530" loading="lazy" alt="Open the rotatable Riemann zeta curve and its 2D projection"></a>
+          <figcaption><a href="#zeta">Rotate the zeta curve</a> · <a href="figures/riemann-zeta-curve-3d.jpeg">Full-size illustration</a>. Move the slice away from ½ and watch the curve pull away from the zero axis.</figcaption>
+        </figure>
         <figure>
           <a href="#chaos"><img src="figures/arithmetic-chaos.jpeg" width="2752" height="1536" loading="lazy" alt="Open the interactive billiard with a bouncing ray and eight standing waves"></a>
           <figcaption><a href="#chaos">Explore the ray and standing waves</a> · <a href="figures/arithmetic-chaos.jpeg">Full-size illustration</a>. The closed orbit’s length comes from a matrix trace. The log&nbsp;<i>p</i> label belongs to the zeta analogy.</figcaption>
@@ -621,6 +631,7 @@
 <nav class="tab-nav" aria-label="Companion Sections">
   <div class="wrap">
     <div class="tab-list" role="tablist">
+      <button type="button" class="tab-btn" data-tab="zeta" aria-controls="zeta">Riemann zeta curve</button>
       <button type="button" class="tab-btn" data-tab="chaos" aria-controls="chaos">Interactive chaos chart</button>
       <button class="tab-btn active" data-tab="tab1">1. Figure 1: Cusp Excursions &amp; Conservation</button>
       <button class="tab-btn" data-tab="tab2">2. Prime Hecke Charges &amp; Bit-Stream Lab</button>
@@ -631,6 +642,64 @@
 </nav>
 
 <main class="wrap">
+
+  <section id="zeta" class="tab-panel" aria-labelledby="zeta-title">
+    <div class="zeta-layout">
+      <div class="zeta-figure">
+        <div class="zeta-header">
+          <h2 id="zeta-title">Riemann zeta curve</h2>
+          <div class="zeta-tools">
+            <div class="zeta-switch" role="group" aria-label="Projection">
+              <button type="button" id="zeta-3d" aria-pressed="true">3D</button>
+              <button type="button" id="zeta-2d" aria-pressed="false">2D</button>
+            </div>
+            <button type="button" id="zeta-reset" class="btn">Reset view</button>
+          </div>
+        </div>
+        <div class="zeta-stage">
+          <canvas id="zeta-plot" tabindex="0" role="img" aria-label="Riemann zeta curve" aria-describedby="zeta-hint"></canvas>
+          <div class="zeta-key">
+            <span>ζ(σ + it)</span><span id="zeta-axis-key">Zero axis</span><span id="zeta-point-key">At t₁</span>
+          </div>
+          <p id="zeta-hint">Drag or use arrow keys to rotate</p>
+        </div>
+        <div class="zeta-slice">
+          <div class="zeta-slice-head">
+            <label for="zeta-sigma">Slice (real part)</label>
+            <output id="zeta-sigma-value" for="zeta-sigma">σ = 0.500</output>
+          </div>
+          <input type="range" id="zeta-sigma" min="0.5" max="0.6" step="0.001" value="0.5">
+          <div class="zeta-presets" aria-label="Slice presets" role="group">
+            <button type="button" data-sigma="0.5">0.50 · Critical line</button>
+            <button type="button" data-sigma="0.55">0.55</button>
+            <button type="button" data-sigma="0.6">0.60</button>
+          </div>
+        </div>
+      </div>
+      <aside class="zeta-inspector">
+        <fieldset>
+          <legend>Inspect a zero height</legend>
+          <div id="zeta-heights"></div>
+        </fieldset>
+        <div class="zeta-closeup">
+          <h3>Close-up at the origin</h3>
+          <canvas id="zeta-detail" role="img" aria-label="Magnified view looking straight along the zero axis"></canvas>
+        </div>
+        <div class="zeta-reading" aria-live="polite" aria-atomic="true">
+          <h3 id="zeta-distance-label">Distance to axis at t₁</h3>
+          <strong id="zeta-distance"></strong>
+          <p id="zeta-explanation"></p>
+        </div>
+      </aside>
+    </div>
+    <details class="zeta-notes">
+      <summary>What am I seeing, and how does it relate to the Riemann hypothesis?</summary>
+      <p>Imagine drawing on a stack of transparent sheets. On each sheet the pen plots the real and imaginary parts of ζ(σ + it). The height <i>t</i> tells you which sheet you’re on. The dark rod passes through the origin of every sheet. Looking down that rod gives the 2D view.</p>
+      <p>At σ = ½, the first four positive zeros all land at the origin in 2D. Move σ while keeping one of their heights fixed. The orange point follows the new output, and the close-up measures its distance from the origin, |ζ(σ + it)|. This is a measurement at the chosen height. The closest point anywhere on the curve can occur at a different height.</p>
+      <p>The Riemann hypothesis says that among inputs with 0 &lt; σ &lt; 1, only the ½ slice can hit the rod. This experiment covers a small window, 0 ≤ <i>t</i> ≤ 32. The browser uses a numerical Euler–Maclaurin sum, with extra samples at the four zero heights. The 3D view scales the height axis to fit the plot. The close-up uses equal scales on both axes and magnifies small gaps.</p>
+      <p><a href="https://dlmf.nist.gov/25.2#iii">Zeta evaluation</a> · <a href="https://www-users.cse.umn.edu/~odlyzko/zeta_tables/zeros1">Zero heights</a> · <a href="https://www.claymath.org/millennium/riemann-hypothesis/">Riemann hypothesis</a></p>
+    </details>
+  </section>
 
   <section id="chaos" class="tab-panel" aria-labelledby="chaos-title">
     <div class="chaos-layout">
@@ -2055,7 +2124,7 @@
   document.querySelectorAll('.tab-btn').forEach(btn => {
     btn.addEventListener('click', () => {
       activateTab(btn);
-      if (btn.dataset.tab === 'chaos' || /^#(?:chaos|tab[1-4])$/.test(location.hash)) {
+      if (['zeta', 'chaos'].includes(btn.dataset.tab) || /^#(?:zeta|chaos|tab[1-4])$/.test(location.hash)) {
         history.replaceState(null, '', '#' + btn.dataset.tab);
       }
     });
@@ -2229,5 +2298,6 @@
 </script>
 <script src="chaos/data.js?v=2"></script>
 <script src="chaos/explorer.js?v=2"></script>
+<script src="zeta/curve.js"></script>
 </body>
 </html>
