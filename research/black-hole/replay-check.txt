@@ -1,0 +1,6 @@
+Virtual astronaut • same-machine fresh extraction • 16 December 2026
+b6bf2b2945282beb884c08ce5ed48ecc5c2d5b44e381bbee83b841ad25b33ef3  virtual-astronaut.zip
+SHA-256 verified before extraction. Fresh output in a separate temporary directory.
+Both flight views, controls, 202 slider positions and depth-preserving model changes passed.
+Matched 103905 numeric CSV fields within tolerances.
+macOS-26.6.2-arm64-arm-64bit 3.10.16 (main, Jun 11 2025, 15:51:44) [Clang 17.0.0 (clang-1700.0.13.5)] NumPy 2.2.6 SciPy 1.15.3

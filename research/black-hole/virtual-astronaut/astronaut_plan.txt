@@ -1,0 +1,38 @@
+Virtual astronaut research plan • 16 December 2026
+
+Complete in this first run
+  • Direct photon, massive test observer and six comoving neighbors in P
+    from z=.8 through the horizon to z=2, plus two other central speeds.
+  • Tidal equations, direct finite group, half-radius check, analytic vacuum,
+    independent clock and Killing-field integrations, background refinement.
+  • Formal central clocks to the existing wave-study slices. Matched the
+    three electric wall inputs and checked what the archived T2, T3, T5
+    results can and cannot change. Local replay and underlying data.
+
+Next experiments in order
+1. Hold out the angular direction. Launch paired small nonradial momenta
+   along X and Y at fixed total speed, then opposite signs. Parallel
+   transport a full spatial triad. Compare the eigenvalues of the 3 by 3
+   tidal matrix and cloud deformation with six independent geodesics.
+   Check both momentum signs, the radial limit and X/Y vacuum symmetry.
+   A persistent X/Y split can distinguish anisotropy from launch speed.
+2. Use the same synchronized flash and receiver convention in a held-out
+   background with different field ratios. Predict any frequency minimum
+   from the longitudinal scale extremum first. Test whether z=2 brackets it
+   and where the radial tide changes sign. Record misses and multiple extrema.
+3. Before any claim about primes, derive a shared observable. A candidate
+   is a directional tidal anisotropy averaged over a specified quantum
+   state of geometry at fixed L. Define the clock, conditioning, domain
+   and quantization explicitly. Compare conjugate packets with identical
+   prime expectations and a phase-scrambled control. A test-particle
+   geodesic in a fixed metric cannot establish this interaction alone.
+4. Repeat on a second physical machine. Recheck the late interval in high
+   precision with an independently scaled metric. Report dependence on
+   classical cutoff and the domain of validity. No continuation past a
+   singularity is part of the model.
+
+Parallel task still open
+The prior narrow prime-5 wave calculation needs full spatial convergence
+and a second-machine replay. Keep its independent grid study separate from
+the classical probes. Nothing in this run upgrades those numerical bounds.
+

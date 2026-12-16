@@ -1,0 +1,31 @@
+15 December 2026, America/Los_Angeles. Recorded before 72-interval evolution.
+Narrow T5, D=1, T=.08, fixed P minus E. No changes to the packet.
+
+Run the ten original direct 72 configurations listed in the checked archive
+black-hole-prime5-convergence.zip. Compare 48,60,72 at common 25600 steps.
+Test both degrees, both placements and both original rules. Repeat with
+12800 and 51200 steps, with tangential degree 18 and with the extra
+equal-height-in-log cusp element separately at 25600. Retain every failed
+5% reference comparison and 2% change or adjoint check, scaled by the
+original two reference magnitudes. Also report comparison with the fine
+local calculation. No extrapolation. No drift-law claim. Do not change
+the frozen scores following inspection of any new results.
+
+Extend the short split at 25600 steps to the new mesh. Independent S and R
+propagations and independent unsplit control. Require ≤1e−13 absolute
+recombination error on native nodes. Repeat the 5% RS attribution test for
+the degree-four minus degree-six difference only if the gap clears both
+2e−12 and ten times the full quadrature spread (zero spread for Q40).
+Test the same attribution within each degree from 60 to 72 as a separate
+diagnostic. Keep projections for primes 2 and 3 descriptive.
+
+Transfer from 60 to 72 by evaluating the two stored residual interpolants
+on common nodes and adding 40-mode coefficients as before. Keep CC, CF,
+FC, FF with R grid first and S grid second. Compare CF with direct F and
+FC with direct C. Test 2% agreement, half-spread and rule changes. Keep
+both native node layouts and their merged layout. The primary transfer
+test uses merged normal boundaries with s9 and f10 including all pure
+controls. Increase the order to s12. Separately check compressed high
+panels. Require both pure results within the 2% limit on each common
+layout. A transfer success is evidence for one approximation to a finite
+grid. One successful rule cannot remove failed tests. No speed claim.

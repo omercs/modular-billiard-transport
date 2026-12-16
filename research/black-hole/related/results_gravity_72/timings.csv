@@ -1,0 +1,69 @@
+tag,seconds,command
+d18_12800_14,1475.1775572500192,gravity_mixed_experiment direct d18_12800_14
+d18_12800_14_f10,93.36085045803338,gravity_mixed_read d18_12800_14 direct f10
+d18_12800_14_s9,78.33124420791864,gravity_mixed_read d18_12800_14 direct s9
+d18_12800_14_stability,1.6386990840546787,gravity_mixed_experiment stability d18_12800_14
+d18_25600_14,2745.082921750378,gravity_mixed_experiment direct d18_25600_14
+d18_25600_14_H,3043.465800125152,gravity_mixed_experiment direct d18_25600_14_H
+d18_25600_14_H_f10,88.52089829184115,gravity_mixed_read d18_25600_14_H direct f10
+d18_25600_14_H_s9,73.7922792499885,gravity_mixed_read d18_25600_14_H direct s9
+d18_25600_14_H_stability,4.761126291938126,gravity_mixed_experiment stability d18_25600_14_H
+d18_25600_14_f10,98.04933804227039,gravity_mixed_read d18_25600_14 direct f10
+d18_25600_14_s9,82.15813112491742,gravity_mixed_read d18_25600_14 direct s9
+d18_25600_14_shortR,2752.3244574172422,gravity_mixed d18_25600_14 short R
+d18_25600_14_shortS,2749.8735499591567,gravity_mixed d18_25600_14 short S
+d18_25600_14_short_f10,160.1231423751451,gravity_mixed_read d18_25600_14 short f10
+d18_25600_14_short_s9,136.47858966700733,gravity_mixed_read d18_25600_14 short s9
+d18_25600_14_stability,1.6515562077984214,gravity_mixed_experiment stability d18_25600_14
+d18_25600_18,3388.8823212501593,gravity_mixed_experiment direct d18_25600_18
+d18_25600_18_f10,92.34842420881614,gravity_mixed_read d18_25600_18 direct f10
+d18_25600_18_s9,77.41599962487817,gravity_mixed_read d18_25600_18 direct s9
+d18_25600_18_stability,1.786436999682337,gravity_mixed_experiment stability d18_25600_18
+d18_51200_14,4231.73035866674,gravity_mixed_experiment direct d18_51200_14
+d18_51200_14_f10,57.25750595796853,gravity_mixed_read d18_51200_14 direct f10
+d18_51200_14_s9,48.29509812500328,gravity_mixed_read d18_51200_14 direct s9
+d18_51200_14_stability,1.6542558749206364,gravity_mixed_experiment stability d18_51200_14
+u12_12800_14,1556.041553332936,gravity_mixed_experiment direct u12_12800_14
+u12_12800_14_f10,52.29076929204166,gravity_mixed_read u12_12800_14 direct f10
+u12_12800_14_s9,44.355484624858946,gravity_mixed_read u12_12800_14 direct s9
+u12_12800_14_stability,3.63198904087767,gravity_mixed_experiment stability u12_12800_14
+u12_25600_14,2896.7908207918517,gravity_mixed_experiment direct u12_25600_14
+u12_25600_14_H,3196.6378207500093,gravity_mixed_experiment direct u12_25600_14_H
+u12_25600_14_H_f10,48.060710249934345,gravity_mixed_read u12_25600_14_H direct f10
+u12_25600_14_H_s9,39.93365762475878,gravity_mixed_read u12_25600_14_H direct s9
+u12_25600_14_H_stability,4.245658665895462,gravity_mixed_experiment stability u12_25600_14_H
+u12_25600_14_f10,49.59126970823854,gravity_mixed_read u12_25600_14 direct f10
+u12_25600_14_s9,41.44550920790061,gravity_mixed_read u12_25600_14 direct s9
+u12_25600_14_shortR,2902.129567834083,gravity_mixed u12_25600_14 short R
+u12_25600_14_shortS,2900.5236173747107,gravity_mixed u12_25600_14 short S
+u12_25600_14_short_f10,79.21492883376777,gravity_mixed_read u12_25600_14 short f10
+u12_25600_14_short_s9,68.40596662508324,gravity_mixed_read u12_25600_14 short s9
+u12_25600_14_stability,3.5850711669772863,gravity_mixed_experiment stability u12_25600_14
+u12_25600_18,3532.3542515411973,gravity_mixed_experiment direct u12_25600_18
+u12_25600_18_f10,40.314360917080194,gravity_mixed_read u12_25600_18 direct f10
+u12_25600_18_s9,33.89065995905548,gravity_mixed_read u12_25600_18 direct s9
+u12_25600_18_stability,4.226883667055517,gravity_mixed_experiment stability u12_25600_18
+u12_51200_14,4427.740563665982,gravity_mixed_experiment direct u12_51200_14
+u12_51200_14_f10,28.9977338751778,gravity_mixed_read u12_51200_14 direct f10
+u12_51200_14_s9,24.45870174979791,gravity_mixed_read u12_51200_14 direct s9
+u12_51200_14_stability,3.6501303343102336,gravity_mixed_experiment stability u12_51200_14
+x_4_60_f10,241.67068654112518,gravity_72_transfer 4 60 f10
+x_4_60_s9,207.9865003330633,gravity_72_transfer 4 60 s9
+x_4_72_f10,317.92116512497887,gravity_72_transfer 4 72 f10
+x_4_72_s9,272.33022766700014,gravity_72_transfer 4 72 s9
+x_4_high_e13,71.486776124686,gravity_72_transfer 4 high e13
+x_4_high_e9,27.744486500043422,gravity_72_transfer 4 high e9
+x_4_high_s9,186.9993657497689,gravity_72_transfer 4 high s9
+x_4_union_f10,722.5676666251384,gravity_72_transfer 4 union f10
+x_4_union_s12,919.9508194164373,gravity_72_transfer 4 union s12
+x_4_union_s9,611.9870408750139,gravity_72_transfer 4 union s9
+x_6_60_f10,109.11862533306703,gravity_72_transfer 6 60 f10
+x_6_60_s9,93.18421795824543,gravity_72_transfer 6 60 s9
+x_6_72_f10,151.82425783295184,gravity_72_transfer 6 72 f10
+x_6_72_s9,124.5068666250445,gravity_72_transfer 6 72 s9
+x_6_high_e13,49.72405254095793,gravity_72_transfer 6 high e13
+x_6_high_e9,17.641635875217617,gravity_72_transfer 6 high e9
+x_6_high_s9,79.15555266663432,gravity_72_transfer 6 high s9
+x_6_union_f10,382.2887552087195,gravity_72_transfer 6 union f10
+x_6_union_s12,510.3893873752095,gravity_72_transfer 6 union s12
+x_6_union_s9,317.73978825006634,gravity_72_transfer 6 union s9

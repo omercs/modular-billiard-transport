@@ -1,0 +1,98 @@
+{
+  "partial": false,
+  "archive": "5de7382804a1b7e60873bf32bfec0d33403b4cf81cc6f75d68a3de6a4cf30b3a",
+  "protocol": "230ad7a1a34b9df04913d9a4d13c3b9c8943b5c0f263d7744421db35521318a3",
+  "new_direct": [
+    "u12_51200_14",
+    "d18_51200_14",
+    "u12_25600_18",
+    "d18_25600_18",
+    "u12_25600_14_H",
+    "d18_25600_14_H",
+    "u12_25600_14",
+    "d18_25600_14",
+    "u12_12800_14",
+    "d18_12800_14"
+  ],
+  "ref": [
+    -1.7931994381067506e-09,
+    -1.6415924116777172e-09
+  ],
+  "local": -1.6498503152680498e-09,
+  "raw": {
+    "tests": 158,
+    "failures": 4
+  },
+  "cumulative": {
+    "tests": 358,
+    "failures": 54
+  },
+  "raw_by_test": {
+    "adjoint": {
+      "tests": 20,
+      "failures": 0
+    },
+    "cusp": {
+      "tests": 8,
+      "failures": 0
+    },
+    "fine": {
+      "tests": 32,
+      "failures": 0
+    },
+    "matched": {
+      "tests": 16,
+      "failures": 0
+    },
+    "quadrature": {
+      "tests": 10,
+      "failures": 0
+    },
+    "reference": {
+      "tests": 40,
+      "failures": 0
+    },
+    "space": {
+      "tests": 8,
+      "failures": 4
+    },
+    "tangent": {
+      "tests": 8,
+      "failures": 0
+    },
+    "time": {
+      "tests": 16,
+      "failures": 0
+    }
+  },
+  "native_closure": {
+    "tests": 8,
+    "failures": 0
+  },
+  "worst_closure": 1.2641917676861121e-14,
+  "attribution": {
+    "pass": 9
+  },
+  "transfer": {
+    "native": {
+      "tests": 120,
+      "failures": 6
+    },
+    "union": {
+      "tests": 56,
+      "failures": 0
+    },
+    "s12": {
+      "tests": 40,
+      "failures": 0
+    },
+    "layout": {
+      "tests": 48,
+      "failures": 4
+    }
+  },
+  "high_comparisons": 16,
+  "high_max_fraction": 5.883074268095724e-05,
+  "second_machine": "pending",
+  "certification": false
+}

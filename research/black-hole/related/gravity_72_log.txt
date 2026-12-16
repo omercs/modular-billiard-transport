@@ -1,0 +1,345 @@
+Prime 5 at 72 intervals | A narrow packet in the angular model
+16 December 2026, America/Los_Angeles. Started 15 December 23:56.
+See gravity_72_start.md for the replay procedure and the final section for the next tests.
+
+Summary
+
+The 72-interval degree gap fell below 2% and remained below it at
+51200 steps. The 60→72 change at degree six still exceeds 2%.
+The mixed term involving the wall slope passed all nine new tests.
+An additional sensitivity along the wall affects both degrees almost
+equally. Two prime-5 image contributions merit a follow-up. A separate
+computer replay and full numerical convergence remain open.
+
+Question and design
+
+How much of a small grid-dependent change in a signed Hecke charge is
+carried by the part of the initial wave that sets its slope at a wall?
+Does the original charge settle as the grid is refined? We measure
+these two properties separately.
+
+The observable is the signed difference P minus E of Im〈χ,T₅χ′〉 in the
+odd sector of a reduced angular model, at D=1, T=.08, L₀=1005.3596931789807.
+P uses three electric amplitudes. E puts their geometric mean on all
+walls. Both use the same narrow 40-mode launch and one-sided derivative.
+Q40 is the projected reading. The full reading adds the stored spatial
+residual contribution, averaged over the two placements of T₅. This is
+a dimensionless numerical comparison. No observational black-hole data
+or evolution across a singularity enters. For the underlying model and
+literature see https://arxiv.org/abs/2312.11622 and the project's
+black_hole_second_log.txt and gravity_reconcile_log.txt. All numbers
+here are computed in this project. The earlier spectral enclosures do
+not certify the time evolution or the integrated signals in this file.
+
+Registered in gravity_72_protocol.txt before propagation. The original
+replay package black-hole-prime5-convergence.zip was verified file by
+file and preserved. Its SHA-256 is
+5de7382804a1b7e60873bf32bfec0d33403b4cf81cc6f75d68a3de6a4cf30b3a.
+The new split accepts u12 and d18 in a private copy. The spatial and
+time kernels are unchanged. The 60-interval split fields match the
+hashes in the archived integration records. Archived direct readings
+match the original holdout hashes. The original 48 and 60 metrics and
+200 prior numerical tests, including 50 failures, are retained.
+
+Two polynomial degrees, six and four, give 72 normal intervals across
+the exterior from 12 and 18 elements. These are spatial samples, not
+additional standing waves. Hold the tangential mesh at 7 elements of
+degree 14 and use H=11 unless indicated. The fixed last normal element
+has degree 28. Integrate the sharp packet with the original fourth-order
+Runge–Kutta method. Change the steps, tangential degree and cusp ceiling
+one at a time. At the taller ceiling 11^(8/7) add one log-height element
+so that its pitch stays fixed. Check all ten stability estimates against
+sqrt(8) and the original eigensolver residual threshold. This checks
+the frozen operator only. Charge conservation alone does not check
+the accuracy of a small difference between two large charges.
+
+Q40 and full reference values are −1.7931994381067506e−9 and
+−1.6415924116777172e−9. Use 5% of the corresponding magnitude for
+agreement and 2% for changes. The full change limit is 3.28318e−11.
+Use the earlier 10240-step local baseline −1.6498503152680498e−9
+as a second comparison. All reported percent changes use the fixed
+magnitudes unless specifically labeled as relative attribution error.
+
+Independent local refinement
+
+gravity_72_local_protocol.txt records this additional experiment. Repeat
+the characteristic calculation on an isolated wall at 10240 steps and
+extend it to 20480 with both exterior positions. Keep the angle rules
+80/4 and 112/1. The independent fold uses all six images with 32 radial
+rows and order 8192. The old 10240 fields matched both archived files
+byte for byte. Each line below uses units of 10⁻⁹.
+
+  Exterior       Steps         Projected             Full
+  Original       10240       −1.7933660021       −1.6498503153
+  Deeper         10240       −1.7933637364       −1.6498488792
+  Original       20480       −1.7933833688       −1.6498684866
+  Deeper         20480       −1.7933975147       −1.6498834207
+
+All 32 local comparisons passed. The full time changes are 0.001107%
+and 0.002104%. The 20480 exterior change is 0.000910%. The direction
+of the boundary shift reverses between resolutions, so the smaller
+difference at 10240 is a poor error estimate. The largest separate
+fold change is 1.46e−14 rounded up. This local refinement never
+changes the reference used to judge the whole-domain result.
+
+The Mac matrix library reported divide-by-zero, overflow and invalid
+operation flags during the diagnostic product and angular integration.
+All saved fields are finite. Recomputing the diagnostic product with
+explicit sums differed by at most 1.68e−16. Recomputing the paired
+integrals and observable with explicit tensor contractions and a
+different summation order moved a reported charge by at most 2.85e−17.
+See local_log/, local_reduction.csv and local_tests.csv. These checks
+reuse the evolved data and test the reductions. They are not another
+time integrator or a bound on floating-point error.
+
+Whole-domain and transfer methods
+
+At 25600 steps, S has the original initial wall slope tapered from
+.003 to .010. R is the exact discrete remainder. Propagate each
+independently and retain SS, SR, RS, RR. The first letter is the
+field and the second its velocity. Recombine both placements and
+test against the direct run within 1e−13. Test whether the signed
+change in RS matches the change in the full or projected reading to
+5% of the absolute change. Suppress ratios as evidence if the direct
+change is no larger than 2e−12 or ten times its rule spread. Keep
+the two smaller primes descriptive. A resolved change concerns grid
+sensitivity. Its cause cannot be read as a fraction of wave energy.
+
+C means 60 intervals and F means 72. The transfer labels give the
+grid for R followed by the grid for S. CF refines S alone and FC
+refines R alone. Add each component's own 40 coefficients and evaluate
+both residuals directly on common points. Check all combinations on
+each native layout and their union. The flat-strip union has 400
+positive intervals for degree six and 600 for degree four, from
+20 times the sum of the two exterior cell counts minus their greatest
+common divisor. Both source and mapped cuts use this union. s9 uses
+Gauss integration in s then log radius, f10 uses Fejér nodes in
+asinh(s) and radius. s12 raises the Gauss order. For s12 comparisons
+use the matching original s9 direct control. In transfer_tests.csv
+the group called native tests both single layouts, union tests s9
+and f10 on the combined cuts, s12 tests increased order, and layout
+compares pairs of layouts on the same rule. Only native closure uses
+an absolute tolerance. This is an empirical transfer experiment.
+
+Independent check of the compressed region
+
+Use R₀ for the radius at which the pulse strip first compresses,
+distinct from the remainder R. At radius r the wedge ends at
+b(r)=1/sqrt(4r²−1). With a=18/(√3 L₀) and width W=9a,
+b(R₀)=a+W+.030 gives R₀=3.78219181148. Integrate only source
+radii R₀ to 11 with measure ds d(log r) and s=x/y. Each of the six
+branches has source area asin(.5/R₀)−asin(.5/11)=0.08711639.
+The full area per branch is π/6−asin(.5/11). Check these areas,
+the sign folds and positive node counts. Individual transfer records
+save both placements and all six branch contributions before subtraction.
+
+s9 on the restricted strip uses s as the outer coordinate with a
+clipped radial range. The alternative e9 and e13 rules integrate in
+log radius first. At each height they use the exact compressed source
+knots of both grids, the moving end panel, image cuts and height
+seams. In this strip y>3.7, so 5z lies beyond the ceiling. The five
+other images reduce first to (z+k)/5 for k=0,1,2,−2,−1. Inversion
+alone sends the signed slope to its negative. The image cuts solve
+x+k=t sqrt(r²−x²) for signed t. A further translation after inversion
+can occur away from the narrow strip and its seam is also subdivided.
+This is a check on the high-source contribution only. It does not
+prove uniform accuracy for transformed high targets on the full grid.
+
+Results at 25600 steps
+
+The maximum frozen stability estimate hω is 1.522867 against sqrt(8)
+and the maximum residual in that estimate is 9.851e−6. The 72 packet
+has 40 launch modes in every case. Increasing the mesh changes the
+numerical representation of the same prepared wave.
+
+  Intervals   Degree 6 s9    Degree 4 s9    Gap s9      Gap f10    Gap Q40
+       48     −1.50925       −1.75099       14.7264%    14.7292%   12.3482%
+       60     −1.58606       −1.64702        3.7139%     3.7182%    2.6032%
+       72     −1.62864       −1.65377        1.5313%     1.5300%    0.9084%
+
+The first two readings are signed billionths. The gaps are absolute
+differences divided by the fixed magnitude. Changing the grid at
+fixed degree gives a different answer to the convergence question.
+The full 60→72 shift is 2.594% on s9 and 2.601% on f10 for degree
+six, both outside 2%. The corresponding degree-four shifts are 0.411%
+and 0.412%. The degree-six projected shift also fails at 2.391%.
+It occurs twice in the scoring table because it enters both readings.
+Treat counts of checks as bookkeeping, never as independent samples.
+
+All nine resolved wall-slope comparisons passed. Signed differences
+in trillionths are given below. The final column is the sum of the
+absolute changes in SS, SR and RR. See shifts.csv for both placements.
+
+  Change               Reading    Direct       RS          Other
+  Degree 4 minus 6     Q40       −16.28866    −16.31965     .03498
+                       s9        −25.13820    −25.09967     .08657
+                       f10       −25.11593    −25.04928     .13433
+  60→72, degree 6      Q40       −42.87895    −42.86905     .05104
+                       s9        −42.58070    −42.48348     .08511
+                       f10       −42.69069    −42.73249     .11264
+  60→72, degree 4      Q40       −12.48771    −12.48599     .02799
+                       s9         −6.75198     −6.63082     .11011
+                       f10        −6.76937     −6.69826     .07064
+
+The worst relative miss is 1.795% of the direct change. All eight
+recompositions at 60 and 72 pass, with maximum absolute discrepancy
+1.265e−14 rounded up over every recorded component. The common sign
+and small sum in the last column support the mixed-term explanation
+for this setup. Only the short taper was used at 72.
+
+Slope-only transfer and shared errors
+
+All 56 primary merged tests pass. For the two original rules the
+largest full CF minus independent fine difference is 2.204e−14
+rounded up, or 0.00135% of the reference. All 40 higher-order
+tests also pass. The s12 CF result differs from the independent s9
+control by as much as 2.094e−12, about 0.128% of the reference.
+Specifying the integration rule matters even when the tests pass.
+
+The two single layouts fail 6 of 120 tests. Comparisons between
+layouts fail 4 of 48. All ten are degree six. Four failures compare
+rules, two compare the single-layout CF and FF with the native fine
+control, and four compare layouts. The largest change of rule is
+4.1555% of the reference. On 60 nodes the s9 readings of both CF
+and FF miss the independent 72 control by about −56 trillionths.
+The error of their difference can be small because both use the
+same integration points.
+
+The following extra analysis was made after the first transfers.
+At identical nodes compare CF−FF, FC−CC and the interaction
+FF−CF−FC+CC. This removes the common numerical offset from the
+comparison when it is additive. It cannot independently establish
+that the offset is small. Across all 14 combinations of degree,
+layout and order the largest full |CF−FF| is 1.026e−14 rounded up.
+The maximum absolute interaction is 1.12e−16 rounded up. It may
+include numerical noise. On merged nodes the CF miss relative to
+|FF−CC| stays below 0.024% for degree six and 0.126% for degree four.
+
+Crucially, on the single 72 layout for degree four the full signed
+FF−CC is +12.058 trillionths on s9 and −13.002 on f10. The merged
+s9, f10 and s12 contrasts are −6.740, −6.743 and −6.738 trillionths.
+A 2% threshold on the whole signal allows a sign reversal of a much
+smaller difference. Future work should require sign and relative
+stability on the difference of interest as well. Keep today's scores.
+See common_points.csv and shared.png.
+
+For the compressed region the largest discrepancy of a single
+placement between restricted s9 and e13 was 0.00589% of the full
+reference, rounded up. Between e9 and e13 it was 0.00177%. The
+check covers both degrees and all four combinations on each rule.
+The larger discrepancy is comparable to or greater than some of
+the smallest transfer errors. No rigorous error bar follows.
+
+Cusp ceiling and tangential resolution
+
+At fixed log-height pitch the largest full change from extending
+the cusp was 0.00308% rounded up. Raising the tangential degree
+from 14 to 18 had a much larger effect. All 46 additional integration
+checks passed. These additional rules were chosen after inspecting
+the original s9 and f10 values. The full shift has the same sign
+on all five rules and both normal degrees. Units below are 10⁻¹².
+
+  Normal degree      s9        f10       s12       s16       f16
+         6         −23.444   −18.147   −18.698   −21.149   −21.197
+         4         −23.482   −18.172   −18.736   −21.124   −21.172
+
+The two order-16 rules imply 1.287% to 1.292% of the reference.
+The projected changes are at most 0.0162 trillionths. Nearly all
+the change enters through the spatial residual contribution. Both
+normal degrees move together. Comparing them can thus hide sensitivity
+along the wall. The order sequence is nonmonotone and the two families
+share source panels. The paired order-16 results are a check on this
+trend, not an accuracy guarantee.
+
+Exploratory branch check after inspecting the tangential comparison
+
+Re-evaluated the order-16 integrals with separate sums on each of the
+six determinant-five branches. Checked all 48 source areas and the
+sum of both placements for P and E against their previous integrals.
+The only change here is which contributions are added together first.
+See branch_changes.csv, branches/ and tangential.png.
+
+At normal degree six on s16 the two largest contributions to the
+tangential change of the residual are as follows, in trillionths.
+
+  Image before folding      First placement    Second placement    Mean
+       (z+4)/5                 −55.017             +31.089        −11.964
+       5z                      +34.445             −55.334        −10.445
+
+Together their mean contribution ranges from −22.53 to −22.41 across
+both normal degrees and rules. Other images partly offset it. The
+ratio (|mean₄|+|mean₅|)/sum_j |mean_j| ranges from 73.438% to 73.552%.
+These are changes in an integration decomposition. Individual terms
+flip signs between placements and depend on the chosen branch labeling.
+No individual image is a separately conserved observable or a physical
+particle path. Test the pair again at a new tangential resolution
+before treating the localization as robust.
+
+
+Time refinement and an additional prediction
+
+The near agreement at 12800 steps was fragile. Signed degree-four
+minus degree-six differences on the same 72-interval meshes follow,
+in units of 10⁻¹². Extra is full s9 minus Q40.
+
+  Steps          Q40          Extra        Full s9       Gap s9    Gap f10
+  12800         +5.2564      −8.4568       −3.2004        0.1950%   0.1938%
+  25600        −16.2887      −8.8495      −25.1382        1.5313%   1.5300%
+  51200        −17.6727      −8.8778      −26.5505        1.6174%   1.6160%
+
+At 12800 steps the contributions partly cancel. At both finer steps
+they reinforce one another. The 51200 full readings for degree six
+and degree four are −1.6274809181 and −1.6540313744 billionths on
+s9, and −1.6297943327 and −1.6563222865 on f10. The final time
+changes on s9 are 0.07039% and 0.01564%. This is why an early match
+between two grids cannot by itself establish convergence.
+
+Before the last two results, gravity_72_location_protocol.txt fixed
+a directional test of the projected difference using two prior smooth
+windows. Both put the largest signed contribution at the wall in the
+velocity part, −17.703 trillionths to the displayed precision versus
+−17.673 total. The changes with time refinement within degree six
+and degree four are +1.130 and −0.254 trillionths. Both are below
+the 2-trillionth resolution floor. These four window readings remain
+unresolved. See location.csv and interactions.csv. This observation
+concerns the projected part only. The S and R split was measured
+at 25600 steps, without separate split propagations at 51200.
+
+Final assessment and replay
+
+154 of the 158 new raw comparisons passed. Four degree-six space
+checks failed, including both quadratures of one projected quantity.
+The cumulative raw record contains 54 failures in 358 comparisons.
+The 10 direct and 4 split evolutions completed locally. The largest
+direct total-charge error was 8.95e−13 rounded up. All branch probes,
+area and recombination checks passed. The transfer failures are a
+separate set and are independent of the raw counts in the bookkeeping.
+
+Main propagation ran from 23:56:52 to 01:10:44 PST. The final two
+native integrations finished by 01:11:24. Direct jobs took 1475 to
+4428 seconds each. The four split jobs took 2750 to 2902 seconds.
+Native integrations took 24 to 161 seconds and transfer or strip
+integrations 17 to 920 seconds. Jobs ran concurrently. These ranges
+are measurements on one computer under changing load. There is no
+speed comparison. See timings.csv, angle_log/, local_log/, branches/
+and the environment record. Each original job has an output digest.
+
+The leading numerical limitation remains spatial refinement. A second
+physical machine has not been used. Reproduction of recorded outputs
+is different from independently evolving all fields. This evidence
+does not license extrapolation, a third-order drift coefficient or
+an inference about measured gravity. The auxiliary 20,480-step,
+tangential integration, branch and common-point diagnostics were
+separate follow-ups. Their results have not been substituted into
+the original scores.
+
+Next, compare 72 and 84 normal intervals at fixed 51200 steps and
+tangential degree 14. Check 102400 steps at 84 and compare the new
+signed differences using both native and merged integration grids.
+Repeat the tangential check at degree 22, holding 72 intervals and
+25600 steps fixed, and check whether the combined contribution of
+the last two images survives. Require controls for pure fields,
+agreement of both placements in the sum, and resolution of the signed
+difference before interpreting ratios. Keep the original 5% and 2%
+criteria. Carry out the external replay separately. Further depths
+and any cubic inference should wait for these stability checks.

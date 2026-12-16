@@ -1,0 +1,286 @@
+VIRTUAL ASTRONAUT   •   Flight through a planar horizon
+16 December 2026, Pacific time   |   Numerical experiment, first edition
+
+Open results_astronaut/flight.html and press Play. Pause at Light crosses,
+then at Observer crosses. The selector compares the two geometries at the
+same observer depth. See flight.png for the static comparison. The initial
+view shows the end so that the four main measurements are visible at once.
+
+What was simulated
+
+A massive test observer emits a radial flash and falls with six initially
+comoving massive neighbors. All eight trajectories pass the future horizon.
+The dots are point particles without binding forces. The photon is a
+geometric-optics ray. We study the free fall of probes in an already specified
+geometry. We do not evolve a collapsing star, a human body or an accretion disk.
+No material strengths, charges, collisions, backreaction, evaporation or
+passage through the singularity are included.
+
+We chose the positive squared vector mass example P from the transfer study,
+a stationary planar asymptotically anti-de Sitter black brane in four spacetime
+dimensions. We use the three-vector theory in [1], with our own source data
+and mass choice. Its radial interior evolves even though the exterior is static.
+This is an idealized mathematical example. It has no fitted astronomical mass,
+spin, radius in meters, clock in seconds or accuracy percentage for nature.
+
+The pre-run choices are in astronaut_protocol.txt. Set c and AdS radius to 1.
+Proper times are in AdS light crossing units. A tidal coefficient is relative
+acceleration per unit physical separation, in inverse squared time units.
+The area label z=1/sqrt(Bx By) increases inward. The horizon has z=1.
+At z=2 the transverse area per coordinate patch is a quarter of its horizon
+value. This condition sets a finite comparison surface. The plot ends there.
+We followed the clocks separately to a much later stage as an exploratory
+calculation. All precision checks below are numerical, without rigorous bounds.
+
+1. What the crew would measure
+
+At z=.80 a local static observer sees the astronaut start radially inward
+at 0.60 c. The central massive path and the flash start at the same event.
+Six neighbors begin one ten-thousandth of an AdS radius on either side of the
+center along three local axes. Their initial velocities were obtained by
+parallel transport, giving zero initial relative velocity to first order.
+
+                 Proper      Flash      Radial   X        Y       Volume
+Area z           time        frequency  length   length   length  remaining
+0.80             0           100.00%    100.0%   100.0%   100.0%  100.0%
+1.00 horizon     0.331253     80.00%     93.7%    94.1%    94.8%   83.6%
+1.25             0.523745     73.68%     84.0%    85.3%    87.1%   62.4%
+1.50             0.636882     71.44%     75.9%    78.4%    81.0%   48.2%
+2.00 cutoff      0.767972     70.70%     63.2%    68.9%    72.6%   31.6%
+
+Each row compares two visits to a specified z. The photon gets there first
+in our regular time coordinates. The emitter cannot catch its own flash.
+Frequency is the ratio measured by a sequence of different falling receivers
+with the same conserved energy as the emitter. This includes relative motion.
+We normalize the emitted frequency to 1. The photon has zero proper time.
+Its affine parameter reaches .167444 at the horizon and .487165 at z=2.
+A change in normalization rescales the affine parameter. The astronaut spends
+.436719 of proper time between the horizon and the comparison surface.
+
+At the horizon the tidal coefficients (radial, X, Y) are approximately
+(-1.28048, -1.12279, -.97690). They remain finite there. At z=2 they are
+(-6.27292, -1.22812, -.81961). A negative value means instant compression
+for positive displacement. Volume is the product of three local separation
+ratios from geodesic deviation [2]. The original volume has decreased by
+68.35%. A finite stretch of the flight contributes to these lengths, even
+where one instantaneous acceleration becomes weaker.
+
+For a vacuum planar AdS black brane at the same launch speed and z, the
+horizon time is .285717. At z=2 the clock reads .648283 and the tides are
+(+7,-5,-5). The radial length is 100.83%, each transverse length 69.94%,
+and 49.33% of the initial volume remains. The difference in the sign of the
+radial tide survives the checks below. It compares two global geometries
+with the same horizon and local launch convention. It does not isolate
+one vector field or one prime as the cause.
+
+Speed check in P (same launch position, central local speed varied)
+
+Speed/c       Time at horizon    Time at z=2    Volume at z=2
+ .30             .480278            .974976          13.84%
+ .60             .331253            .767972          31.65%
+ .85             .190035            .502028          60.85%
+
+The radial tide at fixed z is independent of radial boost, while the
+transverse tides generally depend on it. The faster transit leaves less
+time for deformation in these cases. For the two alternative speeds the
+lengths come from the linear tidal calculation. The reference photon is
+always the .60 emitter's photon. The extra rows in landmarks.csv change
+the receivers' energy and should not be renormalized at every depth.
+
+2. What the photon reveals
+
+At the horizon the ratio is exactly (1+beta)/2 for the indicated radial
+launch and matching receivers. Thus the 80% reading by itself cannot
+distinguish the two geometries. Deeper inside the two profiles separate.
+In P the ratio first falls, reaches .70618270 near z=1.867101 and rises
+to .70696263 at z=2. That rebound is only .078 percentage points. In
+vacuum the ratio falls to .62226344 at z=2. The axis scales in the chart
+are chosen for the full flight, so the upturn is quite small there.
+
+We discovered the turning point while inspecting the frequency profile.
+It is a geometric diagnostic. The energy of the radial ray is conserved,
+and the measured frequency has an extremum where F'(r)=0. In the original
+interior metric this is a turning point of the scale for the former time
+direction. Solving directly for db_t/du=0 gave z=1.867100972462 and a ratio
+of .706182695911. The regular metric fit gave z=1.867100972478. This is
+a local statement in the selected trajectory and observer family.
+
+3. Does a prime signature steer the flight?
+
+The prime-indexed Hecke operators act on a quantum wave over possible
+shapes of space in the billiard reduction. The falling astronaut and
+photon move in ordinary spacetime. They have conserved Killing energies
+and momenta. The geodesic equations contain no T2, T3 or T5 eigenvalue.
+
+We checked the connection in two ways.
+
+A. Reintegrate the same classical interior to the previous P launch at
+L=1005.3596931789807, where L is the radial variable in the space of
+logarithmic scale factors. Apply the coordinate shifts c from the original
+boundary matching. The three electric wall amplitudes
+f_i=sqrt(3) |P_i| c_i/(c_t c_x c_y) are (1.37968373, .77713864, .65612599).
+These reproduce groups.B.wall.f of results_gravity_transfer/P/predictions.json.
+The refined background changes them by at most 1.31e-11. Those three field
+components correspond to directions t,x,y. They are not the primes 2,3,5.
+
+B. Cross the three classical launch speeds with the archived P, D=1 waves
+B_in, B_in_rev, real and state8. We imported the existing wave calculations,
+checked the initial expectations against the frozen packet data, and did
+not rerun the quantum evolution. See hecke_archive.csv and independence.csv.
+The latter is a Cartesian product to demonstrate which inputs can change
+which outputs. It is not a sample of 36 independent observations.
+
+Here are two conjugate preparations from that archive. Each of the two
+drifts is the soft-wall change minus the sharp-wall change over .25 in
+log L. The last two columns reproduce the earlier numerical allowances.
+
+p   Common initial    B_in drift    Reversed drift    Allowances (in, reverse)
+2   -.0020267351      -2.50e-6       +9.42e-7         1.34e-5   1.36e-5
+3   -.0279674212      -4.04e-5       +5.74e-5         1.45e-5   1.48e-5
+5   -.1844686967      -2.68e-4       -6.13e-6         1.69e-5   1.72e-5
+
+Prime 3 changes sign by more than those numerical allowances. Both prime-2
+readings and the reversed prime-5 reading lie inside their allowances around
+zero. These are numerical diagnostics. The previous narrow prime-5 study
+at .08 has separate open convergence questions. The trajectories are the
+same for each quantum preparation at fixed geometry and speed by construction.
+Likewise one can change the astronaut's clock without changing the wave input.
+This gives no evidence for a prime-dependent force. To make a prediction
+of that kind we would need a specified interaction or backreaction law.
+
+4. Exploratory extension of the clock
+
+The saved wave run uses L -> L exp(.25). On the selected classical path
+we can locate those same two values of L. This is a comparison of slices
+using the classical metric, without identifying the quantum superposition
+with this single spacetime. The central proper time from launch to the
+first slice is about .93400554. The interval from z=2 to that slice is
+about .16603319. For reference, z at the first slice has log10 z ≈ 334.25.
+
+The formal proper duration between the two slices is extraordinarily small.
+We obtain log10(delta s) ≈ -765.687, or about 2.06 × 10^(-766) AdS time
+units. This is a model extrapolation in an extreme regime. It is useful
+for showing how different the clocks are. It is not a physical prediction
+about a working detector, a statement that the full gravity model applies
+at those scales, or a measurement of time to or beyond the singularity.
+The six finite neighbors are followed only through the z=2 comparison.
+
+Adjacent cumulative times round to the same number in interior.csv.
+Subtracting them gives a spurious zero. Use log10_step_proper for each
+separate interval. Starting at z=2 the rows mark L=10, L=32, Hecke launch
+and Hecke end. The time integral is positive. We sum in logarithms by
+Gauss quadrature within the accepted integration steps. A constrained
+interior solve with 12 nodes gave -765.68670665, a refined background
+with 18 nodes gave -765.68670688, and a full unconstrained solve with
+a separate rescaled RK45 clock gave -765.68670621. Agreement concerns
+the computation within these equations. All share the classical model.
+Other late terms can underflow in the original field solver, and the
+clock scaling alone does not validate that solver in this limit.
+
+
+5. Derivation and numerical checks
+
+The horizon inputs, source and coordinate shift are frozen in positive.json.
+We import the original classical equations from black_hole_interior.py and
+set its mass-squared parameter to +5/16 for this run. Horizon data in order
+(Pt, Ax, Ay) are (-.94926805053342, 2.09040011992381, 2.50065869695763).
+See gravity_transfer_log.txt and gravity_positive.py in the original project
+for the prior boundary fit. The new flight needs only those frozen inputs.
+
+Write a=exp(-b_t), X=exp(-b_x), Y=exp(-b_y), N=aXY. The harmonic metric
+with sigma=-1 outside and +1 inside is
+  ds² = -sigma N² du² + sigma a² dt² + X² dx² + Y² dy².
+Set dr/du=K=sigma a N, r=0 on the horizon, F=-sigma a² and
+dv=dt-dr/F. Then
+  ds² = -F dv² - 2 dv dr + X² dx² + Y² dy².
+Our r increases inward. At r=0 the coefficients (F,X,Y)=(0,1,1).
+Primes denote r derivatives, w_i=db_i/du. Then F'=2 w_t/(XY)
+and B_i'=-B_i w_i/K for B=X,Y. At r=0 use F'=-2 and B_i'=-q_i/2
+from the horizon series in the code. We integrate cubic interpolants of
+these slopes anchored at the horizon. A tiny neighborhood |r|<1e-4 uses
+the analytic center knot and nearby slopes on both sides. Direct values
+at retained knots and recovery of the analytic vacuum check this choice.
+
+For the central geodesic the normalization and Killing symmetry [3] give
+  E = sqrt(F_launch)/sqrt(1-beta²), U=dr/ds=sqrt(E²-F), dv/ds=1/(E+U).
+Here s is proper time. E=.969263689. For the ingoing null ray, v=0,
+dr/dlambda=k=E+U_launch=1.550821902. Its measured frequency -g(k,u_obs)
+is k/(E+U) for matching receivers. Inside the metric dr/ds never vanishes.
+The chart uses T=v+r-r_launch to synchronize the tracks. Its gradient
+has norm squared F-2<0 on the plotted region. Thus the slider advances
+along both paths. The photon marker freezes at the earlier chart cutoff.
+The chart interpolates stored numerical data, without an external service.
+
+The parallel radial unit vector has components (-1/(E+U), E, 0, 0).
+The other two vectors are the normalized X and Y coordinate directions.
+In this frame, with J(0)=1 and dJ/ds(0)=0, integrate d²J_i/ds²=T_i J_i,
+  T_rad = -F''/2,   T_B = (U² B'' - F' B'/2)/B.
+These also follow by differentiating the Killing separations (U,X,Y).
+The two optical transverse coefficients with the chosen affine normalization
+are k² B''/B. They are recorded separately as null_Tx and null_Ty.
+For each Killing solution H the second construction is
+  J(s)=H(s)/H(0)-H'(0)_proper H(s) integral_0^s dt/H(t)².
+Gauss quadrature of this expression avoids second metric derivatives.
+
+The direct seven-body check solves seven uncoupled geodesics with RK45 in
+individual proper time. Each neighbor starts from the exponential map of
+a local unit axis times ±delta. Initial velocity comes from parallel transport
+along the short spacelike geodesic. For opposite endpoints at equal elapsed
+proper time we project their coordinate difference divided by 2 delta onto
+the parallel frame of the center. Components are -U delta_v+delta_r/(E+U),
+X delta_x and Y delta_y. This symmetric local approximation has a leading
+O(delta²) finite-size error. It describes infinitesimal deformation, without
+asserting exact simultaneity or exact length of a macroscopic body.
+
+Analytic vacuum formulas in the same horizon gauge are
+  r=(2/3)(1-1/z), X=Y=1/z, F=(4/9)(1/z²-z),
+  T_rad=z³-1, T_X=T_Y=-1-z³/2.
+We also solved the vector-free equations numerically. Main and refined
+backgrounds use start u=-9,-10 and arc steps .004,.002. The two central
+DOP853 solutions use r steps at most .002,.001. The comparison uses 241
+matched z samples. The group check uses 901 samples, including the horizon.
+
+  Largest proper-time change with refinement                9.9e-13
+  Largest massive tidal change with refinement              1.39e-7
+  Largest massive tidal error against vacuum                6.2e-8
+  Largest direct group mass-shell error                     1.14e-13
+  Largest Killing-invariant drift for the group             3.64e-13
+  Largest direct vs first-integral center coordinate error  2.1e-14
+  Largest normalized length difference at delta=1e-4       1.63e-9
+  Largest normalized length difference at delta=5e-5        4.08e-10
+  Largest Jacobi vs Killing length difference at landmarks  4.91e-12
+  Null norm error on the radial solution                   0 in arithmetic
+
+The null ray follows a coordinate line by construction. Its exact norm
+check is relatively weak. The direct harmonic clock, vacuum check and the
+independent turning-point comparison carry more information.
+
+For the interior extension, ds/du=a²XY/sqrt(E²+a²). Convert each archived
+arc variable to u by dividing by the Euclidean norm of db/du. A positive
+near-horizon starting correction exp(2u0)/(2E) is included for proper time.
+The deep run uses the original constraint recovery beyond L=10, plus the
+full direct comparison described above. The latter starts at the horizon
+series and is independent of the recovery step. It shares the field equations.
+
+6. Files and references
+
+See astronaut_start.md for the replay and astronaut_plan.txt for next work.
+results_astronaut/flight.csv, photon.csv, cloud.csv, crossings.csv and
+lengths.csv give the individual paths and checks. crossings.csv brackets
+the seven timelike crossings at output resolution. landmarks.csv includes
+the speed and vacuum tests. comparison.csv drives the static figure.
+checks.json, interior.csv and interior_checks.json give diagnostics.
+The two Hecke tables are described in section 3. The package preserves
+the previous measurements and frozen wave inputs for inspection.
+
+[1] M. De Clerck, S. A. Hartnoll and J. E. Santos, Mixmaster chaos in an
+AdS black hole interior, JHEP 07 (2024) 202. See sections 2 and 5 and the
+radial equations in the appendix. https://arxiv.org/html/2312.11622v4
+https://doi.org/10.1007/JHEP07(2024)202
+[2] A. Guth, Geodesic Deviation, MIT 8.962, lecture 14 (2018).
+https://web.mit.edu/8.962/www/lecnotes/sl14-post-4up-s18.pdf
+[3] D. Tong, General Relativity, section 1, geodesic motion and symmetries.
+https://www.damtp.cam.ac.uk/user/tong/gr/grhtml/S1.html
+The model setup and standard geodesic tools come from these references.
+The flight, clock comparisons and error diagnostics are local work.
+

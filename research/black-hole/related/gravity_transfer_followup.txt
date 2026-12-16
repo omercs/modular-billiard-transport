@@ -1,0 +1,51 @@
+11 December 2026 | Follow-up chosen after examining the primary sweep
+On P the zero-kick T3 drift crosses between D=4 and 8 and still
+deviates from C/D at D=64. The early scaled residual is consistent
+with a large order-1/D² correction. Test the following extrapolation
+on previously unused depths. Fix C from the prior boundary prediction
+and B = (D ΔQ − C) D at D=1 using the fine 2800 q64 run alone.
+In millionths C≈−3.45947 and B≈15.9179. Thus the estimated zero is near
+D=4.60. Predict positive at 4.4, negative at 4.8 and negative at
+256 and 512. Compare raw and corrected forecasts for all four, and
+compare the 64–512 exponent to the 16–128 result. Use the same initial
+state, time, main grid and a 5600-step check. Preserve every original
+failure. Neither the functional form of the correction nor its coefficient
+is derived here. These checks use the previously observed case.
+
+Additional exploratory control prompted by the no-kick positive-mass result.
+Keep the product of the three positive field magnitudes fixed, replacing
+each by their geometric mean. This holds mean(ℓ) and the predicted C
+fixed. Test whether the early prime-3 sign change survives and compare
+D(D ΔQ−C). Also cycle the original field labels at D=1 as a symmetry
+check. No exterior solution is claimed for these artificial controls.
+
+Further test fixed after comparing P and matched, before intermediate
+or inverted field profiles. For log fields u_i, hold their mean u fixed
+and use u+s(u_i−u) at s=1/2, −1/2, −1. The original P is s=1 and
+matched is s=0. Symmetry kills the linear contrast around s=0 if the
+response is differentiable. A quadratic term must be proportional to
+variance. Test a stronger finite-s claim on the no-kick prime 3 channel.
+Predict D² (ΔQ_s−ΔQ_0) = s² K where K is the D=1 P minus matched
+difference, 15.5457 millionths, with no further fitting. Compare D=1,4,16
+and repeat D=1,4 with doubled steps. Report every relative error against
+the prediction. Count within 5% as a pass. These artificial profiles
+have no separately constructed exteriors. An agreement cannot establish
+a physical law of vector mass dependence.
+
+Further holdout after the s test. The preceding changes all stayed on
+one line through log-field space. Test two directions at the same mean
+and variance. Rotate the centered log-field vector by 90 degrees about
+(1,1,1) or replace it by a multiple of (1,1,−2) of the original length.
+At D=1,4,16 predict D² times the difference from matched for p=2,3,5
+using only the original positive solution at D=1 to set the three K.
+Values in millionths are 3.95937618, 15.54572850 and 2.23641427.
+Count every point, including small signals, with the same 5% tolerance.
+Repeat D=1 and 4 with 5600 steps and no coefficient changes. These
+profiles are operator tests, with no claim of a gravity boundary solution.
+
+Both changed-direction p=2 cases at D=16 missed the 5% tolerance. Retain
+those outcomes. For both directions repeat D=16 with 5600 steps. Compare
+against matched at the same order and time resolution. Reintegrate both
+directions and the matched reference at q=104 for 2800 and 5600. Determine
+whether the differences are robust to time and quadrature. Do not replace
+the predeclared scores.

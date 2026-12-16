@@ -1,0 +1,283 @@
+How far does the Hecke drift law transfer?
+11 December 2026, Pacific time | Numerical research record
+
+Summary
+
+The original and reversed moving packets retained a near-inverse-depth
+drift in the new positive-mass AdS example and in the diagonal Bianchi
+IX wall comparison. A packet with no phase gradient exposed a delayed
+reversal of the prime-3 signal. A two-term forecast predicted that
+reversal at D ≈ 4.60. Fresh launches on either side gave opposite signs.
+
+The most useful qualification concerns the physics. The mass parameter
+drops out of the reduced electric equation. The new background affects
+the late wave through its electric momenta. Also, on our finite angular
+domain the leading curvature exponential can be rewritten exactly as
+an equal-field electric wall. This is a test of the wall calculation
+and its corrections. It cannot establish a universal black-hole law.
+
+Read results_gravity_transfer/transfer.png and contrast.png first.
+measurements.csv contains the main signed readings, fits.csv the fitted
+powers and forecast errors, and resolution.csv the numerical diagnostics.
+The follow-up scores are in reversal.csv, contrast.csv, orientation.csv
+and p2_refinement.csv. The replay archive includes these files.
+
+1. Design and status
+
+The original negative-mass runs and a pilot classical positive solution
+were known. gravity_transfer_protocol.txt was saved before the new wave
+runs. The coefficients in each predictions.json were computed before
+the sweep. Their SHA-256 values are in diagnostics.json. The subsequent
+reversal and field-profile checks are exploratory and are listed in order
+in gravity_transfer_followup.txt. This is a local chronology.
+
+The common wave equation, in the earlier flat minisuperspace ordering, is
+
+   χ'' + [−Δ_H − 1/4 + W(τ)]χ = 0,   L = exp(τ),   L_launch = D L_ref.
+
+Use L_ref=1005.3596931789807 and elapsed internal time 1/4. The same
+original B_in packet, its conjugate spatial kick and the real no-kick
+packet, each projected to the same 40 ideal modes, are transplanted to
+each model and depth. The pure eighth standing wave is a control. Initial
+data are c_j/√r_j and i√r_j c_j, with sum |c_j|²=1. Both time-frequency
+branches evolve. The launch does not follow a new naturally selected
+crossing on either background. These are controlled independent restarts.
+
+Measure signed Im ⟨J*χ,T_p J*χ'⟩ using the original alternating extension J
+and old Hecke operators. Subtract the numerical change in the matched
+hard-wall control. The first 40 modes use the archived coefficients and
+the orthogonal residual uses the p+1 direct pullbacks on the mesh, averaged
+over the two adjoint pairings. See gravity_family_log.txt and [1,5].
+No continuum error enclosure is asserted for any new wave measurement.
+
+2. Positive mass, denoted P
+
+Reintegrated the full homogeneous, planar Einstein–Proca equations from
+[1] with all three m²=+5/16 in AdS units. In standard quantization
+m²=(Δ−1)(Δ−2) gives Δ=9/4. This clears the specific spin-1 dimension
+bound Δ≥2 that the previous Δ=7/4 did not satisfy. This does not establish
+a unitary dual or stability. The negative-mass argument excluding a second
+horizon does not apply. We follow a contracting numerical solution only
+over its computed interval.
+
+In the radial coordinate z the two linear powers of a vector are −1/4
+and 5/4 [2]. For a field A take z^(1/4) (5 A/4 − dA/d log z)/(3/2)
+to remove the pure response. Also check the raw z^(1/4) A and increase
+the boundary depth because nonlinear and logarithmic corrections can
+remain. Normalize the source by (2π c_t)^(3/4)/c_i. Match B's numerical
+source triplet in units T^(3/4), rather than its former T^(5/4) units.
+This matches dimensionless numbers, not equal dimensionful couplings
+in the two theories.
+
+   Target                 2.88867000    7.75111498   10.33481998
+   Horizon parameters    −0.94926805    2.09040012    2.50065870
+   |f| at L_ref           1.37968373    0.77713864    0.65612599
+
+The field rule is |f_i|=√3 |P_i| c_i/(c_t c_x c_y) in the previous
+unit-cell normalization. The calculations at boundary depths 16 and 18
+and the direct velocity integration agree on |f| within 1.4e−11.
+The largest sampled difference in the three negative log scale factors
+in the direct versus constrained integration was about 1.0e−4. The
+relative Hamiltonian residual reaches 1.21e−7 in the direct check and
+is below 1.7e−13 in the main late constrained run. The main constraint
+is imposed there by construction. See positive.json and positive_metric.csv.
+A zero stored late mass contribution can reflect floating-point underflow.
+
+For the wave experiment we keep W=L² Σ f_i² exp(−2b_i), discarding the
+mass and cosmological terms as in [1, eqs. 68–72]. They enter the classical
+shooting calculation. We do not quantize the full massive field system.
+At finite depth the electric momenta are held constant.
+
+3. Vacuum Bianchi IX, denoted IX
+
+This second model is a homogeneous vacuum cosmology. We compare diagonal
+scale factors with labeled axes. The potential in Misner coordinates is
+proportional to exp(4α) times the shape potential of [3, eqs. 5,11].
+With b_i=−α−β_i, sum β_i=0, the dependence is
+
+  W_IX=κ L² [Σ exp(−4 b_i) − 2 Σ_{i<j} exp(−2(b_i+b_j))].
+
+We used the previous flat wave ordering. For invariant forms satisfying
+dσ_i=(1/2) ε_ijk σ_j∧σ_k, the spatial scalar curvature is minus the
+bracket divided by 2 exp(−2Σ b_i). In the unit invariant-cell action
+convention of the comparison the potential is −6 L² det(g) R^(3),
+giving κ=3. This normalization fixes a fiducial scale in the numerical
+model. It does not calibrate the action of an entire closed universe.
+We also deliberately changed κ. The two algebraic versions of the bracket
+agree within 3.5e−13 across 500 finite test triples.
+
+The finite mesh uses the closest wall. In the ordered wedge let
+b1≤b2≤b3, s=X/Y and η=log|X+iY|. The mesh includes a narrow outside
+collar where b1 can be negative. Still, Y≤H, X≤1/2, η≥0 give
+
+  b2≥√3 L/(4H),   b1+b2=√3 L/(2Y)≥√3 L/(2H).
+
+Thus the absolute potential omitted from κ L² exp(−4 b1) is bounded by
+8 κ L² exp(−√3 L/H), including all cross terms. At H≤11 and L≥L_ref
+this is below 4.4e−62 for κ=3. The analogous bound on secondary electric
+walls is 2 max(f_i²)L² exp(−√3 L/(2H)), below 1.7e−28 in P. These are
+bounds on potentials on the retained domain. They do not bound the effect
+of the omitted cusp, the exterior cutoff, or wave evolution error.
+The full closed-universe curvature dynamics, particularly the channels
+at large Y, has not been tested by this truncation.
+
+Because 2b1=√3 L s, the retained curvature wall equals an electric wall
+at computational L'=2L, f'=√κ/2. Our IX metadata uses L' for element
+widths. physical_Lref and D give the comparison clock. The entire
+potential has no such global equivalence. The IX solver uses one wedge,
+Dirichlet symmetry edges, a Cholesky solve and a rank-one correction.
+A full six-chamber rerun at D=1 and 32 differed by less than 1.7e−14
+in absolute charge. These computations share the spatial operator.
+
+There is a separate physical limitation. The chosen diagonal alternating
+sector permits comparison with the old modular states. Treatments that
+impose quantum momentum constraints before diagonal reduction can require
+a permutation-invariant wavefunction and a different measure [4]. In the
+six labeled copies the invariant and alternating vectors are orthogonal.
+Projecting an invariant state with this J* gives zero. A physical vacuum
+Hecke observable in that quantization would need a distinct construction.
+
+4. Exponents and forecasts
+
+Fit |ΔQ| ∝ D^(−α) by regression in logs. A sign change gets no fit.
+Close means |α−1|≤0.05. Each count covers three mixed packets and nine
+primes up to 23. These cases share inputs and are correlated.
+
+                         P                        IX
+  D=1,2,4,8              19/27                    27/27
+  D=16,32,64,128         25/27                    27/27
+  C/D forecast pass      26/27                    27/27
+
+The signed forecast must have ≤5% error |predicted/observed−1| at both
+64 and 128. C uses the previous reflection calculation with the physical
+mean shifts below. A second integration using 64 time nodes and a different
+boundary grid agrees to 2.1e−17 absolute. Numerical precision of a formula
+does not establish the size of the neglected terms.
+
+  P     mean[(2/√3)(log(|f_i|/√3)+γ)]              −0.10313636
+  IX    (log(√(κ/12))+γ)/√3                        −0.06693309
+
+Late exponents at the three primary primes
+
+  Model and packet               2           3           5
+  P original                   1.00119     0.99841     0.99991
+  P reversed                   1.00025     0.99965     1.00412
+  P no kick                    0.99660     0.85667     1.00472
+  IX original                  0.99967     0.99994     0.99997
+  IX reversed                  0.99924     0.99992     1.00094
+  IX no kick                   1.00002     0.99868     0.99997
+
+The other late slope miss was P, no kick, prime 13 at 1.05287. The
+only forecast miss was P, no kick, prime 3 at D=64 with 7.97% error.
+At D=128 the error there was 3.74%. Both score counts were unchanged
+with 5600 steps, the alternate quadrature and the medium mesh. Within
+the original 16–128 window the first three primes passed in 17/18 cases.
+
+State 8 alone cancels at first order. Its late P exponents lie between
+2.032 and 2.055 on the main mesh and between 1.967 and 1.989 with
+doubled steps. IX control signals are much less resolved and can change
+sign on the coarser mesh. We assign no common pure-state exponent.
+
+IX stress tests on the original packet. At κ=12 all three leading
+signs reverse relative to κ=3, as predicted. At κ=12 exp(−2γ) the
+first-order displacement vanishes. Over D=16–128 the largest |D ΔQ|
+at primes 2,3,5 was below 0.0065 millionths across the two fine step
+counts. The tiny residual changes sign under refinement. No stable
+next exponent follows from that cancellation.
+
+5. Delayed sign reversal and the role of unequal fields
+
+The no-kick prime-3 response in P changes sign from D=4 to 8. Using
+the a priori C and a correction B determined only from D=1 gives, in
+millionths of signed charge,
+
+   ΔQ_3 × 10^6 ≈ −3.459471/D + 15.917902/D².
+
+This fit predicts a zero at D≈4.601. Fresh runs at D=4.4 and 4.8
+give +0.03735 and −0.03155 millionths. Doubling the steps gives +0.03645
+and −0.02771. The forecast also improved absolute errors on new launches
+at 256 and 512. The 64–512 exponent is 0.9681 for p=3 and, descriptively,
+1.0143 for p=13. These follow-up windows leave the earlier misses intact.
+No continuum zero is certified.
+
+To isolate the effect of field inequality, put u_i=log|f_i| and μ=mean u.
+Replace u_i by μ+s(u_i−μ). This fixes the geometric mean and therefore
+the predicted C. At s=0 all three fields are 0.88938219. The no-kick
+prime-3 drift is negative at every sampled depth for these equal fields.
+At D=1 the unequal and equal values are +12.4584 and −3.0873 millionths.
+A cyclic permutation of the original fields changes the three readings
+by at most 1.6e−15 in absolute charge.
+
+Candidate correction, fixed before the new s tests
+
+   D² [ΔQ_3(s)−ΔQ_3(0)] × 10^6 ≈ 15.5457 s².
+
+A smooth permutation-invariant response has zero linear variation along
+a zero-sum change at equal fields. Its Hessian there has equal diagonal
+entries and equal off-diagonal entries. The quadratic form on zero-sum
+changes is therefore proportional to their squared norm. That argument
+is local in contrast at fixed D. Neither the D^−2 factor nor accuracy
+at finite contrast is proved. The coefficient was calibrated on the
+s=1 versus s=0 difference at D=1, not derived.
+
+For s=1/2, −1/2 and −1, the nine new comparisons at D=1,4,16 and six
+repeat checks at D=1,4 were all within 5% of the prediction. The maximum
+error was 4.27%. Next we kept the log-field variance fixed and rotated
+the centered vector, or set two entries equal. Using the original D=1
+contrasts for each prime, 16/18 new tests and 12/12 repeats passed at
+2,3,5. Both misses occurred at p=2, D=16, at 7.91% and 8.95% error.
+
+A larger quadrature order changed those errors by less than 0.004
+percentage points. Doubling steps moved them to 11.42% and 11.02%.
+A denser mesh at 7200 steps gave 2.14% and 6.43%, with both discrepancies
+now on the opposite side of the prediction. Thus the small p=2 difference
+is resolution sensitive. The data cannot distinguish a physical departure
+from numerical error. All artificial profiles are controlled changes to
+the reduced operator. Only P has a newly solved black-hole exterior.
+
+6. Replay and next steps
+
+The main grid uses the prior fine specification, 2800 steps and q=64.
+Compare q=42, 5600 steps at q=64 and the medium mesh at 1600 steps, q=42.
+The targeted dense check uses q=104. See gravity_depth.py for the mesh
+specifications. Across the mixed late readings, maximum relative changes
+from doubling steps were 1.77% in P and 0.14% in IX. At D=128 all main
+mixed projected signs exceed the numerical residual norm allowances.
+These checks neither certify the PDE nor control the full physical model.
+
+Extract output/black-hole-model-transfer.zip and run in its directory
+
+  python3 replay_gravity_transfer.py check
+  python3 replay_gravity_transfer.py single
+  python3 replay_gravity_transfer.py full
+
+The first recomputes summaries and figures. The second constructs the
+positive background and repeats D=32 in both models. The third repeats
+all runs including follow-ups. Each uses a separate temporary directory.
+Tested with Python 3.10.16, NumPy 2.2.6, SciPy 1.15.3, python-flint 0.9.0
+and Matplotlib 3.10.7. Saved-data checks passed. A fresh local single
+replay reproduced all 72 signed readings exactly on this machine. The
+entire suite ran once. A second machine remains pending.
+
+Priority next is an independent time integrator for the small contrast
+and a second-order derivation separating the mean displacement and the
+variance. Then test another clock window and an independent initial
+shape without recalibration. Resolve the permutation constraint and
+cusp dependence before drawing physical conclusions about Bianchi IX.
+See research_plan.txt.
+
+Sources
+
+[1] De Clerck, Hartnoll and Santos, Mixmaster chaos in an AdS black hole
+interior, §§2, 3, 5 and Appendix A. https://arxiv.org/html/2312.11622v4
+[2] Black Holes with Halos, eqs. 12–13 for the vector boundary powers.
+https://arxiv.org/pdf/1612.02399#page=7
+[3] Mixmaster Revisited, eqs. 4–5 and 11 for vacuum Bianchi IX.
+https://arxiv.org/pdf/1406.0483#page=2
+[4] J. E. Lidsey, Wavefunctions for Highly Anisotropic Homogeneous
+Cosmologies, discussion preceding eq. 25. https://arxiv.org/pdf/gr-qc/9506026#page=8
+[5] The Conformal Primon Gas at the End of Time, eq. 33.
+https://arxiv.org/html/2502.02661v2
+
+These sources supply equations and conventions. The drift tests and
+candidate contrast correction are results of this local project.

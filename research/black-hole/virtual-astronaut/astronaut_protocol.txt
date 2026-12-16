@@ -1,0 +1,19 @@
+Virtual astronaut, 16 December 2026. Choices before new flight results.
+Use P in results_gravity_transfer/positive.json, positive Proca mass squared
+5/16, classical fixed geometry. Unit AdS radius and c=1, horizon gauge.
+Reintegrate both sides. No extrapolation from a deep-interior wave grid.
+Start together at area depth z=.80 with an inward radial photon (unit
+frequency for emitter) and test astronaut at local inward speed .60 relative
+to static frame. End at z=2, a finite interior point chosen for comparison.
+Sample z=1,1.25,1.5,2. Compare speeds .30 and .85 at fixed geometry.
+Normalize photon once for .60. Use infalling advanced time, astronaut proper
+time and a separate null affine parameter. Measure radial and two transverse
+tidal accelerations in the astronaut's frame and follow six freely falling
+neighbors, initially comoving, at ±1e-4 on each axis. Repeat at half radius.
+Test with an exact vacuum black brane, geodesic invariants, independent
+separation equations and background/step refinement. Keep failed checks.
+Cross the classical results with the archived P, D=1 Hecke measurements
+for p=2,3,5, including conjugate packets. Check dependence through actual
+equation inputs. No fitting a causal response or identifying the two clocks.
+These are classical test probes. Separate subsequent explorations from this
+design. Numerical diagnostics are not rigorous enclosures.

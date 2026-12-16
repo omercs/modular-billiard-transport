@@ -1,0 +1,3 @@
+# This is a byte-for-byte copy of the replay table.
+landmarks.csv -text whitespace=cr-at-eol
+virtual-astronaut.zip.sha256 -text

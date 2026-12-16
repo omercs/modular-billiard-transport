@@ -1,0 +1,13 @@
+16 December 2026. Additional characteristic experiment before any 20480 runs.
+Preserve every reference and score in gravity_72_protocol.txt. Recompute
+both exterior boundaries with the archived characteristic solver at
+10240 and 20480 steps. Keep the 40 input modes, spectral and angular
+settings and all packet parameters fixed. Only the list of accepted
+step counts is extended in memory. Re-evaluate both angular rules
+(80/4 and 112/1) and the separate complete fold with 32 rows at 8192.
+Report all raw readings, the 10240 replay difference from the original
+main rule, time changes, adjoint half-spread, rule and fold changes and
+the boundary shift. Use 2% of the fixed reference for changes, 5% for
+agreement. Treat this as an isolated-wall sensitivity check. The
+additional results cannot replace the frozen comparison or establish
+global convergence. Record any failures of the inherited diagnostics.

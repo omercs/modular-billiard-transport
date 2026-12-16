@@ -1,0 +1,44 @@
+Metric to quantum state to prime sign to metric | 11 December 2026
+Choices recorded after inspection of the earlier classical tracks and old
+packet results, before evaluating overlaps for any new packet.
+
+Work within the positive branch, odd level-one sign sector of the ideal
+black-hole billiard. Use the first downward crossing of Y=13/8 in B as
+the primary input. Derive X0 and (ux,uy)=(dX/dτ,dY/dτ)/Y from the smooth
+metric itself, retaining 6 decimal places. Keep |u| near one with the
+recorded rounding. Use the next, upward B crossing and first downward A
+crossing as fixed checks without changing the packet rule. All are known
+classical examples. No prime coefficients select a crossing.
+
+Specify the state in the positive norm representation g=R^(1/2)χ, with
+R=sqrt(−Δ−1/4), so norm and spatial clicks are ordinary L2 there. At
+s=log(Y/h), h=13/8, use the real envelope
+ sqrt(Y) sin(2πX) exp[a(X−X0)] (1−(s/d)^2)^2 on |s|≤d, zero outside,
+ a=−2π cot(2πX0). Normalize. The density relative to dX ds peaks at the
+chosen point. Use phase exp[−i k (ux(X−X0)/h + uy s)] and e^(+irτ)
+evolution. Opposite motion means conjugating the entire preparation at
+that same crossing. k=16 and d=2/5 are assumptions. Vary k alone to 10
+and 22, d alone to 7/25 for the primary crossing. Include a real k=0
+control. The geometry fixes a direction, not a unique wave or frequency.
+
+Measure normalized gravitational T2,T3,T5 means and probabilities of
+positive eigenvalues. Test what happens to the probability Y>13/8 if an
+ideal projective measurement of the sign of T2 is made at preparation and
+the outcome discarded. Zero belongs to the nonpositive class. Compare
+also p=3,5 and all three binary signs jointly, with and without phase
+reversal. Primary time Δτ=1/4. Secondary times 0, 1/8, 1/2. A separate
+sampled plot can illustrate intermediate times. Do not select the largest
+observed gap as primary. Report intervals that leave a sign unresolved.
+No change of gravitational dynamics is assumed at a measurement.
+
+Use archived geometry boxes for the first eight signatures, published
+rigorous odd records and two detector constructions. Check cutoffs 8,
+20,40 and include all omitted modes by unit norm and projection bounds.
+Aim for rigorous bounds conditional on these archived inputs and exact
+rounded packet parameters. Independently compare quadrature orders,
+truncations and precision. Compare with the smooth classical path at the
+same elapsed clock, without identifying a probability with one path.
+Explain the permutation-sector assumption explicitly. This is an ideal
+measurement experiment within a reduced model, with no claim about an
+actual preparation beyond a horizon, finite-wall quantum evolution or
+any continuation through a singularity.

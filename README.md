@@ -6,7 +6,7 @@
 
 **What does the gap between 7 and 11 have to do with a vibrating drum?** Start by counting primes. A curious way of drawing that count leads to a winding curve, a pattern in quantum experiments, and a curved billiard table where the pattern changes.
 
-[Skip to the mathematics](#the-mathematics-behind-the-pictures) · [Explore the repository](#explore-the-repository) · [Replay the paper](#replay-the-paper)
+[Virtual astronaut](#what-would-a-falling-observer-measure) · [Skip to the mathematics](#the-mathematics-behind-the-pictures) · [Explore the repository](#explore-the-repository) · [Replay the paper](#replay-the-paper)
 
 ### Step 1. Build a staircase out of smooth waves
 
@@ -191,6 +191,16 @@ In a near-singularity model of gravity, a point in this same triangle describes 
 
 At internal time $\tau=1/2$, the fraction of total signed charge above the detector is **38.89–41.17%** for the cuspward kick and **3.86–4.81%** for the opposite kick. Using the unrounded bounds, the difference is **34.0913–37.2967 percentage points**, including the contribution of higher modes. To see it, open *Cusp Excursions & Conservation* and select $\tau=0.50$. The animation interpolates between selected values and uses illustrative error bars. The data file gives the certified bounds at all 65 sampled times. [Interactive companion](https://omercs.github.io/modular-billiard-transport/) · [Transport certificate](research/wavepackets/results_packet_scattering/comparison.json)
 
+## What would a falling observer measure?
+
+[Launch the virtual astronaut](https://omercs.github.io/modular-billiard-transport/astronaut/) · [Download the offline experiment](docs/astronaut/virtual-astronaut.zip) · [Read the flight report](research/black-hole/virtual-astronaut/astronaut_log.txt)
+
+Imagine sending a flash of light ahead of you as you fall through a horizon. Six free particles surround you in three pairs. Watch the distances between them change. At the same interior depth, the group retains **31.65%** of its starting volume in the model with three vector fields and **49.33%** in the vacuum control. Switch between the two geometries to see the radial tide change sign.
+
+[![Time, photon frequency, radial tides and group volume across the horizon](docs/astronaut/flight.png)](research/black-hole/)
+
+This numerical experiment follows test particles in an idealized planar black hole. The same geometry supplies the fields for a separate quantum billiard calculation. The prime measurements belong to that wave. They exert no force on the particles in this model. [Explore the relationship and numerical checks](research/black-hole/)
+
 ## Explore the repository
 
 | What would you like to explore? | Where to start |
@@ -202,6 +212,7 @@ At internal time $\tau=1/2$, the fraction of total signed charge above the detec
 | Follow prime coefficients into twisted L-functions | [L-function experiments](research/l-functions/) |
 | Compare wavepackets, detector clicks and conserved charge | [Wavepacket transport](research/wavepackets/) |
 | See what changes when a billiard wall moves | [Wall deformation](research/wall-deformation/) |
+| Follow light and free particles across a horizon | [Flight, Hecke comparison and replay](research/black-hole/) |
 | Explore a hypothetical exit with an assumed crossing rule | [Exit model and saved comparisons](research/hypothetical-exit/) |
 
 Each research folder keeps the scripts with their recorded results. Older file references can be looked up in the [original flat layout](https://github.com/omercs/modular-billiard-transport/tree/ddc0a35d79a596edd92eb4f94d3f252d40539955).

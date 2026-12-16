@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Virtual astronaut • Flight across a planar horizon</title>
+<style>
+*{box-sizing:border-box}body{background:#091824;color:#eff7f9;font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;margin:0;font-variant-numeric:tabular-nums}main{max-width:1080px;margin:0 auto;padding:30px 24px}header,.bar,.row,.times,.controls{display:flex;flex-wrap:wrap;align-items:center;gap:10px}header,.bar,.row{justify-content:space-between}h1,h2,p{margin:0}h1{font-size:clamp(26px,4vw,37px);letter-spacing:-1px}h2{font-size:17px}small,.hint,footer,p,summary{color:#adc1ce}small{font-size:12px}header{padding-bottom:18px}.tag{font-size:11px;letter-spacing:2px;font-weight:700;color:#6addcb}button,select{border:1px solid #405766;border-radius:8px;font:inherit;font-size:14px;background:#152c3b;color:inherit;padding:8px 12px;cursor:pointer}button:hover,select:hover{border-color:#86efdc}button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid #ffcc72;outline-offset:3px}#play{background:#6addcb;color:#0a2430;font-weight:bold;width:80px}section,article{border-radius:16px;background:#102535;border:1px solid #253f50;padding:18px 22px}.stack{display:grid;gap:14px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.controls{margin-top:6px;gap:7px}.controls button{flex-grow:1}.readout{display:grid;grid-template-columns:1fr 1fr;gap:20px}.times{justify-content:space-between}.track{height:8px;background:linear-gradient(to right,#365766 16.6667%,#334354 16.6667%);margin:15px 7px 10px;position:relative;border-radius:8px}.track:before{content:"";height:34px;border-left:1px dashed #acc1cb;position:absolute;left:16.6667%;top:-13px}.dot{position:absolute;width:14px;height:14px;border-radius:100%;transform:translate(-50%,-3px);background:currentColor;box-shadow:0 0 13px currentColor}.rail{position:absolute;height:100%;border-radius:7px;background:currentColor;opacity:.45}.axis{position:relative;display:flex;justify-content:space-between;font-size:12px;color:#a1bfce;margin:0 5px}.axis span:nth-child(2){position:absolute;left:16.6667%;transform:translateX(-50%)}.ph{color:#ffd086}.as{color:#6addcb}input{width:100%;accent-color:#6addcb;cursor:pointer;margin:14px 0 6px}.hint,footer,details{font-size:13px}strong{font-size:21px}svg{display:block;width:100%;max-height:235px}th,td{padding:8px 0;text-align:right;border-bottom:1px solid #2d4657}th:first-child,td:first-child{text-align:left}table{width:100%;border-collapse:collapse}th{font-size:12px;color:#afc3ce;font-weight:500}.pad{margin-top:14px}summary{cursor:pointer}details p{margin-top:8px}footer a{color:#6addcb}footer{padding:16px 0}.row .tag{letter-spacing:1px}#message{min-height:43px}#clock{min-width:70px}#space{background:linear-gradient(135deg,#112b3b,#0e202e)}@media(max-width:730px){main{padding:16px 12px}.grid{grid-template-columns:1fr}article,section{padding:14px}.controls button{font-size:12px;padding:8px 6px}.axis span:nth-child(2){transform:translateX(-25%)}.row{gap:4px}.hint{font-size:12px}.readout{gap:6px}strong{font-size:18px}}
+</style>
+<main>
+<header><div><div class="tag">VIRTUAL ASTRONAUT  /  PLANAR AdS</div><h1>Across the horizon</h1>
+<p>One flash of light, one observer and six free particles. The observer starts at 0.60 c.</p></div>
+<select id="which" aria-label="Black brane model"><option value="0">Three vector fields · P</option><option value="1">Vacuum control</option></select></header>
+<div class="stack">
+<section>
+<div class="row"><h2>Flight path</h2><small>Area depth z increases inward &nbsp; →</small></div>
+<div class="row ph pad"><b>Photon</b><span id="lightInfo"></span></div>
+<div class="track ph"><div id="pl" class="rail"></div><div id="pd" class="dot"></div></div>
+<div class="axis"><span>0.8</span><span>1 · horizon</span><span>2 · cutoff</span></div>
+<div class="track as"><div id="al" class="rail"></div><div id="ad" class="dot"></div></div>
+<div class="row as"><b>Astronaut</b><span id="astroInfo"></span></div>
+<input type="range" id="slider" min="0" max="1000000" step="1" value="0" aria-label="Shared coordinate time">
+<div class="controls"><button id="play">Play</button><button id="reset">Launch</button><button id="photon">Light crosses</button><button id="horizon">Observer crosses</button><button id="finish">End</button></div>
+<div class="row pad"><span id="phase" class="tag"></span><small id="sync"></small></div>
+</section>
+<div class="grid">
+<article id="space"><div class="row"><h2>View from free fall</h2><span class="as" id="vol"></span></div>
+<svg id="group" viewBox="0 0 400 246" role="img" aria-label="Projected neighboring particles in a local freely falling frame"></svg>
+<div class="hint">The six dots mark opposite ends of three local axes. The dashed outline shows the starting size. The group is magnified.</div>
+</article>
+<article><div class="readout"><div><small>Astronaut’s clock</small><div id="clock" class="as"></div></div><div><small>Light frequency</small><div id="freq" class="ph"></div></div></div>
+<table><thead><tr><th>Axis</th><th>Length left</th><th>Tide per length</th></tr></thead><tbody id="measures"></tbody></table>
+<p class="hint pad">Negative tides squeeze. Positive tides stretch. Lengths reflect the full history of the fall.</p>
+<p class="pad" id="message"></p></article>
+</div>
+<details><summary>How to read the clocks, the photon and the prime comparison</summary>
+<p>The slider uses the regular coordinate T = v + r − r₀. Each track ends at z = 2. The photon marker and reading stop there. Speed across the screen depends on these coordinates. A photon has zero proper time. Its affine parameter is a path label.</p>
+<p>The frequency is what a succession of other observers, falling with the same energy as the emitter, would measure along the ray. The astronaut cannot catch this flash. The observer’s clock is proper time in units of the AdS radius divided by c.</p>
+<p>Local lengths use the linear tidal equations. In model P, six separately integrated particles reproduce the displayed ratios to within 2 × 10⁻⁹ of the initial separation. The vacuum view uses the exact background and the linear equations.</p>
+<p>Model P also supplies the fields for a separate quantum billiard. The prime 2, 3 and 5 measurements belong to that wave. They do not enter the particle equations. This replay ends well before the quantum comparison.</p>
+</details>
+</div>
+<footer>Classical test particles in a planar model. No material strength, self-gravity or continuation through a singularity. &nbsp; <a href="flight.png">Comparison chart</a> · <a href="landmarks.csv">Measurements</a> · <a href="../astronaut_log.txt">Research log</a></footer>
+</main>
+<script>
+const series=/*DATA*/;
+const $=id=>document.getElementById(id), fmt=x=>x.toFixed(4), pct=x=>(100*x).toFixed(1)+'%';
+let rows,t0,end,h,ph,cut,sim,raf=0;
+function findAt(t,isLight) {
+  let a=0,b=rows.length-1;
+  const axis=i=>rows[i][1]-t0+(isLight?0:rows[i][3]);
+  if(t>=axis(b))return rows[b];
+  while(b-a>1){const i=(a+b)>>1;if(axis(i)>t)b=i;else a=i;}
+  const u=(t-axis(a))/(axis(b)-axis(a));
+  return rows[a].map((v,k)=>v+(rows[b][k]-v)*u);
+}
+function draw(L){
+  const colors=['#70e3d1','#91b9fd','#f1a78a'], axes=[[0,-89],[103,32],[-69,44]];
+  const pt=(i,t)=>[200+t*axes[i][0],122+t*axes[i][1]];
+  function ring(i,j,K,style){
+    let path='';
+    for(let n=0;n<=88;n++){
+      const a=2*Math.PI*n/88,A=pt(i,K[i]*Math.cos(a)),B=pt(j,K[j]*Math.sin(a));
+      path+=(n?'L':'M')+(A[0]+B[0]-200).toFixed(2)+','+(A[1]+B[1]-122).toFixed(2);
+    }
+    return '<path d="'+path+'Z" fill="none" '+style+'/>';
+  }
+  let html='';
+  for(let i=0;i<3;i++){
+    html+=ring(i,(i+1)%3,[1,1,1],'stroke="#7a919f" stroke-opacity=".56" stroke-dasharray="4 5"');
+    html+=ring(i,(i+1)%3,L,'stroke="'+colors[i]+'" stroke-width="1.3" stroke-opacity=".68"');
+  }
+  for(let i=0;i<3;i++){
+    let [x,y]=pt(i,L[i]), [u,v]=pt(i,-L[i]), [a,b]=pt(i,1.20);
+    html+='<g fill="'+colors[i]+'"><path d="M'+x+','+y+'L'+u+','+v+'" stroke="'+colors[i]+'" stroke-width="2"/><circle cx="'+x+'" cy="'+y+'" r="6"/><circle cx="'+u+'" cy="'+v+'" r="6"/><text x="'+a+'" y="'+(b+4)+'" text-anchor="middle" font-size="14">'+['Radial','X','Y'][i]+'</text></g>';
+  }
+  $('group').innerHTML=html+'<circle cx="200" cy="122" r="7" fill="white" stroke="#142733" stroke-width="2"/>';
+}
+function render(time){
+  sim=Math.min(end,Math.max(0,time));
+  const A=findAt(sim,false),P=findAt(sim,true);
+  $('slider').value=Math.round(sim/end*1e6);
+  for(const [id,r] of [['p',P],['a',A]]){
+    const x=(r[0]-.8)/1.2*100+'%'; $(id+'l').style.width=x; $(id+'d').style.left=x;
+  }
+  $('astroInfo').textContent='z = '+A[0].toFixed(3);
+  $('lightInfo').textContent=(sim>=cut?'At cutoff · ':'')+'z = '+P[0].toFixed(3);
+  $('sync').textContent='Coordinate T = '+fmt(sim)+'   ·   Light path λ = '+fmt(P[4]);
+  $('clock').innerHTML='<strong>'+fmt(A[2])+'</strong>';
+  $('freq').innerHTML='<strong>'+(100*P[5]).toFixed(2)+'%</strong>'+(sim>=cut?' <small>at cutoff</small>':'');
+  $('vol').textContent=pct(A[12])+' volume';
+  $('phase').textContent=sim===0?'At launch':sim===end?'End of flight':Math.abs(sim-h)<1e-6?'Observer at horizon':Math.abs(sim-ph)<1e-6?'Light at horizon':sim<ph?'Both outside':sim<h?'Light inside':'Observer inside';
+  $('measures').innerHTML=['Radial','X','Y'].map((n,i)=>'<tr><td style="color:'+['#70e3d1','#91b9fd','#f1a78a'][i]+'">'+n+'</td><td>'+pct(A[9+i])+'</td><td>'+A[i+6].toFixed(3)+'</td></tr>').join('');
+  $('message').textContent=sim<h-1e-6?'The flash travels ahead. Both paths cross the horizon smoothly.':$('which').value==='0'?'All three directions squeeze here. Compare the radial tide with the vacuum control.':'The radial tide turns positive inside. The cloud takes time to start lengthening.';
+  draw(A.slice(9,12));
+}
+function pause(){cancelAnimationFrame(raf);raf=0;$('play').textContent='Play';}
+function jump(time){pause();render(time);}
+function loadModel(){
+  const z=rows?findAt(sim,false)[0]:2;
+  rows=series[Number($('which').value)];t0=rows[0][1];
+  const last=rows[rows.length-1], hor=rows.find(d=>d[0]===1);
+  h=hor[3]-t0;ph=-t0;cut=last[1]-t0;end=last[3]+cut;
+  if(z>=2-1e-9){jump(end);return;}
+  if(z<=.8){jump(0);return;}
+  const k=rows.findIndex(row=>row[0]>=z);
+  const a=rows[k-1],b=rows[k],u=(z-a[0])/(b[0]-a[0]);
+  jump((1-u)*(a[1]+a[3])+u*(b[1]+b[3])-t0);
+}
+$('play').onclick=()=>{
+  if(raf){pause();return;}
+  if(sim>=end-1e-7)render(0);
+  const start=performance.now()-sim/end*15000;
+  function tick(t){render(end*(t-start)/15000);if(sim>=end)pause();else raf=requestAnimationFrame(tick);}
+  $('play').textContent='Pause';raf=requestAnimationFrame(tick);
+};
+$('which').onchange=loadModel;
+$('reset').onclick=()=>jump(0);$('horizon').onclick=()=>jump(h);
+$('finish').onclick=()=>jump(end);$('photon').onclick=()=>jump(ph);
+$('slider').oninput=()=>jump(end*Number($('slider').value)/1e6);
+loadModel();
+</script></html>

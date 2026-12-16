@@ -1,0 +1,428 @@
+Can primes change what a quantum model predicts about an interior?
+11 December 2026 | Pacific time | From a classical metric to quantum shape
+
+What we learned
+
+Two waves can have the same prime statistics and give very different
+answers about shape. Start at one point of an interior trajectory, aim
+one wave along its tangent and the other in the opposite direction.
+At a quarter of a clock unit their chances of lying above the shape
+threshold differ by 89.30 to 90.91 percentage points. If an ideal
+instrument records only three prime signs at launch, then forgets the
+answers, this difference shrinks to 5.81 to 7.25 points.
+
+A second experiment did something reversible. Turn over the standing
+waves whose prime-2 response is nonpositive, so that their crests become
+troughs. Apply this same rule to both preparations. The ordering switches.
+The initially downward preparation is now more likely to be above the
+threshold, by 11.61 to 12.84 points. Repeat the operation and the original
+predictions return exactly. All prime statistics stay fixed throughout.
+
+Think of two recordings made from the same pure notes at the same
+volumes. A list of volumes cannot tell us where the crests line up.
+Here each prime provides a precise mathematical way to choose which
+notes to invert. Many other ways of grouping notes also work.
+
+Scope
+
+The black hole supplies a classical shape and tangent. The packet rule,
+its width and momentum, the symmetry sector, the positive position
+measurement and both interventions are modeling choices. The calculation
+describes an ideal quantum billiard used in a near-singularity reduction.
+No mechanism for implementing a Hecke measurement in nature is assumed.
+No astrophysical data, event-horizon crossing probability, particle path
+or continuation beyond a singularity is inferred.
+
+Reading guide
+
+  results_gravity_packet/prime_directions.png    Measured signs
+  results_gravity_packet/phase_switch.png        Coherent sign flips
+  results_gravity_packet/overlaps.json           Anchors and two integrations
+  results_gravity_packet/readout.json            Weights, signs, times, cutoffs
+  results_gravity_packet/controls.json           Coordinate means and shuffles
+  results_gravity_packet/shape.json              Dominant contraction tests
+  results_gravity_packet/phases.json             Eight reversible operations
+  results_gravity_packet/phase_controls.json     Reordering under shuffled signs
+
+The main choices are in black_hole_quantum_protocol.txt. The primary
+time, shape line, three trajectory anchors and four sensitivity checks
+were fixed before new overlaps were evaluated. The prior classical paths
+were already known. The coordinate and shuffled checks were specified
+after seeing the main results in gravity_packet_controls.txt. The shape
+thresholds reuse the first interior study. The reversible phase experiment,
+its permutation controls and sector argument are exploratory follow-ups.
+No external preregistration, blind experimental discovery or priority
+claim is implied. All results below cover the chosen odd sector only.
+
+1. The gravitational input
+
+We use the homogeneous, planar, four-dimensional AdS interior of De Clerck,
+Hartnoll and Santos [1], with three massive vector fields. A and B come
+from our previous numerical integration. The two transverse sources have
+ratio 1:2 in A and 3:4 in B at fixed squared amplitude. The source and
+mass choices in this toy model carry the boundary unitarity caveats in [1].
+The prior classical comparison also found a missed turn in B. The sharp
+walls used for quantum evolution are an approximation.
+
+Let b1 ≤ b2 ≤ b3 be the ordered negative logarithms of the three spatial
+scale factors in the saved boundary normalization. Set S=b1+b2, L² =
+(4/3) Σ_{i<j} b_i b_j and τ=log L. The folded coordinates are
+
+  X = b1/S,   Y = √3 L/(2S),   Y² = b3/S + X(1−X).
+  u = (dX/dτ, dY/dτ)/Y.
+
+A large Y means one direction contributes a large share of the total
+logarithmic contraction. This is a statement about shape at a given
+internal time. Neither a radial distance nor a clock in seconds enters
+the calculation. Positive and negative Y velocities both occur during
+collapse. “Up” never means escaping the horizon.
+
+Crossings of h=13/8 taken from the saved smooth metrics
+
+  ID       τ at crossing   X0        ux         uy        Smooth Y after 1/4
+  B_in     6.91310066      0.243708 −0.201346  −0.979520      1.270671
+  B_out    7.92091878      0.273269  0.256107   0.966648      2.064211
+  A_in     5.57118668      0.177305 −0.453366  −0.891325      1.293200
+
+B_in, the first descent in the continuous B window, is primary. Its
+opposite kick uses that exact same point. B_out is a separate launch
+at a later crossing, with a different position and tangent. A_in is a
+check on another solution. Neither check is a population sample.
+
+The scripts use cubic interpolation at the archived crossing times.
+With v the archived harmonic velocity, db/dτ = (3/2)L² v /
+[(Σ b_i)(Σ v_i)−b·v]. The tangent computed by differentiating the
+coordinate map agrees with the derivative of the saved X,Y spline
+within 10^−6. Full, half and quarter sampling give the same rounded
+anchors and |u| within 10^−8 of one before rounding. These are numerical
+stability checks. The six-place inputs in the table define exact decimal
+packet parameters. The bounds below exclude classical modeling and
+interpolation uncertainty.
+
+2. Choosing a quantum state
+
+Use the small modular triangle 0<X<1/2, X²+Y²>1, Dirichlet on its three
+sides. The collapsing branch of [1] has χ=e^(τ/2)Ψ, R=√(−Δ−1/4) and
+evolution exp(+iR Δτ). Work in g=R^(1/2)χ, where the positive norm is
+the ordinary L² norm for dμ=dX dY/Y². An ideal shape detector D multiplies
+g by the indicator of Y>h. Its probability is ||Dg||² for unit g. This
+choice differs from integrating the signed local Wheeler–DeWitt charge.
+
+Write s=log(Y/h) and a=−2π cot(2πX0). Take g proportional to
+
+  √Y sin(2πX) exp[a(X−X0)] (1−(s/d)²)²
+       × exp[−ik(ux(X−X0)/h + uy s)]          for |s|≤d,
+
+and zero elsewhere. The density per dX ds peaks at (X0,0). The walls
+are respected because h exp(−d)>1 and the sine vanishes on the sides.
+The squared vertical window integrates to 256d/315 and is even, hence
+the initial free probability is exactly 1/2. With this evolution sign
+the negative phase gradient aims the local packet along u. Its conjugate
+reverses the kick. We set k=16, d=2/5 and vary one at a time. A packet
+shape centered on a metric is an ansatz. Its evolution need not track
+the classical point exactly.
+
+Sector cost. The big triangle has six permutation chambers [1]. We choose
+the sign representation of S₃ by alternating the signs of six reflected
+copies, normalized by √6. For comparison, let a unit g live in just one
+open chamber, extended by zero elsewhere in the big triangle. Its six
+images are orthogonal by disjoint support. The group projector for an
+irreducible representation of dimension m has expectation m²/6 since
+only the identity contributes. Thus a one-chamber launch has exactly
+1/6 sign, 1/6 trivial and 4/6 standard weight for any of our widths.
+Conditioning that example on the sign sector recovers the folded packet.
+The other sectors would need their own propagation. Neither those fractions
+nor the pure sign choice follow from generic horizon data.
+
+3. How the primes enter
+
+Extend the wave by odd reflection and modular invariance. For prime p
+the normalized operator [2] averages p+1 samples with the normalization
+
+  T_p g(z) = [ g(pz) + Σ_{j=0}^{p−1} g((z+j)/p) ] / √p,  z=X+iY.
+
+The operators are real, self-adjoint and commute with R and each other
+in this ideal sector. A real normalized joint standing wave φ_j has
+T_p φ_j = a_p(j) φ_j. Its prime signature tells how this entire collection
+of rescaled copies adds up. For example mode 6 carries about 16.42% of
+the primary packet and has signs +++ in order 2,3,5. Mode 8 carries
+about 11.31% and has signs ++−. A prime-5 flip reverses their relative
+sign. A prime-2 flip leaves that pair's relative sign unchanged.
+
+Writing g = Σ c_j φ_j, the coefficients at elapsed time t are
+c_j exp(i r_j t). Reversing the launch replaces c_j by its conjugate.
+Therefore |c_j|² is identical for the pair, and every joint Hecke
+distribution agrees at every time, including all higher modes. In
+contrast the position probability contains cross terms between modes.
+Its directional difference at a pair i<j is
+  −4 D_ij Im(conj(c_i)c_j) sin((r_j−r_i)t).
+The formula applies to finite projections with the limit taken in norm.
+This is why equal arithmetic weights can hide the direction of motion.
+The Riemann zeta zeros are not inputs to the evolution.
+
+B_in, either kick, full-sector bounds
+
+  Prime   P(a_p>0)             Mean T_p                    Direct estimate
+    2     55.8818–55.9184%     [−0.002800, −0.001252]       −0.00199245
+    3     65.4218–65.4583%     [−0.028800, −0.027114]       −0.02801706
+    5     42.8324–42.8690%     [−0.185381, −0.183422]       −0.18440832
+
+The sign count and mean answer different questions. The negative
+prime-2 values have enough magnitude to make the mean slightly negative
+even though positive signs have more than half of the probability.
+
+4. Primary experiment, measure a sign and discard the outcome
+
+Define Π+ by a_p>0 and Π− by a_p≤0. A nonselective projective measurement
+maps the density matrix ρ to Σ Π_b ρ Π_b. The joint experiment uses the
+eight products of the three binary projectors. Interference survives
+within a block. These operations commute with free evolution and preserve
+the distribution of every Hecke label. A computational lookup of a
+known number on a chart alone would leave the quantum state untouched.
+
+At t=1/4 in B_in, probabilities in percent, gaps in percentage points
+
+  Read at launch   Downward          Opposite         Opposite minus down
+  None              4.68– 5.50       94.80–95.60         89.30–90.91
+  2                15.88–16.79       54.98–55.58         38.19–39.69
+  3                24.48–25.39       60.98–61.84         35.59–37.36
+  5                31.06–31.72       71.97–72.67         40.26–41.60
+  2,3,5 jointly    42.39–43.17       48.98–49.65          5.81– 7.25
+
+Using unrounded endpoints, joint readout removes at least 82.05 points,
+over 91.8% of the original directional difference. This is a bound on
+one probability contrast. It says nothing about the fraction of all
+gravitational dynamics captured by primes.
+
+The initial probability is 50% before measurement. Immediately after
+reading 2 it is 32.02–33.08%, and after the joint readout 46.41–47.18%,
+identically for the two kicks. Projection is nonlocal in shape, so the
+whole one-packet change at 1/4 cannot be assigned to subsequent transport.
+For the downward preparation, subtracting the immediate shift from the
+quarter-time shift gives +27.31 to +30.08 points for 2, and +39.72 to
++42.07 points jointly. The between-kick gap starts at zero in every arm.
+
+Sensitivity checks at the same time. First column is the free aligned
+probability. The changes use that same launch and are in percentage points.
+
+  Preparation        Free (%)        Read 2 minus free    Joint minus free
+  B_in                4.68– 5.50     +10.38 to +12.11     +36.90 to +38.48
+  B_out              94.30–95.36     −40.26 to −38.42     −46.66 to −44.73
+  A_in                5.53– 8.64     +13.66 to +20.08     +31.89 to +37.74
+  B_in k=10           9.28– 9.76     +14.82 to +15.83     +29.68 to +30.56
+  B_in k=22           2.75– 4.73      +6.39 to +10.47     +40.16 to +44.17
+  B_in d=0.28         1.11– 1.92     +10.32 to +12.54     +39.45 to +41.54
+  B_in k=0           43.51–43.76     −15.83 to −15.38     −16.39 to −15.94
+
+The real control equals its own conjugate, so every directional gap is
+exactly zero. The 2 and joint measurements still change its profile.
+
+5. From the shape detector to a contraction share
+
+Let f=b3/(b1+b2+b3). The clock and shape map give
+f/(1−f)=Y²−X(1−X). Since 0≤X(1−X)≤1/4, whenever
+h_low² ≤ c/(1−c) ≤ h_high²−1/4,
+
+  {Y>h_high} ⊆ {f>c} ⊆ {Y>h_low}.
+
+Use (3/2,13/8) for 70% and (13/8,7/4) for 73%. The loss from these
+set inclusions is real. A detector along the exact curved boundary
+could tighten the bounds. For B_in the absolute directional gaps are
+
+  Event       Free (pp)       Read 2 (pp)     Read all (pp)   Min. drop, all
+  f>70%       77.98–94.76     24.66–41.69      0.00–13.86         64.13 pp
+  f>73%       77.62–94.70     31.88–45.36      0.69–12.66         64.96 pp
+
+A zero lower bound leaves residual directionality unresolved. These
+shares refer to accumulated log scale changes under the chosen coordinate
+normalization. They are distinct from volume fractions, instantaneous
+Kasner exponents and probabilities of a particle reaching a region.
+
+6. Follow-up, use the sign to reverse a phase
+
+S_p = Π+ − Π− is unitary, self-adjoint and S_p²=I. It acts on g by
+multiplying the modes of nonpositive sign by −1. The weights, norms and
+energy distribution stay fixed, as do all joint Hecke statistics. Since
+S_p commutes with the ideal evolution, applying it again at any later
+time recovers the freely evolved state. This statement excludes any
+intervening measurement or loss of coherence.
+
+An exact check connects this operation to the preceding experiment.
+The nonselective binary measurement equals (ρ+S_p ρ S_p)/2. Measuring
+all three signs and discarding the results gives the uniform average
+over the eight products of the S_p, including identity. We independently
+propagated all eight choices and checked overlap of their averages with
+the direct projection bounds at four times for each preparation, plus
+the other two heights at t=1/4. No high-mode signs need to be guessed.
+
+B_in, t=1/4. “Down” and “opposite” label the original preparations
+before applying the same unitary to both. Last column is signed.
+
+  Flip             Down (%)       Opposite (%)       Down minus opposite (pp)
+  None             4.68– 5.50     94.80–95.60         −90.91 to −89.30
+  2               27.08–28.08     15.24–15.48         +11.61 to +12.84
+  3               44.28–45.28     27.16–28.08         +16.20 to +18.12
+  5               57.46–57.91     49.15–49.72          +7.74 to  +8.75
+  2 and 3         61.58–62.14     57.81–58.50          +3.08 to  +4.33
+  2 and 5         47.76–48.43     48.11–48.48          −0.72 to  +0.32
+  3 and 5         51.84–52.35     47.62–48.33          +3.51 to  +4.73
+  All             44.62–45.55     52.10–52.89          −8.27 to  −6.55
+
+For f>70% the prime-2 flip gives 27.08–43.83% versus 15.24–15.68%,
+a positive signed gap of 11.40 to 28.59 points. For f>73% the same
+gap is +4.08 to +13.75. Prime 3 by itself leaves the ordering for
+f>70% unresolved. For Y>13/8 each of the three individual flips
+switches the ordering in all six moving cases at 1/4. The samples
+share a preparation rule and the three variants of B_in share their
+anchor. These 18 comparisons are correlated.
+
+The prime-2 phase flip immediately changes both B_in launch probabilities
+to 14.85–15.30%. The flip is a global change of the wave profile. We are
+comparing probabilities at fixed time, without inferring that a single
+path literally turned round. No physical Hecke control apparatus is known
+to be provided by the interior model.
+
+7. What can also happen without the arithmetic labels?
+
+The sign of T2 splits the first 40 modes into 17 positive and 23 other
+labels. We shuffled these labels 10,000 times using PCG64 seed 20261211,
+assigning every higher mode to the nonpositive group in the comparison
+model. Exactly 352 draws have captured positive probability within one
+percentage point of the original T2 low mass for B_in. Interval arithmetic
+resolves selection for every draw. The comparison keeps the primary
+selection fixed for all follow-ups.
+
+  • Measurement, B_in aligned at 1/4. Of these draws, 348 increase the
+    detector probability more than the T2 measurement even allowing
+    for higher modes, four comparisons overlap, zero are proven smaller.
+    The low-block median increase is 22.33 points (central 90% about
+    16.12–32.47) versus 11.24 for T2.
+  • Coherent flip, same 352 draws. On the primary packet, 250 reverse
+    the ordering, 78 preserve it and 24 are unresolved. Using the same
+    labels across all six moving cases, 98 reverse the ordering in all
+    six, 210 preserve it at least once and 44 remain unresolved. Only
+    B_in is matched on low positive mass. The projectors for the shuffled
+    comparison are diagonal in the same basis and also commute with R.
+
+This demonstrates a phase-sensitive effect using natural arithmetic
+operators. It gives no evidence that only primes can produce it. These
+controls are exploratory diagnostics, with no claimed p-value or general
+null distribution. The three-prime joint measurement has eight blocks
+and would need its own matched eight-block comparison.
+
+8. Numerical methods and error budget
+
+Inputs and checks. We read the archived rigorous level-one records [3]
+with spectral and coefficient errors, in order through index 75, taking
+the first 40 odd forms. For the first eight, all eight spectral intervals
+and 24 prime enclosures from the geometry calculation are compatible.
+We use the intersections for a_p. We checked 840 coefficient relations
+a_p a_n = a_pn + 1_{p|n} a_(n/p) by interval overlap within 24 available
+coefficients. This is a consistency check. The earlier geometry proofs,
+published input bounds, completeness and archived norm and trace bounds
+are dependencies. This replay does not derive them from scratch.
+
+Overlaps. Raw forms are √Y Σ a_n K_{ir}(2πnY) sin(2πnX). In dX ds the
+two √Y factors cancel the measure. Remove a constant amplitude and a
+common phase from g. Write z=a−ik ux/h, I(z)=(exp(z/2)−1)/z, and
+C_j(z)=[I(z+2πij)+I(z−2πij)]/2. The horizontal integral is
+[C_(n−1)(z)−C_(n+1)(z)]/2 divided by the packet norm, whose square is
+[C_0(2a)−C_2(2a)]/2 times 256d/315. Cauchy–Schwarz bounds the normalized
+horizontal factors by 1/(2√(256d/315))<2.
+
+Grid 1 uses two panels, Gauss–Legendre order 54 each, 352 bits and 24
+harmonics. Grid 2 uses one panel, order 88, 416 bits and 22 harmonics.
+Disks about panel centers of radii 4/5 and 1 respectively have |s|≤1.
+The ratio q of half-panel length to disk radius is at most 1/4 and 2/5.
+On both disks Re(2π n h exp s) ≥ 2π h exp(−1) cos(1) > 2. The real-order
+integral representation for K_{ir} at real r gives
+|K_{ir}(w)| ≤ K_0(Re w) ≤ exp(−Re w) √(π/(2 Re w)) < 1,
+using cosh(v) ≥ 1+v²/2. The window modulus is <200, phase ≤exp(22) and
+the checked coefficients satisfy |a_n|≤(n+1)². A uniform bound M=10^19
+covers the summed integrand before division by the raw form norm. The
+Taylor remainder after degree 2m−1 is ≤M q^(2m)/(1−q). Exact integration
+of that polynomial and positivity of the quadrature weights give total
+error ≤4d M q^(2m)/(1−q) across the panels of order m.
+
+For the omitted harmonics use the elementary Hecke norm bound
+|a_n|≤σ₁(n)/√n≤divisor_count(n)√n≤n^(3/2) from the normalized coset
+sum. Multiplication by √Y K_{ir}(2πnY) bounds the tail by
+(1/2) Σ_{n>N} n exp(−2πn h exp(−d)). The unit packet and area π/6<1
+give the same overlap bound by Cauchy–Schwarz. Add both errors to each
+real and imaginary component, then divide by the enclosed raw norm.
+The maximum combined analytic allowance per component is below 9.50e−20
+across both grids. Rounding, input and special-function enclosures enter
+separately through Arb. All 280 complex overlap pairs intersect. We
+intersect outward-rounded components and compute readouts at 352 bits.
+
+Implementation notes. In development, a guard assuming every horizontal
+factor was below one was too restrictive for d=0.28. We replaced it with
+the bound above. A real-control progress diagnostic used a generic power
+at an interval containing zero. Explicit multiplication resolves it.
+Neither adjustment changed the packet, clock or detector choices.
+
+Higher modes. Let P retain the first K modes, θ=1−Σ_{j≤K}|c_j|². The
+captured primary weights are about 68.284%, 99.112% and 99.96351% at
+K=8,20,40. Add [0,θ] for a probability of a sign group and ±θ(p+1)/√p
+for its prime mean. Each K is treated separately. The first eight alone
+do not resolve the primary direction gap. At K=20 the free gap is at
+least 82.14 points. K=40 gives the main bounds.
+
+Cap matrix. For each spectral pair the archived cap integral at 3/2
+minus the lower strip and the cap at 7/4 plus the upper strip must agree
+at 13/8. Two numerical grids give four enclosures for every one of 820
+symmetric entries. We intersect all four. The off-diagonal cap identity
+uses Green's formula with denominator r_j²−r_i², numerator
+Σ_n(u_in u'jn−u'in u_jn)/4, the sine norm 1/4 and an explicit product
+bound for omitted boundary harmonics. The diagonal uses the archived cap
+intervals. For the shape check add or subtract each intersected strip
+matrix to obtain the outer two lines.
+
+Interference. For each orthogonal sign block let l_b be its unnormalized
+retained part after evolution. Use a single block for the coherent cases,
+including flips. With B=PDP, D²=D,
+
+  q = Σ_b <l_b,B l_b>,
+  W = q − Σ_b ||B l_b||² = Σ_b ||(1−P)D l_b||².
+
+The omitted components have total squared norm θ. Cauchy–Schwarz and
+positivity give the all-mode enclosure q ± 2√(θ W) + [0,θ], intersected
+with [0,1]. Orthogonality does not make the interference error disappear.
+Tiny outward rounding outside the physical interval can be clipped to
+[0,1] when reading raw endpoints. Individual decimal bounds in this log
+round outwards. Differences use the stored finer endpoints.
+
+Independent means. Direct coordinate quadrature of <g,T_p g> evaluates
+the p+1 branches through translations, inversion and odd reflection,
+without any mode data in the integrand. Two floating-point rules of sizes
+160×180 and 352×384 give a maximum change of 8.98e−8 and maximum final
+imaginary residue below 1.70e−8. All 21 means lie inside their spectral
+enclosures. These numerical checks supply no extra certified digits.
+
+9. Sources, limitations and next experiments
+
+[1] M. De Clerck, S. A. Hartnoll and J. E. Santos, “Mixmaster chaos in an
+AdS black hole interior”, JHEP 07 (2024) 202. See §§2, 5, 6 and Appendix A,
+especially (76)–(80) and (101b).
+https://doi.org/10.1007/JHEP07(2024)202
+https://arxiv.org/html/2312.11622v4
+
+[2] “The Conformal Primon Gas at the End of Time”, (33), for the prime
+Hecke operator normalization and modular boundary convention.
+https://arxiv.org/html/2502.02661v2
+
+[3] LMFDB, completeness and precision of Maaß form data. This calculation
+uses the saved rigorous records with their errors, not rounded web text.
+https://www.lmfdb.org/ModularForm/GL2/Q/Maass/Completeness
+
+A clean replay from the included inputs passed on the original machine.
+This checks the packet computation and the saved-output comparisons.
+Independent-machine validation and external audit are pending.
+
+Next, freeze an eight-block control matched on low sign probabilities
+and test a new interior launch without tuning k, time or thresholds.
+For gravity, derive a finite-wall quantum evolution in the same clock,
+check its physical inner product and estimate mixing between symmetry
+sectors. Test whether the conserved Hecke labels drift. The dominant
+unknown is the choice of quantum dynamics and state, even when the
+spectral tail is small.

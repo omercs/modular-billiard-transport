@@ -1,0 +1,4 @@
+# The SHA-256 manifest covers original line endings and final blank lines.
+# Only the frozen experiment may keep extra terminal newlines.
+*.csv whitespace=cr-at-eol
+virtual-astronaut/** -text whitespace=cr-at-eol,-blank-at-eof

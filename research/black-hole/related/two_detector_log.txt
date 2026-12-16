@@ -1,0 +1,189 @@
+Two fixed-height detectors in the quantum cosmological billiard
+December 5, 2026, Pacific time
+
+The cuspward preparation gains charge in the strip 1.50 < y < 1.75 by
+τ=1/8, then falls below its initial strip charge by τ=1/4. The original
+and away-kicked preparations lose strip charge at every nonzero sampled
+time. The direct strip calculation resolves the sign of the cuspward
+change at τ=1/4, where separate bounds for the two detector transfers
+alone leave the sign open. Across all samples, omitting eigenmodes above
+twenty changes the predicted strip-charge transfer by at most 3.41
+percentage points of total charge.
+
+Protocol and physical meaning
+
+See two_detector_protocol.txt for the prospective choices. At one spatial
+point of the leading vacuum BKL model, x and y are coordinates for metric
+shapes, and τ is internal collapse time. With A the positive Dirichlet
+hyperbolic Laplacian, R=sqrt(A-1/4), the rescaled field obeys χτ=iRχ.
+Use the original normalized real envelope f from initial_packet_protocol.txt
+and the same envelope times exp(∓4i log(y/1.5)) for kicks toward/away.
+N=Im ∫ conj(χ)χτ dx dy/y² > 0 is the full conserved charge for each
+packet. Reversing the kick preserves its mode weights and changes its
+interference phases. This experiment uses both spectral parameters and
+Fourier data from the previously archived published odd eigenmodes.
+Physical model: https://arxiv.org/html/2502.02661v2#S2.SS1
+Data coverage: https://www.lmfdb.org/ModularForm/GL2/Q/Maass/Completeness
+
+For h=3/2 or 7/4 put J_h=-Im ∫ conj(χ(x,h))∂yχ(x,h) dx,
+0<x<1/2, positive toward the cusp. Set F_h(τ)=∫₀^τ J_h(s) ds.
+The local charge Q_S=Im ∫_S conj(χ)χτ dx dy/y² for the strip S obeys
+Q_S(τ)-Q_S(0)=F_(3/2)(τ)-F_(7/4)(τ). Integration by parts cancels y²
+and the vertical Dirichlet walls have zero current. Both fluxes use the
+same upward sign. The upper flux therefore subtracts from the strip.
+Regional charge is signed. Each percentage below uses the whole initial
+conserved charge N as denominator, including unresolved modes.
+
+All-spectrum cumulative measurements since preparation (% of N)
+
+Packet       τ       Through y=1.50    Through y=1.75     Change in strip     Full minus 20 (strip)
+Original     1/8     [-5.21,-1.19]      [0.91,3.20]       [-7.39,-3.05]       [-0.93,3.41]
+             1/4     [-14.14,-10.34]    [5.49,7.75]       [-20.90,-16.75]     [-1.64,2.50]
+             1/2     [-22.08,-19.30]    [9.64,11.80]      [-33.01,-29.74]     [-1.11,2.16]
+             1       [-37.75,-36.26]    [8.04,9.67]       [-46.89,-44.76]     [-0.47,1.66]
+Toward cusp  1/8     [10.92,14.73]      [7.14,9.93]       [2.12,6.53]         [-1.89,2.52]
+             1/4     [15.20,18.87]      [18.50,21.39]     [-5.05,-0.70]       [-1.45,2.90]
+             1/2     [10.57,13.33]      [33.78,36.53]     [-24.99,-21.34]     [-1.44,2.21]
+             1       [-8.52,-6.38]      [30.46,32.41]     [-40.21,-37.49]     [-1.04,1.69]
+Away         1/8     [-20.49,-16.64]    [-2.98,-1.29]     [-18.41,-14.38]     [-0.79,3.25]
+             1/4     [-37.27,-34.08]    [-1.52,0.07]      [-36.59,-33.22]     [-1.74,1.64]
+             1/2     [-43.98,-41.80]    [-1.24,0.16]      [-43.52,-41.11]     [-1.10,1.33]
+             1       [-45.27,-43.76]    [-0.72,0.79]      [-45.54,-43.48]     [-0.64,1.43]
+
+All entries equal zero at preparation. Bounds are rounded outward.
+For the cuspward kick at τ=1/4 the interval from the two lines alone
+is [-6.18,+0.36]%. The independent volume calculation gives [-5.05,-0.70]%.
+Every full-spectrum boundary enclosure intersects its volume counterpart.
+The maximum absolute correction to cumulative upper-line transport is
+1.79 percentage points across these sampled times.
+
+Instantaneous current at y=1.75 (fraction of total charge per unit τ)
+
+τ       Original            Toward cusp         Away from cusp
+0       0                   [0.4809,0.4811]     [-0.4811,-0.4809]
+1/8     [-0.3305,1.0107]    [0.0408,1.6825]     [-0.3879,0.5809]
+1/4     [-0.3091,0.9321]    [0.0623,1.7232]     [-0.3384,0.4533]
+1/2     [-0.4936,0.6290]    [-0.3897,1.1093]    [-0.3596,0.2962]
+1       [-0.4708,0.3053]    [-0.7612,0.2544]    [-0.2392,0.4578]
+
+The exact initial raw currents are 0 and ±178605/32768. The twenty-mode
+upper-line kick magnitude is [0.4058,0.4060] after division by N, about
+15.6% below the exact normalized magnitude. At y=1.5 the same truncation
+overestimated this magnitude by about 4.6%. The local derivative can
+amplify a small omitted norm with either sign. Away from preparation the
+two resolved positive samples for the cuspward kick are pointwise in time.
+The cumulative measurements determine at least one return to the initial
+strip charge in (1/8,1/4) by continuity. They leave the number of such
+returns and the instant at which inflow and outflow become equal open.
+
+Independent conservation check
+
+For each finite cutoff take c_j=<φ_j,g> with unit real eigenfunctions,
+r_j=sqrt(λ_j-1/4), c_j(τ)=exp(ir_j τ)c_j. At each height compute the
+line Wronskians W_ij=∫(φ_i∂yφ_j-φ_j∂yφ_i)dx using values and derivatives
+of the horizontal sine–Bessel series. Integrate every interference pair
+with (exp(i(r_j-r_i)τ)-1)/(i(r_j-r_i)) and its signed coefficient.
+Lower and upper flux sums use their corresponding line evaluations.
+
+Independently integrate B_ij=<φ_i,1_S φ_j> over the strip. If n_i is
+the positive norm of the raw published a_1=1 series, the reduced
+integrand after exact horizontal orthogonality is
+
+  sum_k a_ik a_jk K_(ir_i)(2πky) K_(ir_j)(2πky) / (4y n_i n_j).
+
+The vertical integral runs from 3/2 to 7/4. Also integrate each signed
+<φ_i,1_S g> directly for the real and phased packet, using conjugation
+for the opposite kick. Compute finite strip charge as Re c(τ)* B r c(τ),
+where * denotes conjugate transpose. Subtract its initial value, then
+compare to the difference of integrated line currents before dividing
+the residual by N. The routes share the published modes, normalizations
+and amplitudes. The spatial strip matrix uses neither line Wronskian.
+Each of the 820 distinct matrix entries through mode 40 was also checked
+against the difference of the cap entries on each grid. Each signed
+packet/strip overlap was compared with the corresponding cap difference.
+
+The strip primary used 24 harmonics, one 76-node Gauss–Legendre panel and
+384-bit Arb arithmetic. The control used 22 harmonics, two 72-node
+panels and 416 bits. The boundary grids through mode 20 used 24/54/256
+and 22/61/320 (harmonics/nodes/bits). The additional twenty used
+24/72/352 and 22/79/416. Published frequency and coefficient errors,
+normalization, Fourier truncation and quadrature errors are included.
+The continued strip integrands satisfy the 10^12 Taylor-disc bound
+of phase_packet_log.txt. The half-panel/disc-radius ratio is <=1/4
+on both grids. Orthogonality cancels retained vs omitted harmonic pairs
+in the strip Gram integral. The product of the two omitted series costs
+at most δ²/(n_i n_j), where δ=sum_(k>K) k exp(-9k)/2 bounds the raw
+omitted field throughout this strip and its hyperbolic area is <1.
+Partial packet overlaps incur at most δ/n_i by Cauchy–Schwarz.
+
+The 3 packets, 5 times, 2 spectral cutoffs and 2 grids gave 60 residual
+intervals containing zero, including 12 zero-time identities. Across
+the individual grids the largest upper bound on |residual|/N was
+4.4246441 × 10^-13. This measures numerical agreement of the two
+finite-mode computations. The full-spectrum uncertainties are the wider
+intervals in the tables above.
+
+How the infinite spectrum enters
+
+The same spectral moment inequalities as in height_current_log.txt
+apply to each region separately, including S as one indicator. Use
+T=||H||² and M_j=<H,R^j H> for the omitted field H. The budgets are
+uniform under time evolution. The 40-mode check subtracts the additional
+20 published modes from whole-packet budgets and uses the odd mode 41
+frequency floor. With B=P 1_S P, ||(I-P)1_S v||²=v*(B-B²)v for any
+resolved v. Together with ||(R-β)H||²=M₂-2βM₁+β²T this bounds the two
+cross terms and the high-mode charge. At preparation the squared spatial
+mass in S is exactly 59123/131072 and above 7/4 is 6413/131072. Use the
+direct overlaps with the initial wavefunction to sharpen initial regional
+charge. The full-spectrum minus twenty-mode intervals include interference
+and a bound on the entire spectrum beyond forty.
+
+For the sharp current an extra smooth cutoff at the upper line improves
+both trace bounds. Let h=7/4, w=3/4, η=cos²(π(y-h)/(2w)) on |y-h|≤w,
+zero outside, v=ηH. Its value and first derivative agree with those of H
+at h. Compute c0,...,c4 as upper bounds for the suprema of yη, -y²ηη'',
+η/y, |η'| and y|η''| on 256 closed interval panels covering [1,5/2].
+Writing E=M₂+T/4 and U=sqrt(M₄+M₂/2+T/16), flat norms satisfy
+
+  ||v|| ≤ c0 sqrt(T)
+  ||v_y|| ≤ sqrt(E+c1 T)
+  ||v_yy|| ≤ ||Δv|| ≤ c2 U+2c3 sqrt(E)+c4 sqrt(T).
+
+The second bound follows by integration by parts. The third uses the
+Dirichlet sine series in x and Fourier transform in y on the straight
+strip. The full-line trace bound ||v(h)||² ≤ ||v|| ||v_y|| and its
+derivative version then give the field and derivative errors on the
+line. Take each tighter bound from this cutoff and the width-1/2 cutoff.
+Include low–high, high–low and high–high currents. All constants used
+by the calculation come from outward interval arithmetic.
+
+Files and replay
+
+Use python-flint 0.9.0, the cached inputs and the archived first-detector
+files in results_height_current. From the project directory run
+
+    python3 height_current_spectrum.py --second --check
+    python3 height_current_spectrum.py --second --control --check
+    python3 height_current_spectrum.py --second --higher --check
+    python3 height_current_spectrum.py --second --higher --control --check
+    python3 two_detector_strip.py --check
+    python3 two_detector_strip.py --control --check
+    python3 two_detector_balance.py --check
+    python3 plot_two_detector.py
+
+results_two_detector/comparison.json contains exact decimal enclosure
+endpoints, the individual boundary transports and rates, the separate
+line and volume enclosures, their intersection, the normalized absolute
+strip charge and signed errors above twenty modes. balance_checks.json
+retains the witnesses for each cutoff and grid. The graph shows the
+sampled intervals only, with slight horizontal offsets for readability.
+
+Next experiment
+
+For the cuspward packet, preselect τ=5/32, 3/16 and 7/32 to narrow the
+bracket for its return to the initial strip charge. Proving a unique
+crossing also needs a signed bound on J_(3/2)-J_(7/4) throughout a
+bracket. The established results concern conditional wave propagation in
+the billiard's space of geometries. Predictions for a physical black hole
+would require an independently justified initial state and an observable
+linked to spacetime measurements. External-machine replay remains pending.

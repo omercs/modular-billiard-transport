@@ -1,0 +1,36 @@
+Transfer of Hecke drift | 11 Dec 2026 Pacific | frozen before quantum runs
+The previous B runs and a pilot positive-mass shooting solution are known.
+Use that same B_in, its spatial reverse and the no-kick packet. Also
+include state 8 alone as a control. Keep all 40 initial amplitudes, frame,
+old sign-sector Hecke observable, quarter window, and all paired hard-wall
+and direct post-evolution residual checks. Common L=1005.3596931789807 D.
+Repeat at D=1,2,4,8,16,32,64,128. Controlled restarts, not one history.
+
+P. Solve a new exterior and interior with m²=+5/16 in AdS units (Δ=9/4).
+Match the numerical B sources in their own temperature units. Use the
+resulting late electric momenta. No mass term survives in this reduced
+quantum equation. No claim of unitarity of the entire model follows.
+
+IX. Use the diagonal vacuum Bianchi IX potential with unit invariant-cell
+action convention (κ=3), the same flat minisuperspace ordering and one
+alternating sector. This is a cosmological comparison. Derive a uniform
+bound on the subdominant potential on the retained domain. The dominant
+exponential equals an equal-field electric wall at twice L, with f²=κ/4.
+This degeneracy prevents labeling a matching exponent independent support
+for a new gravity law. Explicitly check the wedge against six chambers.
+
+Before the sweep save predicted signed C for both main models. Score
+ΔQ≈C/D at 64 and 128 separately. Pass if both signs correct and errors
+|predicted/observed−1|≤5%. Fit log |ΔQ| on log D only for constant sign,
+report minus slope α on 1–8 and 16–128, close if |α−1|≤0.05. Primary
+p=2,3,5. Read 7,11,13,17,19,23 as secondary tests. State 8 excluded
+from mixed-case counts since its linear prediction vanishes.
+Main fine 2800 steps q64, alternate q42. Check medium 1600 q42 and
+fine 5600 q64 on late window, include a shallow comparison as feasible.
+No rigorous continuum error bars. Raw and hard-control changes both saved.
+
+Stress tests on IX B_in, p=2,3,5. Change curvature normalization to
+κ=12 and κ=12 exp(−2γ), distinct dimensionless choices at a fixed scale.
+The first should reverse the leading sign from κ=3. The second cancels
+the predicted shift. Check scaled drift relative to κ=3, report any
+resolution dependence. No post hoc claim of a specific null exponent.

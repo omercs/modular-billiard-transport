@@ -1,0 +1,326 @@
+What does the billiard predict inside a black hole?
+First interior comparison | 10 December 2026 | America/Los_Angeles
+
+The main result
+
+Think of a small box drawn on a spatial slice inside the horizon. Its
+three side lengths change at different rates. As the volume shrinks, one
+side can grow for a while and then start shrinking again. A bounce in the
+billiard predicts which side turns next. In a single continuous run the
+ideal billiard got the order of all ten turns right. Its timing drifted.
+
+The accuracy depends strongly on what we ask. A height threshold measures
+how far one direction dominates. The middle height detector disagreed
+with the smooth metric for 0.613% of the chosen clock interval. A second
+test of how similar the two smaller log contractions were disagreed for
+8.711%. Both results describe the same run. A single percentage cannot
+summarize accuracy for the whole geometry.
+
+Separately, the project's existing quantum packets allow a rigorous
+conditional question. In the ideal sign sector, after half a clock unit,
+the chance that one direction contributes over 70% of the total negative
+log scale differs by at least 41.207 percentage points between two states
+with identical joint prime statistics. This uses prior spectrum and tail
+bounds. The classical calculation supplies no quantum preparation rule.
+
+Physical model and provenance
+
+Marine De Clerck, Sean A. Hartnoll and Jorge E. Santos (DCHS), “Mixmaster
+chaos in an AdS black hole interior”, JHEP 07 (2024) 202.
+https://doi.org/10.1007/JHEP07(2024)202
+https://arxiv.org/html/2312.11622v4
+See §2 and Fig. 2 for matter, horizon and sources, §3 for Kasner
+evolution, §5 for the clock, norm and folding, §6 Eq. (101b) for the
+sign sector, and Appendix A Eqs. (149)–(154) for the radial equations.
+
+The example is a homogeneous four-dimensional planar anti-de Sitter
+black hole with three vector fields, unit AdS radius and μ_i² = −3/16.
+DCHS warn that this mass choice with the stated sources does not give a
+unitary boundary CFT. The homogeneous reduction and the quantum ordering
+are further idealizations. In particular the authors motivate their
+quantization at leading semiclassical order. Our low modes need an
+additional justification for a quantitative physical prediction.
+The waves describe shapes of the metric. No material particle or observer
+was propagated. There is no prescription here for crossing a singularity.
+The earlier hypothetical-exit comparison is a separate toy experiment.
+
+I used the rounded source ratios printed for Fig. 2 as boundary targets.
+The code independently solves for regular horizon data by shooting. It
+does not reconstruct the authors' unrounded inputs or use their interior
+trajectory. The measurement protocol is black_hole_protocol.txt. Its
+last paragraph records an extension after an endpoint pilot and before
+scoring the detectors. The horizontal test and the quantum shape cuts
+were added after the main comparison. The four windows share data and
+overlap. The last is a reserved later check on this same solution.
+
+1. Evolving the smooth geometry
+
+In horizon coordinates let b_i be the negative logs of the absolute
+directional scale factors. The index t is spatial inside the horizon.
+Write ε=+1 inside and −1 outside. In harmonic coordinate u use lapse
+exp(−Σb), radial metric coefficient −ε exp(−2Σb) and diagonal entries
+D=(ε exp(−2b_t), exp(−2b_x), exp(−2b_y)). Put W=ΠD_i, Q_i=Π_{j≠i}D_j,
+v_i=b_i', P_i=A_i'/D_i, E_i=P_i²D_i, M_i=μ²A_i²Q_i. A prime denotes
+d/du and A_i is the aligned component of vector i. The equations from
+the homogeneous reduction of DCHS (1)–(5) used in the code are
+
+ b'=v,       v_i'=3W+(E_i−M_i)/2−ΣE/4,
+ A_i'=P_i D_i,       P_i'=−μ² A_i Q_i.
+ H=Σv_i²−(Σv_i)²−6W+Σ(E_i+M_i)/2=0.
+
+As a check, (A_i P_i)'=E_i−M_i, so the three v_i−A_i P_i/2 have equal
+derivatives. Their differences remain fixed at the horizon values from
+(−1,0,0). Densities use complementary products directly to avoid 0/0.
+The numerical integration variable satisfies ds/du=||v||₂.
+
+As u tends to −∞ the regular horizon has b~(−u,0,0), v~(−1,0,0),
+A~(0,A_x,A_y), P~(p_t,0,0). horizon() expands through first order in
+ε exp(2u), including A_t~p_t ε exp(2u)/2. The exterior and interior
+solutions start from the same three parameters. Set l=ln z=(b_x+b_y)/2
+and c_i=lim exp(l−b_i) at the boundary. The horizon has z=1 and the
+boundary time normalization gives T=1/(2π c_t). Applying
+exp(−l/4)(1.5 A_i−2 dA_i/dl)/c_i removes the z^(3/4) response in (6).
+Divide by T^(5/4) and shoot for 2.88867 times (1,2,4).
+
+ Fitted (p_t,A_x,A_y)   −0.257382160723, 0.672631715959, 1.397268862158
+ ln c_i                  −0.434721699, −0.015309430, +0.015309430
+ Maximum source residual at l=−12                       1.76 × 10^−13
+ Maximum change at l=−14 with the same horizon data      1.27 × 10^−12
+
+These small residuals describe an internal fit to rounded targets.
+For the detector analysis below b means b_horizon + ln c. The CSV uses
+that convention for positions. The velocities, A and P retain the
+integration convention above. To recompute the radial equations first
+subtract the recorded ln c from the three position columns.
+
+2. Turning the three lengths into two shape coordinates
+
+In DCHS notation Ω=2Σb/3, h=b_t−Ω/2, g=(b_x−b_y)/√3. The timelike
+cone gives L²=Ω²−g²−h²=(4/3)Σ_{i<j}b_i b_j and τ=ln L. In our test
+region τ increases toward collapse. It is a dimensionless internal clock.
+At each readout order b_1≤b_2≤b_3, S=b_1+b_2 and set
+
+ X=b_1/S,       Y=√3 L/(2S),       Y²=b_3/S+X(1−X).
+
+This is the permutation fold into the smaller triangle, Eqs. (71), (83),
+(86) and (96). A second implementation through the disk agreed within
+3.56 × 10^−15 on 8,193 sampled points. The ordering is for observation
+only. Physical direction labels are retained for the evolution. A large
+Y means one scale is very small relative to the others in logarithmic
+units. These are accumulated negative logarithms relative to a fixed
+coordinate normalization. They are neither instantaneous Kasner rates
+nor distances from the black-hole center.
+
+3. Competing classical approximations
+
+At each start, keep position and total velocity, rescaling only the
+traceless velocity to obtain Σv²=(Σv)². The initial ratio of shear to
+its free-flight value was 0.9999380 at L=32, 0.999999979 at L=128 and
+within 6 × 10^−14 of unity at the two later starts. Propagate a straight
+ray in b until the first wall b_i=0. Reverse v_i and add twice its
+incoming value to each other velocity. L² is affine along each free
+segment. This allows comparisons at common τ without aligning peaks.
+
+The optional offset follows from b_i''=P_i² exp(−2b_i)/4 for one
+isolated wall. With incoming speed k=|v_i| its solution in horizon
+coordinates is ln[|P_i| cosh(k(u−u_*))/(2k)]. The two asymptotes meet
+at ln(|P_i|/(4k)). Freeze P at restart, add ln c_i to this wall position
+and use k from the current incoming segment. The offset has no fitted
+detector parameters. It approximates the intersection of two far-field
+lines, which differs from the actual turning point by ln 2 in isolation.
+At the second hit its plane is b_x≈−0.6104 and sampled X reaches −0.0432.
+It briefly leaves the ideal triangle. Treat it as a classical extrapolation
+only. It would be invalid to impose this as our quantum Dirichlet wall.
+
+4. Results on the common clock
+
+The uninterrupted interval runs from L=32 to 2048 exp(2), a duration
+ln(64)+2≈6.158883 in τ. Smooth v_i changes from negative to positive
+at each listed turn. The ideal and offset rays have the same axis order.
+
+   y   x   y   x   y   x   t   x   t   x
+
+Each model crosses each of the three horizontal lines three times.
+The figures below are percentages of elapsed internal time. “Mismatch”
+counts all times when one prediction is above the line and the other
+is below, so an early crossing cannot cancel out a late one.
+
+ Height    Smooth above    Ideal above    Offset above    Ideal mismatch    Offset mismatch
+ 1.500        69.779          69.765         69.146            0.630             0.664
+ 1.625        64.935          64.874         64.263            0.613             0.703
+ 1.750        60.217          60.098         59.490            0.594             0.759
+
+For example, the first middle-line crossings are at elapsed times
+2.105451 (smooth), 2.120187 (ideal) and 2.106418 (offset). At the last
+crossing they are 5.104345, 5.106587 and 5.067558. The offset improves
+the earliest crossing and then loses that advantage. Peak sampled
+|ln(Y_ray/Y_smooth)| falls from 0.11338 to 0.09162 with the offset.
+All three duration disagreements increase. The metrics answer different
+questions.
+
+Short forecasts restart from the smooth solution for two units of τ.
+For each row only the two columns marked mismatch use the 1.625 cut.
+The last two columns are sampled maxima of |ln(Y_ray/Y_smooth)|.
+
+ L start  Smooth above %  Ideal mismatch %  Offset mismatch %    Ideal peak    Offset peak
+     32       100.000           0                0                0.01144       8.73e−4
+    128        44.748           1.522           <0.00001          0.01878       1.44e−4
+    512        78.105          <0.00001         <0.00001          0.00762       1.20e−6
+   2048        47.273           0.156           <0.00001          0.00453       6.15e−7
+
+The first test has no middle crossing. Its zero disagreement supplies
+little evidence. The 512 window has an early crossing before appreciable
+separation. Small sampled maxima can miss narrow features. These four
+overlapping starts cannot establish a convergence law or a universal
+time at which the billiard first works.
+
+An exploratory check of the other coordinate
+
+At X>1/4 the middle log contraction is less than three times the smallest.
+This tests the pair that height alone only weakly resolves. Linear
+interpolation on 8,192 time intervals gave these mismatch percentages.
+
+ X cut          0.10       0.20       0.25       0.30       0.40
+ Ideal          8.858      8.643      8.711      9.478     10.441
+ Offset         2.304      2.174      2.569      3.697      4.697
+
+For X>1/4 the ideal values on 2,048, 4,096 and 8,192 intervals were
+8.710696%, 8.710645% and 8.710631%. The offset values were 2.569053%,
+2.569056% and 2.569061%. This second test is sensitive to timing during
+the successive changes of direction. It was chosen after seeing Y. The
+offset's excursion outside the ideal domain also affects this comparison.
+
+5. Checks, failures and numerical status
+
+The main run used SciPy DOP853, relative tolerance 1e−13, absolute
+tolerance 0.003 times that value, horizon start u=−9, maximum interior
+step 3 in s and an exterior extraction at l=−12. At L=10 the solver
+switches from all twelve first-order variables to nine. It reconstructs
+the three velocities using their conserved differences and the positive
+mean-velocity branch of H=0. The normalized late constraint residual
+of 3.80e−13 partly reflects that enforcement. A full twelve-variable
+evolution with no such projection is the second formulation. Both use
+the same integration library.
+
+Clocks were inverted using dense output. Changes of sign of Y−height
+were bracketed on 8,192 local subintervals and 32,768 continuous
+subintervals, then located by Brent's method. Occupation and mismatch
+follow by summing the intervals between crossings. The separate track
+checker reconstructs both rays from their saved schedules by matrix
+reflections without the driver's null projection. Maximum discrepancies
+in Y are below 4.9e−11. Interpolated height mismatches agree with the
+root-based values to within 1e−5 of the window duration. The check shares
+collision times with the driver and does not independently discover them.
+
+ * Refining to tolerance 4e−14, u=−10, step 1.75, l=−14 and twice the
+   sampling changed ln Y by at most 7.13e−11 on the common sampled track,
+   crossing times by 3.24e−11 and mismatch fractions by 3.67e−12.
+ * The direct twelve-variable solve had late normalized constraint drift
+   1.24e−7. Maximum changes in ln Y and crossing times were 1.31e−7
+   and 2.78e−8. Every variant retained the same ten turning directions.
+ * Shifting 2.88867 by ±0.000005 while retaining 1:2:4 changed sampled
+   ln Y by up to 0.000637 and crossing times by up to 0.000292.
+   This is an input sensitivity scenario. The paper gives no such error
+   guarantee. Perturbing the ratios is still an open test.
+ * In vacuum the analytic planar solution F=1−z³ at l=±0.75 agreed to
+   relative error below 3.4e−13. Interchanging x and y changed ln Y by
+   less than 6e−13. In the original radial gauge F=−(dl/du)²/W,
+   G=(b_x−b_y)/2 and H_metric=b_t−l+ln|F|/2. Substituting the computed
+   derivatives into the six Appendix A equations gave maximum residual
+   below 2.1e−12, divided by 1+sum of absolute terms, on 196 exterior
+   and 122 interior points. This is an equation check, not an independent
+   integration of the original radial system.
+
+The endpoint pilot at tolerance 1e−12 accumulated a normalized constraint
+defect about 1.12e−7. A first attempt to evaluate the original radial
+diagnostics deep inside overflowed. Those checks now use only points
+with 0.1<|b_x+b_y|<18 and max |b_i|<15 in the horizon frame. A first
+long ray accumulated roundoff above its 1e−10 null test. The driver
+now restores the null relation after each reflection. The separate matrix
+check tests the impact of that step.
+
+All classical results use floating point. Some exponentially suppressed
+terms underflow far inside. Neither finite sampling nor integrator tolerances
+exclude missed contacts or supply rigorous trajectory enclosures. The late
+times probe the formal classical equations far beyond the regime where
+this calculation can establish that classical physics remains valid.
+
+6. A shape question we can bound in the quantum billiard
+
+Take the odd sign sector, all three Dirichlet walls, and the collapsing
+exp(+irτ) branch of DCHS (76)–(80). Set A=−Δ, R=√(A−1/4) and
+χ=exp(τ/2)Ψ. The normalized positive readout for an event D uses
+
+ P(D) = ||1_D R^(1/2) χ||² / ||R^(1/2) χ||².
+
+It is a choice of projective measurement in the positive norm. The
+signed local Wheeler–DeWitt charge would not support the inequalities
+below. The event is permutation invariant, so the same fold is valid
+in the sign sector. Other symmetry sectors are present in the larger
+black-hole billiard. The horizon has not selected this sector.
+
+At the chosen packet origin the envelope on 0≤X≤1/2, 1≤Y≤2 is
+√604800 Y X(1/2−X)(Y−1)²(2−Y)², vanishing elsewhere. Multiply by
+(Y/1.5)^(−4i) for the cuspward kick or its conjugate for the opposite
+kick. The original envelope is real. Reversing the kick conjugates the
+coefficients in a real simultaneous Maaß–Hecke basis. The norm weights
+r_j|c_j|² are unchanged. All joint Hecke statistics therefore coincide
+for the two kicks at every time. Interference can change a spatial
+measurement. The packet origin has no assigned value of L at the horizon.
+
+Let f=b_3/(b_1+b_2+b_3) and r₀=c/(1−c). For 0≤X≤1/2 we have
+0≤X(1−X)≤1/4. Thus whenever h_low² ≤ r₀ ≤ h_high²−1/4,
+
+    {Y>h_high} ⊆ {f>c} ⊆ {Y>h_low}.
+
+The lower probability comes from the higher line and the upper probability
+from the lower line. This algebraic implication is exact for the model.
+We propagated archived full-spectrum click enclosures with rational
+arithmetic and rounded outward. At elapsed Δτ=1/2 the results are
+
+ Threshold      Toward cusp        Original         Away from cusp     Toward minus away
+   70%        52.924–66.601%    22.905–34.447%     6.448–11.717%       41.207–60.152 pp
+   73%        39.117–54.322%    14.935–24.092%     4.023–7.161%        31.957–50.299 pp
+
+The first row holds for every c in [9/13,153/217], the second for
+[169/233,45/61]. Each row bounds a family of questions, even though
+the examples were chosen afterwards. At Δτ=1/8 the first difference
+interval includes zero. At preparation the opposite kicks agree by
+conjugation. All five times are in results_black_hole/shape_clicks.json.
+
+These are conditional implications of the previous modular input bounds,
+tail estimates and measurement convention. They do not inherit a physical
+error bar from the classical experiment. The full-spectrum qualifier
+covers the chosen sector. No singularity or experimental observation
+is needed for the argument. No claim of priority is made.
+
+7. Replay and next tests
+
+The clean replay uses Python 3.10.16, NumPy 2.2.6, SciPy 1.15.3,
+Matplotlib 3.10.7 and python-flint 0.9.0. Run with assertions enabled.
+
+    python3 black_hole_interior.py --check
+    python3 check_black_hole.py
+    python3 three_detector.py compare --check
+    python3 black_hole_shape.py --check
+    python3 plot_black_hole.py
+
+The first command repeats the boundary fits, trajectories and controls.
+It checks input hashes, crossing counts, timing and mismatch tolerances,
+and the saved primary height profiles. The second reads metric_track.csv
+and profiles.npz and writes track_check.json. The third recomputes the
+previous detector comparison from stored witnesses. The fourth verifies
+the 24 source hashes and exact transformation of comparison.json. The last
+rebuilds both plots. Omit --check on the two black_hole scripts to replace
+their archived outputs. The bundle treats earlier spectral records, trace
+and moment witnesses as inputs. It does not recreate the entire earlier
+spectral certification from first principles. See three_detector_log.txt
+for the two independent quadrature grids and the four strip replay commands.
+
+The next primary test should fix a second source ratio and both X and Y
+thresholds before solving. Retain the axis sequence and clock timing as
+separate outcomes. Then construct a candidate quantum packet centered on
+both the position and momentum of an interior slice, vary its width, and
+quantify weights across all permutation sectors. Compare finite potential
+evolution with the sharp-wall prediction before attributing any measured
+prime statistics to a particular black-hole solution.

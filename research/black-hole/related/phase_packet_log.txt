@@ -1,0 +1,182 @@
+Same initial shape, different phase in the modular cosmological billiard
+December 5, 2026, Pacific time
+
+The minimum initial block reaching 99% of the positive-frequency conserved
+norm consists of nine odd modes for the original packet and eleven for the
+phase-gradient packet. Published Maaß forms supplied odd modes 9–20.
+After twenty modes, the conserved-norm remainder is at most 0.3497% and
+0.3738%, respectively. At one unit of the model's collapse time the two
+packets have disjoint return-overlap intervals.
+
+Physical preparation
+
+At a single spatial point of the four-dimensional vacuum BKL model, let f
+be the original packet on the reference slice τ=0. On 0<=x<=1/2 and
+1<=y<=2 it equals sqrt(604800) y x(1/2-x)(y-1)^2(2-y)^2 and it vanishes
+elsewhere on the half billiard. The second packet is g=f(y/(3/2))^(-4i).
+Thus |g|² dx dy/y² equals the original coordinate density pointwise.
+Vertical hyperbolic distance is d log y, so the phase covector has constant
+metric magnitude four. For the chosen exp(+irτ) frequency branch, the
+negative spatial phase gradient gives cuspward local group velocity as τ
+increases. Four is an assumed momentum in curvature units. The phase
+changes by about 2.77 radians across the support. The two packets use the
+same equation χ'(0)=iRχ(0), χ=exp(τ/2)Ψ, R=sqrt(A-1/4). This changes the
+complex field and its corresponding initial velocity consistently.
+The frozen choice and reason precede the overlap calculations.
+https://arxiv.org/html/2502.02661v2#S2.SS1
+
+First eight results, percentages rounded outward
+
+Mode  Original spatial    With phase spatial   Original conserved   With phase conserved
+1     65.4064–65.4065     52.6571–52.6572      58.2596–58.3006      44.2834–44.3181
+2     27.7549–27.7551     33.0268–33.0269      31.5664–31.5886      35.4639–35.4918
+3      4.8404–4.8405       7.6330–7.6331        6.4935–6.4982        9.6678–9.6755
+4      0.6870–0.6872       2.7898–2.7900        1.0359–1.0369        3.9714–3.9749
+5      0.0345–0.0346       1.1686–1.1688        0.0537–0.0538        1.7157–1.7174
+6      0.6778–0.6780       1.7324–1.7326        1.1514–1.1524        2.7784–2.7809
+7      0.0414–0.0416       0.1624–0.1628        0.0753–0.0758        0.2792–0.2801
+8      0.0032–0.0034       0.1520–0.1527        0.0061–0.0064        0.2696–0.2710
+1–8   99.4459–99.4466     99.3223–99.3240      98.6431–98.7115      98.4323–98.5068
+>8     0.5534–0.5541       0.6760–0.6777        1.2885–1.3569        1.4932–1.5677
+
+These eight-mode comparisons use the same archived λ9>459.26 cutoff and
+the same low-mode trial functions as the first packet. For normalized
+spatial modes φ_j, w_j=|<φ_j,g>|². The conserved share is
+r_j w_j/sum_l r_l w_l. The JSON also gives signed interval differences.
+For real φ_j, reversing the gradient conjugates every overlap up to the
+same convention for phase. All weights stay the same under reversal.
+The weights can register the kick's magnitude, but determining its
+direction requires a different observable.
+
+First-eight certificate
+
+Integrating the rational polynomial trials over x leaves a polynomial
+p(y); integrate p(y)y^(ik-1) from one to two, k=-4. In the physical
+monomials the jth moment is (2^(j+ik)-1)/(j+ik). An independent expansion
+in t=y-1 starts at J0=(2^ik-1)/(ik) and uses
+Jj=(2^ik-j J_(j-1))/(j+ik). The zero-frequency limit of J0 is log 2.
+Both orders agree with outward complex ball arithmetic, the zero-gradient
+control reproduces all original trial overlaps, and changing k's sign
+conjugates the results. The eigenfunction error transfer uses unit packet
+norm and the archived sign-aligned distance bounds from the original
+trial residuals and spectral gaps. Both trial norm moment methods were
+reevaluated. The original eight-mode calculation also replayed unchanged
+after extraction of its common norm-budget function.
+
+For real envelope f the real part of the phase-conjugated (A-1/4)g is
+(A-1/4+k²)f and the imaginary part is k(f-2y f_y). Direct integration
+gives mean r² = 5925/44, exactly 16 above the original, and mean r^4 =
+56936751/2288. These two exact moments, Parseval, the next frequency floor,
+Cauchy–Schwarz and the support-weighted Jensen inequality bound the full
+unresolved spectrum in both norms. See initial_packet_log.txt for the
+moment inequality and results_phase_packet/first_eight.json for endpoints.
+
+Using published higher modes
+
+The saved database query covers consecutive full-spectrum indices 11–32
+at level one, weight zero and trivial character. It records parity, exact
+decimal spectral center and radius, and 24 coefficient centers and radii.
+The source is the LMFDB read-only public mirror. The official direct
+download for 1.0.1.13.1 matched its archived row on all used fields.
+The known eighth odd state has full index 11; index 12 is even and
+index 13 is the ninth odd state. The final index 32 supplies the lower
+frequency bound for odd state 21. Ordinals beyond eight and completeness
+in this range rely on published results. The public files normalize a1=1.
+For each imported mode our calculation integrated its full spatial norm
+and its overlap with each packet. All overall Fourier conventions common
+to a single form cancel in the normalized projections. No new eigenvalue
+search or arithmetic fit for the higher states was required.
+https://www.lmfdb.org/ModularForm/GL2/Q/Maass/1.0.1.13.1
+https://www.lmfdb.org/ModularForm/GL2/Q/Maass/Completeness
+https://arxiv.org/html/2502.01442v1
+https://research-information.bris.ac.uk/files/167944446/Booker_Platt2018_Article_TuringSMethodForTheSelbergZeta.pdf
+
+Numerical proof for imported modes
+
+Use u=sqrt(y) sum a_n K_ir(2πny) sin(2πnx). On y>=1 the horizontal sine
+Gram matrix is diagonal with entries 1/4. Below y=1 set s=sqrt(1-y²)
+and integrate each sine pair over s<=x<=1/2 using its elementary cosine
+antiderivative. For the packet, its horizontal integral against sin(2πnx)
+is 2(1-(-1)^n)/(2πn)^3. Thus all three integrals reduce to one dimension.
+
+For the omitted series, self-adjoint normalized Hecke operators give
+|a_n|<=σ1(n)/sqrt(n)<=n^(3/2). The integral representation for the
+Bessel function of imaginary order gives
+|K_ir(z)| <= exp(-Re z) sqrt(π/(2 Re z)), Re z>0, real r,
+by cosh(t)>=1+t²/2 and |cos(rt)|<=1. Hence each omitted term on the real
+domain, including sqrt(y), is bounded by n exp(-2πny)/2. Sum n>=25
+with q=exp(-5) on y>=sqrt(3)/2. For the omitted cusp y>16 sum the whole
+series with q=exp(-96). The uniform errors bound spatial norm errors
+because the hyperbolic area is π/6<1. Triangle and Cauchy–Schwarz give
+norm and numerator bounds before division by the positive full norm.
+https://dlmf.nist.gov/10.32.E9
+
+Primary integration used 54-node Gauss–Legendre rules, 256-bit Arb,
+24 Fourier coefficients, and a rigorous Taylor remainder on every panel.
+The s panels have length 1/8 and complex disc radius 1/4. On these discs
+|s|<=3/4, Re sqrt(1-s²)>=sqrt(7)/4. The continued sine Gram integral
+has magnitude <=1.25 exp(2π(n+m)/4), dominated termwise by the Bessel
+decay exp(-2π(n+m) sqrt(7)/4). The s/(1-s²) factor has magnitude <2.
+On the y panels from 1 to 16 the disc radius is half the midpoint, so
+Re y>=1/2. There is exponential Bessel decay; 1/y and 1/sqrt(y) have
+modulus <=2. On the packet's discs |y|<=3 and |y^(ik)|<=exp(2π).
+These estimates, |a_n|<=n^(3/2), N<=24 and sqrt(604800)<780 bound
+each continued integrand by 10^12, conservatively. In every panel the
+ratio of half-length to disc radius is <=1/4. Positivity of Gauss weights
+and exactness through degree 2g-1 give an integral error bounded by
+2 length 10^12 (1/4)^(2g)/(1-1/4) for order g. Arb enclosed the nodes,
+weights, Fourier inputs and Bessel evaluations. The real projection
+of the Bessel ball is valid for real argument and pure imaginary order.
+
+Odd states eight and nine were also integrated at 320 bits with 61 nodes
+and 22 coefficients. Both norm and packet intervals intersected the
+primary results. The two published-series weights for state eight each
+fell strictly inside the independent geometry-based interval. Its spatial
+weight rose by a factor of about 45.97. Checks of the eighth-state anchor
+test the normalization against a calculation using a different basis.
+
+Higher-mode stopping and model evolution
+
+For the original packet the conserved remainder was 1.2885–1.3569% at
+eight and 0.9026–0.9568% at nine. For the phase-gradient packet the
+remainder was 1.0450–1.0988% at ten and 0.8994–0.9496% at eleven.
+Monotonicity of the true cumulative weights establishes the two minimum
+counts. After twenty odd modes the remainders are
+
+                     Spatial %             Conserved %
+Original             0.1054–0.1061         0.3304–0.3497
+Phase gradient       0.1188–0.1205         0.3513–0.3738
+
+At a preselected Δτ=1 the squared conserved-norm overlap of each state
+with its own initial state is 10.91–11.39% for the original and
+4.12–4.44% for the phase-gradient packet. Write S=sum_(k<=20)
+r_k w_k exp(i r_k Δτ). If the tail's unnormalized first moment is in
+[L,U], its complex contribution lies in a disk of radius U. The triangle
+inequality bounds the return amplitude between max(0,|S|-U) and |S|+U;
+divide by the bounded whole conserved norm, square, and intersect [0,1].
+The τ=0 enclosure contains one and both signs of Δτ give the same result.
+The supplementary plot shows certified samples at Δτ=j/100 and guides
+between them. Its intermediate bands are pointwise bounds at the sampled
+times. This is a wave-evolution prediction within the assumed BKL model;
+the comparison has no calibration to a proper time or astrophysical data.
+
+Replay
+
+Run with the project Python and python-flint 0.9.0. The published extract
+is local, so these replays need no database connection.
+
+    python3 initial_packet_weights.py --check
+    python3 phase_packet_weights.py --check
+    python3 phase_published_modes.py --check
+    python3 phase_packet_evolution.py --check
+    python3 plot_phase_packets.py
+
+Source query and records are in results_phase_packet/published_records.json.
+The primary comparison, all extended modal weights, cumulative checkpoints,
+evolution samples and plot are in the same directory. Construction and each
+verification ran on the original machine; external-machine replay is pending.
+An observable sensitive to the direction of motion, such as the integrated
+current through a fixed shape-space height, would discriminate the two
+opposite kicks. This would test additional dynamics of the assumed model.
+Connecting occupation weights to nature still requires a physical state
+selection rule or an independently constrained observable.

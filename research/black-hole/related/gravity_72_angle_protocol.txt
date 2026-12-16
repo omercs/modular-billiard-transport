@@ -1,0 +1,12 @@
+16 December 2026 around 00:57 PST. Follow-up after the original
+tangential and height checks. Preserve the main criteria and outputs.
+The full s9 tangent change at 25600 steps is about −23.4e−12 for
+both degrees. f10 gives about −18.2e−12. Q40 changes much less.
+Without changing any wave, remeasure the four 72-interval solutions
+at tangential degrees 14 and 18 with s12, s16 and f16 added. Compare
+each change with the corresponding original s9 and f10 readings,
+including both placements. Retain original quadrature and adjoint
+tolerances of 2% of the absolute full reference and the 2% tangent
+criterion. Spread and signs across all five rules are descriptive.
+Check whether this signal persists when the integrations vary.
+Independent from the 60 to 72 transfer and from the 51200 time test.

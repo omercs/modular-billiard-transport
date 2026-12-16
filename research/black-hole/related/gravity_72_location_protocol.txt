@@ -1,0 +1,17 @@
+16 December 2026 around 00:49 PST. Additional diagnostic after seeing the
+12800 and main 25600 direct readings and the split, before either 51200
+evolution completed. Keep the 72 primary protocol unchanged.
+
+Use both prior gravity_uniform_budget.py windows and all three regions in
+the projected prime-5 reading. Pair the P minus E field with the mean
+velocity and the P minus E velocity with the mean field. Retain signed
+changes in each region, plus the spatial residual as a separate diagnostic
+for full s9 and f10. For the withheld 51200 degree-four minus degree-six
+difference, predict that the largest of the six absolute Q40 contributions
+is wall velocity and its sign matches the Q40 change, for both windows.
+Apply the same prediction separately to 25600 to 51200 within each
+degree. Use the previous 2e−12 minimum projected change to call a comparison
+resolved. Retain the other cases descriptively. This is a test of where
+a discrete projection changes. It cannot identify the support of a
+continuum observable. Record changes of the degree gap with time step
+without extrapolation.

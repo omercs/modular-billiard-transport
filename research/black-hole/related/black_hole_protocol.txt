@@ -1,0 +1,55 @@
+Black-hole interior test 1 | 10 December 2026 | choices before numerical runs
+
+Target the homogeneous Einstein–Proca family in De Clerck, Hartnoll & Santos,
+JHEP 07 (2024) 202 (DCHS), https://arxiv.org/html/2312.11622v4.
+Use unit AdS radius and three squared masses -3/16. Try to shoot from a
+regular planar horizon toward the boundary to reproduce the *rounded*
+dimensionless Fig. 2 sources 2.88867 times (1,2,4) in units T^(5/4).
+This does not identify their exact solution. If necessary use explicit
+different horizon data and report that choice. Evolve the same horizon
+data inward with masses, smooth electric terms and cosmological constant.
+Check horizon start, accuracy changes, Hamiltonian and directional
+conservation, vacuum exterior/interior and exchange of the two transverse
+directions. Check the boundary falloff. Preserve unsuccessful tests.
+
+Observable: order the three negative log scale factors b1<=b2<=b3 in
+a boundary-normalized frame with horizon z=1. S=b1+b2, X=b1/S,
+Y=sqrt(b3/S+X(1-X)). Compare Y with 3/2,13/8,7/4. Use the contracting
+timelike cone and the relational clock tau=log L, L^2=4 sum_{i<j} bi*bj/3.
+Compare the actual trajectory against ideal electric-wall reflection on
+each b_i=0, sorting only when reading out. No post-hoc clock alignment.
+
+Restart a sharp-wall ray from the full solution at L=32,128,512.
+Reserve L=2048 as a later numerical check. Each interval has length 2
+in tau. Preserve position and the direction of the anisotropy velocity,
+normalizing the velocity to null at each restart. Flag starts outside
+the ideal chamber or far from Kasner motion. Report fraction of time the
+two detector labels differ, fractions above each height and crossings,
+and maximum sampled |log(Y_full/Y_ray)|, without excluding failures.
+Also propagate from the earliest admissible start to the end without
+reset to check accumulation. Test the independent stability of the
+full solution. Report numerical diagnostics, not rigorous error bars.
+The DCHS equations, source numbers, clock and earlier packet work were
+known when choosing this protocol. This is not observational validation.
+
+Scope: homogeneous classical metric evolution, no inferred quantum state,
+no geodesic of a falling particle and no continuation at a singularity.
+Times are dimensionless. Large L is a mathematical extrapolation whose
+physical validity would require control of quantum and curvature corrections.
+
+Extension fixed after obtaining the first endpoint scales, before computing
+the detector curves or any sharp-wall scores. The first run hit the rounded
+sources and reached all four starts. A pilot at local tolerance 1e-12
+accumulated a normalized constraint defect of 1.12e-7 at the final endpoint.
+Add a second, parameter-free ray prescription. For an isolated exponential
+electric wall with frozen P and incident b_i'=-k, use the intersection of
+the two straight asymptotes b_i=log(|P_i|/(4k)) in horizon coordinates,
+instead of zero in boundary coordinates. Reflect velocities by the same
+rule. Freeze all P at restart, and transfer the offset into the boundary
+frame. If its next collision is already behind the ray, declare failure.
+No detector measurements are used for this correction. Check whether this
+reduces the mismatch at the same clocks, including the later window. This
+is an additional hypothesis about a classical approximation, not a new
+WDW boundary condition. Include a shifted boundary-input sensitivity check
+at the precision of the printed figure (first source ±0.000005 and the
+other two in ratio 2:4), without treating that range as a published error.
