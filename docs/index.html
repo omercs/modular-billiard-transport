@@ -1651,6 +1651,9 @@
     heightSer = build(HEIGHT_STATES);
   }
 
+  // A resize or a direct link to #tab2 can draw both charts before window.load.
+  recomputeSeed(curSeed);
+
   function drawHeckeBarChart() {
     const canvas = document.getElementById('heckeBarCanvas');
     const { ctx, w, h } = setupCanvas(canvas);
@@ -2307,7 +2310,6 @@
   });
 
   window.onload = () => {
-    recomputeSeed(42);
     updateTab1UI();
     updateTab2UI();
     updateMZUI();
